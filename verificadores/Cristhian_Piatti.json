@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:20:14.446Z",
+  "updatedAt": "2026-12-01T19:21:16.670Z",
   "updatedBy": "Cristhian Piatti",
   "checks": {
     "24969_1": {
@@ -54344,15 +54344,18 @@
     },
     "25870_394": {
       "arm_state": "liberado",
-      "qty_lib": 8
+      "qty_lib": 8,
+      "pint_state": "pintado"
     },
     "25870_395": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25870_396": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25381_742": {
       "arm_state": "liberado"
@@ -55095,6 +55098,18 @@
     "26068_1": {
       "arm_state": "liberado",
       "qty_lib": 4
+    },
+    "25870_382": {
+      "arm_state": "armado"
+    },
+    "25870_383": {
+      "arm_state": "armado"
+    },
+    "25870_375": {
+      "arm_state": "armado"
+    },
+    "25870_376": {
+      "arm_state": "armado"
     }
   },
   "otMeta": {
