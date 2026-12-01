@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:56:33.455Z",
+  "updatedAt": "2026-12-01T22:21:25.814Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -287692,26 +287692,26 @@
       "ot": "25974",
       "obra": "Cooperativa Universitaria_TECHOS",
       "cliente": "INNOVARQ SRL",
-      "fecha": "25/11/2026",
+      "fecha": "1/12/2026",
       "avances": {
-        "arm": 52,
+        "arm": 48,
         "pint": 0,
         "env": 0,
         "mont": 0
       },
       "totales": {
         "cant": 1020,
-        "arm_lib": 529.5,
-        "arm_pend": 490.5,
+        "arm_lib": 491.5,
+        "arm_pend": 528.5,
         "pint_ok": 0,
         "pint_pend": 1020,
         "env_ok": 0,
         "env_pend": 1020,
-        "items": 215,
-        "peso_total": 57695.07999999996,
-        "arm_pend_peso": 50205.97999999998,
-        "pint_pend_peso": 57695.07999999996,
-        "env_pend_peso": 57695.07999999996
+        "items": 264,
+        "peso_total": 58470.80999999997,
+        "arm_pend_peso": 51466.58999999998,
+        "pint_pend_peso": 58470.80999999997,
+        "env_pend_peso": 58470.80999999997
       },
       "items": [
         {
@@ -287734,24 +287734,6 @@
         },
         {
           "item": 3,
-          "cod": "BNY-PL-300",
-          "prod": "Placa",
-          "long": 320,
-          "cant": 38,
-          "peso": 484.88,
-          "arm_lib": 38,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 38,
-          "pint_pend_peso": 484.88,
-          "env_ok": 0,
-          "env_pend": 38,
-          "env_pend_peso": 484.88,
-          "literal": "BNY"
-        },
-        {
-          "item": 4,
           "cod": "BNY-CH-200",
           "prod": "Cruz Horizontal",
           "long": 4742,
@@ -287769,7 +287751,7 @@
           "literal": "BNY"
         },
         {
-          "item": 5,
+          "item": 4,
           "cod": "BNY-CH-201",
           "prod": "Cruz Horizontal",
           "long": 3538,
@@ -287787,7 +287769,7 @@
           "literal": "BNY"
         },
         {
-          "item": 6,
+          "item": 5,
           "cod": "BNY-CR-200",
           "prod": "Correa Techo",
           "long": 2600,
@@ -287805,7 +287787,7 @@
           "literal": "BNY"
         },
         {
-          "item": 7,
+          "item": 6,
           "cod": "BNY-CR-201",
           "prod": "Correa Techo",
           "long": 2600,
@@ -287823,7 +287805,7 @@
           "literal": "BNY"
         },
         {
-          "item": 8,
+          "item": 7,
           "cod": "BNY-CR-202",
           "prod": "Correa Techo",
           "long": 1500,
@@ -287841,7 +287823,7 @@
           "literal": "BNY"
         },
         {
-          "item": 9,
+          "item": 8,
           "cod": "BNY-CR-203",
           "prod": "Correa Techo",
           "long": 1500,
@@ -287859,7 +287841,7 @@
           "literal": "BNY"
         },
         {
-          "item": 10,
+          "item": 9,
           "cod": "BNY-CR-204",
           "prod": "Correa Techo",
           "long": 2689,
@@ -287877,7 +287859,7 @@
           "literal": "BNY"
         },
         {
-          "item": 11,
+          "item": 10,
           "cod": "BNY-CR-205",
           "prod": "Correa Techo",
           "long": 2689,
@@ -287895,7 +287877,7 @@
           "literal": "BNY"
         },
         {
-          "item": 12,
+          "item": 11,
           "cod": "BNY-CR-206",
           "prod": "Correa Techo",
           "long": 2800,
@@ -287913,7 +287895,7 @@
           "literal": "BNY"
         },
         {
-          "item": 13,
+          "item": 12,
           "cod": "BNY-CR-207",
           "prod": "Correa Techo",
           "long": 2000,
@@ -287931,7 +287913,7 @@
           "literal": "BNY"
         },
         {
-          "item": 14,
+          "item": 13,
           "cod": "BNY-CV-200",
           "prod": "Cruz Vertical",
           "long": 3718,
@@ -287949,7 +287931,7 @@
           "literal": "BNY"
         },
         {
-          "item": 15,
+          "item": 14,
           "cod": "BNY-ME-200",
           "prod": "Mensula",
           "long": 163,
@@ -287967,7 +287949,7 @@
           "literal": "BNY"
         },
         {
-          "item": 16,
+          "item": 15,
           "cod": "BNY-ME-201",
           "prod": "Mensula",
           "long": 183,
@@ -287985,7 +287967,7 @@
           "literal": "BNY"
         },
         {
-          "item": 17,
+          "item": 16,
           "cod": "BNY-MF-200",
           "prod": "Mano Francesa",
           "long": 770,
@@ -288003,7 +287985,7 @@
           "literal": "BNY"
         },
         {
-          "item": 18,
+          "item": 17,
           "cod": "BNY-PL-200",
           "prod": "Placa",
           "long": 200,
@@ -288021,7 +288003,7 @@
           "literal": "BNY"
         },
         {
-          "item": 19,
+          "item": 18,
           "cod": "BNY-PL-201",
           "prod": "Placa",
           "long": 200,
@@ -288039,7 +288021,7 @@
           "literal": "BNY"
         },
         {
-          "item": 20,
+          "item": 19,
           "cod": "BNY-PL-202",
           "prod": "Placa",
           "long": 240,
@@ -288057,7 +288039,7 @@
           "literal": "BNY"
         },
         {
-          "item": 21,
+          "item": 20,
           "cod": "BNY-PL-203",
           "prod": "Placa",
           "long": 270,
@@ -288075,25 +288057,25 @@
           "literal": "BNY"
         },
         {
-          "item": 22,
+          "item": 21,
           "cod": "BNY-PTC-200",
           "prod": "Pilar Tubo Caño",
           "long": 7173,
           "cant": 1,
-          "peso": 491.82,
+          "peso": 503.08,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 491.82,
+          "arm_pend_peso": 503.08,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 491.82,
+          "pint_pend_peso": 503.08,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 491.82,
+          "env_pend_peso": 503.08,
           "literal": "BNY"
         },
         {
-          "item": 23,
+          "item": 22,
           "cod": "BNY-PTC-201",
           "prod": "Pilar Tubo Caño",
           "long": 3513,
@@ -288111,7 +288093,7 @@
           "literal": "BNY"
         },
         {
-          "item": 24,
+          "item": 23,
           "cod": "BNY-SC-200",
           "prod": "Soporte Cruz",
           "long": 125,
@@ -288129,7 +288111,7 @@
           "literal": "BNY"
         },
         {
-          "item": 25,
+          "item": 24,
           "cod": "BNY-SC-201",
           "prod": "Soporte Cruz",
           "long": 125,
@@ -288147,7 +288129,7 @@
           "literal": "BNY"
         },
         {
-          "item": 26,
+          "item": 25,
           "cod": "BNY-SP-200",
           "prod": "SOPORTE",
           "long": 4500,
@@ -288165,7 +288147,7 @@
           "literal": "BNY"
         },
         {
-          "item": 27,
+          "item": 26,
           "cod": "BNY-SP-201",
           "prod": "SOPORTE",
           "long": 1000,
@@ -288183,7 +288165,7 @@
           "literal": "BNY"
         },
         {
-          "item": 28,
+          "item": 27,
           "cod": "BNY-SP-202",
           "prod": "SOPORTE",
           "long": 1700,
@@ -288201,7 +288183,7 @@
           "literal": "BNY"
         },
         {
-          "item": 29,
+          "item": 28,
           "cod": "BNY-SP-203",
           "prod": "SOPORTE",
           "long": 200,
@@ -288219,7 +288201,7 @@
           "literal": "BNY"
         },
         {
-          "item": 30,
+          "item": 29,
           "cod": "BNY-VST-200",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 1848,
@@ -288237,7 +288219,7 @@
           "literal": "BNY"
         },
         {
-          "item": 31,
+          "item": 30,
           "cod": "BNY-VST-201",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2540,
@@ -288255,7 +288237,7 @@
           "literal": "BNY"
         },
         {
-          "item": 32,
+          "item": 31,
           "cod": "BNY-VST-202",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 5240,
@@ -288273,7 +288255,7 @@
           "literal": "BNY"
         },
         {
-          "item": 33,
+          "item": 32,
           "cod": "BNY-VTI-200",
           "prod": "Viga Techo IS",
           "long": 13399,
@@ -288291,7 +288273,7 @@
           "literal": "BNY"
         },
         {
-          "item": 34,
+          "item": 33,
           "cod": "BNY-VTI-201",
           "prod": "Viga Techo IS",
           "long": 12439,
@@ -288309,7 +288291,7 @@
           "literal": "BNY"
         },
         {
-          "item": 35,
+          "item": 34,
           "cod": "BNY-VTR-200",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 13392,
@@ -288327,7 +288309,7 @@
           "literal": "BNY"
         },
         {
-          "item": 36,
+          "item": 35,
           "cod": "BNY-VTR-201",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 8242,
@@ -288345,7 +288327,7 @@
           "literal": "BNY"
         },
         {
-          "item": 37,
+          "item": 36,
           "cod": "BNY-VTR-202",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 10116,
@@ -288363,7 +288345,7 @@
           "literal": "BNY"
         },
         {
-          "item": 38,
+          "item": 37,
           "cod": "BNY-VTR-203",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 12403,
@@ -288381,7 +288363,7 @@
           "literal": "BNY"
         },
         {
-          "item": 39,
+          "item": 38,
           "cod": "BNY-VTR-204",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 12403,
@@ -288399,7 +288381,7 @@
           "literal": "BNY"
         },
         {
-          "item": 40,
+          "item": 39,
           "cod": "BNY-CH-100",
           "prod": "Cruz Horizontal",
           "long": 2366,
@@ -288417,7 +288399,7 @@
           "literal": "BNY"
         },
         {
-          "item": 41,
+          "item": 40,
           "cod": "BNY-CH-101",
           "prod": "Cruz Horizontal",
           "long": 4826,
@@ -288435,7 +288417,7 @@
           "literal": "BNY"
         },
         {
-          "item": 42,
+          "item": 41,
           "cod": "BNY-CH-102",
           "prod": "Cruz Horizontal",
           "long": 1832,
@@ -288453,7 +288435,7 @@
           "literal": "BNY"
         },
         {
-          "item": 43,
+          "item": 42,
           "cod": "BNY-CH-103",
           "prod": "Cruz Horizontal",
           "long": 3737,
@@ -288471,7 +288453,7 @@
           "literal": "BNY"
         },
         {
-          "item": 44,
+          "item": 43,
           "cod": "BNY-CH-104",
           "prod": "Cruz Horizontal",
           "long": 3737,
@@ -288489,7 +288471,7 @@
           "literal": "BNY"
         },
         {
-          "item": 45,
+          "item": 44,
           "cod": "BNY-CH-105",
           "prod": "Cruz Horizontal",
           "long": 2377,
@@ -288507,7 +288489,7 @@
           "literal": "BNY"
         },
         {
-          "item": 46,
+          "item": 45,
           "cod": "BNY-CH-106",
           "prod": "Cruz Horizontal",
           "long": 1839,
@@ -288525,7 +288507,7 @@
           "literal": "BNY"
         },
         {
-          "item": 47,
+          "item": 46,
           "cod": "BNY-CH-107",
           "prod": "Cruz Horizontal",
           "long": 2442,
@@ -288543,7 +288525,7 @@
           "literal": "BNY"
         },
         {
-          "item": 48,
+          "item": 47,
           "cod": "BNY-CH-108",
           "prod": "Cruz Horizontal",
           "long": 4982,
@@ -288561,7 +288543,7 @@
           "literal": "BNY"
         },
         {
-          "item": 49,
+          "item": 48,
           "cod": "BNY-CH-109",
           "prod": "Cruz Horizontal",
           "long": 2454,
@@ -288579,7 +288561,7 @@
           "literal": "BNY"
         },
         {
-          "item": 50,
+          "item": 49,
           "cod": "BNY-CR-100",
           "prod": "Correa Techo",
           "long": 2885,
@@ -288597,7 +288579,7 @@
           "literal": "BNY"
         },
         {
-          "item": 51,
+          "item": 50,
           "cod": "BNY-CR-101",
           "prod": "Correa Techo",
           "long": 2969,
@@ -288615,7 +288597,7 @@
           "literal": "BNY"
         },
         {
-          "item": 52,
+          "item": 51,
           "cod": "BNY-CR-102",
           "prod": "Correa Techo",
           "long": 3359,
@@ -288633,7 +288615,7 @@
           "literal": "BNY"
         },
         {
-          "item": 53,
+          "item": 52,
           "cod": "BNY-CR-103",
           "prod": "Correa Techo",
           "long": 3059,
@@ -288651,7 +288633,7 @@
           "literal": "BNY"
         },
         {
-          "item": 54,
+          "item": 53,
           "cod": "BNY-CR-104",
           "prod": "Correa Techo",
           "long": 2000,
@@ -288669,7 +288651,7 @@
           "literal": "BNY"
         },
         {
-          "item": 55,
+          "item": 54,
           "cod": "BNY-CR-105",
           "prod": "Correa Techo",
           "long": 1020,
@@ -288687,7 +288669,7 @@
           "literal": "BNY"
         },
         {
-          "item": 56,
+          "item": 55,
           "cod": "BNY-CR-106",
           "prod": "Correa Techo",
           "long": 2835,
@@ -288705,7 +288687,7 @@
           "literal": "BNY"
         },
         {
-          "item": 57,
+          "item": 56,
           "cod": "BNY-CR-107",
           "prod": "Correa Techo",
           "long": 2885,
@@ -288723,7 +288705,7 @@
           "literal": "BNY"
         },
         {
-          "item": 58,
+          "item": 57,
           "cod": "BNY-CV-100",
           "prod": "Cruz Vertical",
           "long": 3864,
@@ -288741,7 +288723,7 @@
           "literal": "BNY"
         },
         {
-          "item": 59,
+          "item": 58,
           "cod": "BNY-CV-101",
           "prod": "Cruz Vertical",
           "long": 3915,
@@ -288759,7 +288741,7 @@
           "literal": "BNY"
         },
         {
-          "item": 60,
+          "item": 59,
           "cod": "BNY-CV-102",
           "prod": "Cruz Vertical",
           "long": 3921,
@@ -288777,7 +288759,7 @@
           "literal": "BNY"
         },
         {
-          "item": 61,
+          "item": 60,
           "cod": "BNY-CV-103",
           "prod": "Cruz Vertical",
           "long": 4311,
@@ -288795,7 +288777,7 @@
           "literal": "BNY"
         },
         {
-          "item": 62,
+          "item": 61,
           "cod": "BNY-CV-104",
           "prod": "Cruz Vertical",
           "long": 3725,
@@ -288813,7 +288795,7 @@
           "literal": "BNY"
         },
         {
-          "item": 63,
+          "item": 62,
           "cod": "BNY-CV-105",
           "prod": "Cruz Vertical",
           "long": 3986,
@@ -288831,7 +288813,7 @@
           "literal": "BNY"
         },
         {
-          "item": 64,
+          "item": 63,
           "cod": "BNY-CV-106",
           "prod": "Cruz Vertical",
           "long": 3276,
@@ -288849,7 +288831,7 @@
           "literal": "BNY"
         },
         {
-          "item": 65,
+          "item": 64,
           "cod": "BNY-CV-107",
           "prod": "Cruz Vertical",
           "long": 3729,
@@ -288867,7 +288849,7 @@
           "literal": "BNY"
         },
         {
-          "item": 66,
+          "item": 65,
           "cod": "BNY-CV-108",
           "prod": "Cruz Vertical",
           "long": 3725,
@@ -288885,7 +288867,7 @@
           "literal": "BNY"
         },
         {
-          "item": 67,
+          "item": 66,
           "cod": "BNY-CV-109",
           "prod": "Cruz Vertical",
           "long": 3728,
@@ -288903,7 +288885,7 @@
           "literal": "BNY"
         },
         {
-          "item": 68,
+          "item": 67,
           "cod": "BNY-CV-110",
           "prod": "Cruz Vertical",
           "long": 3705,
@@ -288921,7 +288903,7 @@
           "literal": "BNY"
         },
         {
-          "item": 69,
+          "item": 68,
           "cod": "BNY-CV-111",
           "prod": "Cruz Vertical",
           "long": 3705,
@@ -288939,7 +288921,7 @@
           "literal": "BNY"
         },
         {
-          "item": 70,
+          "item": 69,
           "cod": "BNY-CV-112",
           "prod": "Cruz Vertical",
           "long": 3907,
@@ -288957,7 +288939,7 @@
           "literal": "BNY"
         },
         {
-          "item": 71,
+          "item": 70,
           "cod": "BNY-CV-113",
           "prod": "Cruz Vertical",
           "long": 4470,
@@ -288975,7 +288957,7 @@
           "literal": "BNY"
         },
         {
-          "item": 72,
+          "item": 71,
           "cod": "BNY-CV-114",
           "prod": "Cruz Vertical",
           "long": 2062,
@@ -288993,7 +288975,7 @@
           "literal": "BNY"
         },
         {
-          "item": 73,
+          "item": 72,
           "cod": "BNY-CV-115",
           "prod": "Cruz Vertical",
           "long": 2330,
@@ -289011,7 +288993,7 @@
           "literal": "BNY"
         },
         {
-          "item": 74,
+          "item": 73,
           "cod": "BNY-CV-116",
           "prod": "Cruz Vertical",
           "long": 4438,
@@ -289029,7 +289011,7 @@
           "literal": "BNY"
         },
         {
-          "item": 75,
+          "item": 74,
           "cod": "BNY-CV-117",
           "prod": "Cruz Vertical",
           "long": 3871,
@@ -289047,7 +289029,7 @@
           "literal": "BNY"
         },
         {
-          "item": 76,
+          "item": 75,
           "cod": "BNY-CV-118",
           "prod": "Cruz Vertical",
           "long": 1376,
@@ -289065,7 +289047,7 @@
           "literal": "BNY"
         },
         {
-          "item": 77,
+          "item": 76,
           "cod": "BNY-ME-100",
           "prod": "Mensula",
           "long": 224,
@@ -289083,7 +289065,7 @@
           "literal": "BNY"
         },
         {
-          "item": 78,
+          "item": 77,
           "cod": "BNY-PL-100",
           "prod": "Placa",
           "long": 110,
@@ -289101,7 +289083,7 @@
           "literal": "BNY"
         },
         {
-          "item": 79,
+          "item": 78,
           "cod": "BNY-PL-101",
           "prod": "Placa",
           "long": 90,
@@ -289119,7 +289101,7 @@
           "literal": "BNY"
         },
         {
-          "item": 80,
+          "item": 79,
           "cod": "BNY-PL-102",
           "prod": "Placa",
           "long": 60,
@@ -289137,25 +289119,25 @@
           "literal": "BNY"
         },
         {
-          "item": 81,
+          "item": 80,
           "cod": "BNY-PTC-100",
           "prod": "Pilar Tubo Caño",
           "long": 6585,
-          "cant": 3,
-          "peso": 1382.22,
+          "cant": 1,
+          "peso": 469.17,
           "arm_lib": 0,
-          "arm_pend": 3,
-          "arm_pend_peso": 1382.22,
+          "arm_pend": 1,
+          "arm_pend_peso": 469.17,
           "pint_ok": 0,
-          "pint_pend": 3,
-          "pint_pend_peso": 1382.22,
+          "pint_pend": 1,
+          "pint_pend_peso": 469.17,
           "env_ok": 0,
-          "env_pend": 3,
-          "env_pend_peso": 1382.22,
+          "env_pend": 1,
+          "env_pend_peso": 469.17,
           "literal": "BNY"
         },
         {
-          "item": 82,
+          "item": 81,
           "cod": "BNY-PTC-101",
           "prod": "Pilar Tubo Caño",
           "long": 2925,
@@ -289173,25 +289155,25 @@
           "literal": "BNY"
         },
         {
-          "item": 83,
+          "item": 82,
           "cod": "BNY-PTC-102",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 639.18,
+          "peso": 658.47,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 639.18,
+          "arm_pend_peso": 658.47,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 639.18,
+          "pint_pend_peso": 658.47,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 639.18,
+          "env_pend_peso": 658.47,
           "literal": "BNY"
         },
         {
-          "item": 84,
+          "item": 83,
           "cod": "BNY-PTC-103",
           "prod": "Pilar Tubo Caño",
           "long": 3228,
@@ -289209,7 +289191,7 @@
           "literal": "BNY"
         },
         {
-          "item": 85,
+          "item": 84,
           "cod": "BNY-PTC-104",
           "prod": "Pilar Tubo Caño",
           "long": 3228,
@@ -289227,7 +289209,7 @@
           "literal": "BNY"
         },
         {
-          "item": 86,
+          "item": 85,
           "cod": "BNY-PTC-105",
           "prod": "Pilar Tubo Caño",
           "long": 3228,
@@ -289245,43 +289227,43 @@
           "literal": "BNY"
         },
         {
-          "item": 87,
+          "item": 86,
           "cod": "BNY-PTC-106",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 6,
-          "peso": 3821.58,
+          "cant": 1,
+          "peso": 644.11,
           "arm_lib": 0,
-          "arm_pend": 6,
-          "arm_pend_peso": 3821.58,
+          "arm_pend": 1,
+          "arm_pend_peso": 644.11,
           "pint_ok": 0,
-          "pint_pend": 6,
-          "pint_pend_peso": 3821.58,
+          "pint_pend": 1,
+          "pint_pend_peso": 644.11,
           "env_ok": 0,
-          "env_pend": 6,
-          "env_pend_peso": 3821.58,
+          "env_pend": 1,
+          "env_pend_peso": 644.11,
           "literal": "BNY"
         },
         {
-          "item": 88,
+          "item": 87,
           "cod": "BNY-PTC-107",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 659.67,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 659.67,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 659.67,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 659.67,
           "literal": "BNY"
         },
         {
-          "item": 89,
+          "item": 88,
           "cod": "BNY-PTC-108",
           "prod": "Pilar Tubo Caño",
           "long": 5600,
@@ -289299,169 +289281,169 @@
           "literal": "BNY"
         },
         {
-          "item": 90,
+          "item": 89,
           "cod": "BNY-PTC-109",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 639.18,
+          "peso": 646.36,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 639.18,
+          "arm_pend_peso": 646.36,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 639.18,
+          "pint_pend_peso": 646.36,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 639.18,
+          "env_pend_peso": 646.36,
           "literal": "BNY"
         },
         {
-          "item": 91,
+          "item": 90,
           "cod": "BNY-PTC-110",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 653.53,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 653.53,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 653.53,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 653.53,
           "literal": "BNY"
         },
         {
-          "item": 92,
+          "item": 91,
           "cod": "BNY-PTC-111",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 649.6,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 649.6,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 649.6,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 649.6,
           "literal": "BNY"
         },
         {
-          "item": 93,
+          "item": 92,
           "cod": "BNY-PTC-112",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 649.6,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 649.6,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 649.6,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 649.6,
           "literal": "BNY"
         },
         {
-          "item": 94,
+          "item": 93,
           "cod": "BNY-PTC-113",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 649.6,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 649.6,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 649.6,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 649.6,
           "literal": "BNY"
         },
         {
-          "item": 95,
+          "item": 94,
           "cod": "BNY-PTC-114",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 648.6,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 648.6,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 648.6,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 648.6,
           "literal": "BNY"
         },
         {
-          "item": 96,
+          "item": 95,
           "cod": "BNY-PTC-115",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 649.6,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 649.6,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 649.6,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 649.6,
           "literal": "BNY"
         },
         {
-          "item": 97,
+          "item": 96,
           "cod": "BNY-PTC-116",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 639.18,
+          "peso": 646.36,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 639.18,
+          "arm_pend_peso": 646.36,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 639.18,
+          "pint_pend_peso": 646.36,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 639.18,
+          "env_pend_peso": 646.36,
+          "literal": "BNY"
+        },
+        {
+          "item": 97,
+          "cod": "BNY-PTC-117",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 655.65,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 655.65,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 655.65,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 655.65,
           "literal": "BNY"
         },
         {
           "item": 98,
-          "cod": "BNY-PTC-117",
-          "prod": "Pilar Tubo Caño",
-          "long": 9403,
-          "cant": 5,
-          "peso": 3242.35,
-          "arm_lib": 0,
-          "arm_pend": 5,
-          "arm_pend_peso": 3242.35,
-          "pint_ok": 0,
-          "pint_pend": 5,
-          "pint_pend_peso": 3242.35,
-          "env_ok": 0,
-          "env_pend": 5,
-          "env_pend_peso": 3242.35,
-          "literal": "BNY"
-        },
-        {
-          "item": 99,
           "cod": "BNY-PTC-118",
           "prod": "Pilar Tubo Caño",
           "long": 5743,
@@ -289479,7 +289461,7 @@
           "literal": "BNY"
         },
         {
-          "item": 100,
+          "item": 99,
           "cod": "BNY-PTC-119",
           "prod": "Pilar Tubo Caño",
           "long": 1090,
@@ -289497,25 +289479,25 @@
           "literal": "BNY"
         },
         {
-          "item": 101,
+          "item": 100,
           "cod": "BNY-PTC-120",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 639.18,
+          "peso": 646.36,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 639.18,
+          "arm_pend_peso": 646.36,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 639.18,
+          "pint_pend_peso": 646.36,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 639.18,
+          "env_pend_peso": 646.36,
           "literal": "BNY"
         },
         {
-          "item": 102,
+          "item": 101,
           "cod": "BNY-VAT-100",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3122,
@@ -289533,7 +289515,7 @@
           "literal": "BNY"
         },
         {
-          "item": 103,
+          "item": 102,
           "cod": "BNY-VAT-101",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2822,
@@ -289551,7 +289533,7 @@
           "literal": "BNY"
         },
         {
-          "item": 104,
+          "item": 103,
           "cod": "BNY-VAT-102",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 1757,
@@ -289569,7 +289551,7 @@
           "literal": "BNY"
         },
         {
-          "item": 105,
+          "item": 104,
           "cod": "BNY-VAT-103",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2754,
@@ -289587,7 +289569,7 @@
           "literal": "BNY"
         },
         {
-          "item": 106,
+          "item": 105,
           "cod": "BNY-VAT-104",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2823,
@@ -289605,7 +289587,7 @@
           "literal": "BNY"
         },
         {
-          "item": 107,
+          "item": 106,
           "cod": "BNY-VAT-105",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 1085,
@@ -289623,7 +289605,7 @@
           "literal": "BNY"
         },
         {
-          "item": 108,
+          "item": 107,
           "cod": "BNY-VAT-106",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3161,
@@ -289641,7 +289623,7 @@
           "literal": "BNY"
         },
         {
-          "item": 109,
+          "item": 108,
           "cod": "BNY-VAT-107",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 1840,
@@ -289659,7 +289641,7 @@
           "literal": "BNY"
         },
         {
-          "item": 110,
+          "item": 109,
           "cod": "BNY-VAT-108",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 749,
@@ -289677,7 +289659,7 @@
           "literal": "BNY"
         },
         {
-          "item": 111,
+          "item": 110,
           "cod": "BNY-VAT-109",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2710,
@@ -289695,7 +289677,7 @@
           "literal": "BNY"
         },
         {
-          "item": 112,
+          "item": 111,
           "cod": "BNY-VAT-110",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 1727,
@@ -289713,7 +289695,7 @@
           "literal": "BNY"
         },
         {
-          "item": 113,
+          "item": 112,
           "cod": "BNY-VAT-111",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3085,
@@ -289731,7 +289713,7 @@
           "literal": "BNY"
         },
         {
-          "item": 114,
+          "item": 113,
           "cod": "BNY-VAT-112",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 1165,
@@ -289749,7 +289731,7 @@
           "literal": "BNY"
         },
         {
-          "item": 115,
+          "item": 114,
           "cod": "BNY-VAT-113",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2860,
@@ -289767,7 +289749,7 @@
           "literal": "BNY"
         },
         {
-          "item": 116,
+          "item": 115,
           "cod": "BNY-VAT-114",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 972,
@@ -289785,7 +289767,7 @@
           "literal": "BNY"
         },
         {
-          "item": 117,
+          "item": 116,
           "cod": "BNY-VAT-115",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2716,
@@ -289803,7 +289785,7 @@
           "literal": "BNY"
         },
         {
-          "item": 118,
+          "item": 117,
           "cod": "BNY-VAT-116",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3194,
@@ -289821,7 +289803,7 @@
           "literal": "BNY"
         },
         {
-          "item": 119,
+          "item": 118,
           "cod": "BNY-VAT-117",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 1897,
@@ -289839,7 +289821,7 @@
           "literal": "BNY"
         },
         {
-          "item": 120,
+          "item": 119,
           "cod": "BNY-VPT-100",
           "prod": "Viga Principal tubo o caños",
           "long": 5800,
@@ -289857,7 +289839,7 @@
           "literal": "BNY"
         },
         {
-          "item": 121,
+          "item": 120,
           "cod": "BNY-VPT-101",
           "prod": "Viga Principal tubo o caños",
           "long": 5240,
@@ -289875,7 +289857,7 @@
           "literal": "BNY"
         },
         {
-          "item": 122,
+          "item": 121,
           "cod": "BNY-VST-100",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2740,
@@ -289893,7 +289875,7 @@
           "literal": "BNY"
         },
         {
-          "item": 123,
+          "item": 122,
           "cod": "BNY-VST-101",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2820,
@@ -289911,7 +289893,7 @@
           "literal": "BNY"
         },
         {
-          "item": 124,
+          "item": 123,
           "cod": "BNY-VST-102",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2540,
@@ -289929,7 +289911,7 @@
           "literal": "BNY"
         },
         {
-          "item": 125,
+          "item": 124,
           "cod": "BNY-VST-103",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 1750,
@@ -289947,7 +289929,7 @@
           "literal": "BNY"
         },
         {
-          "item": 126,
+          "item": 125,
           "cod": "BNY-VST-104",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2545,
@@ -289965,7 +289947,7 @@
           "literal": "BNY"
         },
         {
-          "item": 127,
+          "item": 126,
           "cod": "BNY-VST-105",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 5240,
@@ -289983,7 +289965,7 @@
           "literal": "BNY"
         },
         {
-          "item": 128,
+          "item": 127,
           "cod": "BNY-VST-106",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2510,
@@ -290001,7 +289983,7 @@
           "literal": "BNY"
         },
         {
-          "item": 129,
+          "item": 128,
           "cod": "BNY-VST-107",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2750,
@@ -290019,7 +290001,7 @@
           "literal": "BNY"
         },
         {
-          "item": 130,
+          "item": 129,
           "cod": "BNY-VST-108",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2800,
@@ -290037,7 +290019,7 @@
           "literal": "BNY"
         },
         {
-          "item": 131,
+          "item": 130,
           "cod": "BNY-VST-109",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2750,
@@ -290055,7 +290037,7 @@
           "literal": "BNY"
         },
         {
-          "item": 132,
+          "item": 131,
           "cod": "BNY-VTR-100",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 26969,
@@ -290073,7 +290055,7 @@
           "literal": "BNY"
         },
         {
-          "item": 133,
+          "item": 132,
           "cod": "BNY-VTR-101",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 26969,
@@ -290091,7 +290073,7 @@
           "literal": "BNY"
         },
         {
-          "item": 134,
+          "item": 133,
           "cod": "BNY-VTR-102",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 26969,
@@ -290109,7 +290091,7 @@
           "literal": "BNY"
         },
         {
-          "item": 135,
+          "item": 134,
           "cod": "BNY-VTR-103",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 26969,
@@ -290127,7 +290109,7 @@
           "literal": "BNY"
         },
         {
-          "item": 136,
+          "item": 135,
           "cod": "BNY-VTR-104",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 25532,
@@ -290145,7 +290127,7 @@
           "literal": "BNY"
         },
         {
-          "item": 137,
+          "item": 136,
           "cod": "BNY-VTR-105",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 25532,
@@ -290163,7 +290145,7 @@
           "literal": "BNY"
         },
         {
-          "item": 138,
+          "item": 137,
           "cod": "BNY-VTR-106",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 25532,
@@ -290181,7 +290163,7 @@
           "literal": "BNY"
         },
         {
-          "item": 139,
+          "item": 138,
           "cod": "BNY-VTT-102",
           "prod": "Viga de techo de tubos",
           "long": 19029,
@@ -290199,7 +290181,7 @@
           "literal": "BNY"
         },
         {
-          "item": 140,
+          "item": 139,
           "cod": "BNY-VTT-103",
           "prod": "Viga de techo de tubos",
           "long": 27041,
@@ -290217,7 +290199,205 @@
           "literal": "BNY"
         },
         {
+          "item": 140,
+          "cod": "BNY-PTC-127",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 645.11,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 645.11,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 645.11,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 645.11,
+          "literal": "BNY"
+        },
+        {
           "item": 141,
+          "cod": "BNY-PTC-126",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 645.11,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 645.11,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 645.11,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 645.11,
+          "literal": "BNY"
+        },
+        {
+          "item": 142,
+          "cod": "BNY-PTC-129",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 655.65,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 655.65,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 655.65,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 655.65,
+          "literal": "BNY"
+        },
+        {
+          "item": 143,
+          "cod": "BNY-PTC-122",
+          "prod": "Pilar Tubo Caño",
+          "long": 6585,
+          "cant": 1,
+          "peso": 468.42,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 468.42,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 468.42,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 468.42,
+          "literal": "BNY"
+        },
+        {
+          "item": 144,
+          "cod": "BNY-PTC-124",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 645.11,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 645.11,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 645.11,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 645.11,
+          "literal": "BNY"
+        },
+        {
+          "item": 145,
+          "cod": "BNY-PTC-125",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 649.04,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 649.04,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 649.04,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 649.04,
+          "literal": "BNY"
+        },
+        {
+          "item": 146,
+          "cod": "BNY-PTC-121",
+          "prod": "Pilar Tubo Caño",
+          "long": 6585,
+          "cant": 1,
+          "peso": 470.97,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 470.97,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 470.97,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 470.97,
+          "literal": "BNY"
+        },
+        {
+          "item": 147,
+          "cod": "BNY-PTC-131",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 655.65,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 655.65,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 655.65,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 655.65,
+          "literal": "BNY"
+        },
+        {
+          "item": 148,
+          "cod": "BNY-PTC-128",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 655.65,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 655.65,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 655.65,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 655.65,
+          "literal": "BNY"
+        },
+        {
+          "item": 149,
+          "cod": "BNY-PTC-123",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 655.19,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 655.19,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 655.19,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 655.19,
+          "literal": "BNY"
+        },
+        {
+          "item": 150,
+          "cod": "BNY-PTC-130",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 656.64,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 656.64,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 656.64,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 656.64,
+          "literal": "BNY"
+        },
+        {
+          "item": 151,
           "cod": "BNY-CH-1",
           "prod": "Cruz Horizontal",
           "long": 2472,
@@ -290235,7 +290415,7 @@
           "literal": "BNY"
         },
         {
-          "item": 142,
+          "item": 152,
           "cod": "BNY-CH-2",
           "prod": "Cruz Horizontal",
           "long": 5041,
@@ -290253,7 +290433,7 @@
           "literal": "BNY"
         },
         {
-          "item": 143,
+          "item": 153,
           "cod": "BNY-CH-3",
           "prod": "Cruz Horizontal",
           "long": 2479,
@@ -290271,7 +290451,7 @@
           "literal": "BNY"
         },
         {
-          "item": 144,
+          "item": 154,
           "cod": "BNY-CH-4",
           "prod": "Cruz Horizontal",
           "long": 2856,
@@ -290289,7 +290469,7 @@
           "literal": "BNY"
         },
         {
-          "item": 145,
+          "item": 155,
           "cod": "BNY-CH-5",
           "prod": "Cruz Horizontal",
           "long": 5704,
@@ -290307,7 +290487,7 @@
           "literal": "BNY"
         },
         {
-          "item": 146,
+          "item": 156,
           "cod": "BNY-CH-6",
           "prod": "Cruz Horizontal",
           "long": 2819,
@@ -290325,7 +290505,7 @@
           "literal": "BNY"
         },
         {
-          "item": 147,
+          "item": 157,
           "cod": "BNY-CH-7",
           "prod": "Cruz Horizontal",
           "long": 2839,
@@ -290343,7 +290523,7 @@
           "literal": "BNY"
         },
         {
-          "item": 148,
+          "item": 158,
           "cod": "BNY-CH-8",
           "prod": "Cruz Horizontal",
           "long": 5741,
@@ -290361,7 +290541,7 @@
           "literal": "BNY"
         },
         {
-          "item": 149,
+          "item": 159,
           "cod": "BNY-CH-9",
           "prod": "Cruz Horizontal",
           "long": 2618,
@@ -290379,7 +290559,7 @@
           "literal": "BNY"
         },
         {
-          "item": 150,
+          "item": 160,
           "cod": "BNY-CH-10",
           "prod": "Cruz Horizontal",
           "long": 2270,
@@ -290397,7 +290577,7 @@
           "literal": "BNY"
         },
         {
-          "item": 151,
+          "item": 161,
           "cod": "BNY-CH-11",
           "prod": "Cruz Horizontal",
           "long": 5268,
@@ -290415,7 +290595,7 @@
           "literal": "BNY"
         },
         {
-          "item": 152,
+          "item": 162,
           "cod": "BNY-CH-12",
           "prod": "Cruz Horizontal",
           "long": 4591,
@@ -290433,7 +290613,7 @@
           "literal": "BNY"
         },
         {
-          "item": 153,
+          "item": 163,
           "cod": "BNY-CH-13",
           "prod": "Cruz Horizontal",
           "long": 2589,
@@ -290451,7 +290631,7 @@
           "literal": "BNY"
         },
         {
-          "item": 154,
+          "item": 164,
           "cod": "BNY-CH-14",
           "prod": "Cruz Horizontal",
           "long": 2242,
@@ -290469,7 +290649,7 @@
           "literal": "BNY"
         },
         {
-          "item": 155,
+          "item": 165,
           "cod": "BNY-CR-1",
           "prod": "Correa Techo",
           "long": 3275,
@@ -290487,7 +290667,7 @@
           "literal": "BNY"
         },
         {
-          "item": 156,
+          "item": 166,
           "cod": "BNY-CR-2",
           "prod": "Correa Techo",
           "long": 2939,
@@ -290505,7 +290685,7 @@
           "literal": "BNY"
         },
         {
-          "item": 157,
+          "item": 167,
           "cod": "BNY-CR-3",
           "prod": "Correa Techo",
           "long": 3024,
@@ -290523,7 +290703,7 @@
           "literal": "BNY"
         },
         {
-          "item": 158,
+          "item": 168,
           "cod": "BNY-CR-4",
           "prod": "Correa Techo",
           "long": 5012,
@@ -290541,7 +290721,7 @@
           "literal": "BNY"
         },
         {
-          "item": 159,
+          "item": 169,
           "cod": "BNY-CV-1",
           "prod": "Cruz Vertical",
           "long": 4657,
@@ -290559,7 +290739,7 @@
           "literal": "BNY"
         },
         {
-          "item": 160,
+          "item": 170,
           "cod": "BNY-CV-2",
           "prod": "Cruz Vertical",
           "long": 4120,
@@ -290577,7 +290757,7 @@
           "literal": "BNY"
         },
         {
-          "item": 161,
+          "item": 171,
           "cod": "BNY-CV-3",
           "prod": "Cruz Vertical",
           "long": 3893,
@@ -290595,7 +290775,7 @@
           "literal": "BNY"
         },
         {
-          "item": 162,
+          "item": 172,
           "cod": "BNY-CV-4",
           "prod": "Cruz Vertical",
           "long": 4463,
@@ -290613,7 +290793,7 @@
           "literal": "BNY"
         },
         {
-          "item": 163,
+          "item": 173,
           "cod": "BNY-CV-5",
           "prod": "Cruz Vertical",
           "long": 3900,
@@ -290631,7 +290811,7 @@
           "literal": "BNY"
         },
         {
-          "item": 164,
+          "item": 174,
           "cod": "BNY-CV-6",
           "prod": "Cruz Vertical",
           "long": 4445,
@@ -290649,7 +290829,7 @@
           "literal": "BNY"
         },
         {
-          "item": 165,
+          "item": 175,
           "cod": "BNY-CV-7",
           "prod": "Cruz Vertical",
           "long": 3879,
@@ -290667,7 +290847,7 @@
           "literal": "BNY"
         },
         {
-          "item": 166,
+          "item": 176,
           "cod": "BNY-CV-8",
           "prod": "Cruz Vertical",
           "long": 3904,
@@ -290685,7 +290865,7 @@
           "literal": "BNY"
         },
         {
-          "item": 167,
+          "item": 177,
           "cod": "BNY-CV-9",
           "prod": "Cruz Vertical",
           "long": 4462,
@@ -290703,7 +290883,7 @@
           "literal": "BNY"
         },
         {
-          "item": 168,
+          "item": 178,
           "cod": "BNY-CV-10",
           "prod": "Cruz Vertical",
           "long": 5015,
@@ -290721,7 +290901,7 @@
           "literal": "BNY"
         },
         {
-          "item": 169,
+          "item": 179,
           "cod": "BNY-CV-11",
           "prod": "Cruz Vertical",
           "long": 4442,
@@ -290739,7 +290919,7 @@
           "literal": "BNY"
         },
         {
-          "item": 170,
+          "item": 180,
           "cod": "BNY-CV-12",
           "prod": "Cruz Vertical",
           "long": 4239,
@@ -290757,7 +290937,7 @@
           "literal": "BNY"
         },
         {
-          "item": 171,
+          "item": 181,
           "cod": "BNY-CV-13",
           "prod": "Cruz Vertical",
           "long": 4246,
@@ -290775,7 +290955,7 @@
           "literal": "BNY"
         },
         {
-          "item": 172,
+          "item": 182,
           "cod": "BNY-ME-1",
           "prod": "Mensula",
           "long": 224,
@@ -290793,7 +290973,7 @@
           "literal": "BNY"
         },
         {
-          "item": 173,
+          "item": 183,
           "cod": "BNY-PL-1",
           "prod": "Placa",
           "long": 270,
@@ -290811,43 +290991,43 @@
           "literal": "BNY"
         },
         {
-          "item": 174,
+          "item": 184,
           "cod": "BNY-PTC-1",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 639.18,
+          "peso": 651.66,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 639.18,
+          "arm_pend_peso": 651.66,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 639.18,
+          "pint_pend_peso": 651.66,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 639.18,
+          "env_pend_peso": 651.66,
           "literal": "BNY"
         },
         {
-          "item": 175,
+          "item": 185,
           "cod": "BNY-PTC-2",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 3,
-          "peso": 1945.41,
+          "cant": 1,
+          "peso": 660.94,
           "arm_lib": 0,
-          "arm_pend": 3,
-          "arm_pend_peso": 1945.41,
+          "arm_pend": 1,
+          "arm_pend_peso": 660.94,
           "pint_ok": 0,
-          "pint_pend": 3,
-          "pint_pend_peso": 1945.41,
+          "pint_pend": 1,
+          "pint_pend_peso": 660.94,
           "env_ok": 0,
-          "env_pend": 3,
-          "env_pend_peso": 1945.41,
+          "env_pend": 1,
+          "env_pend_peso": 660.94,
           "literal": "BNY"
         },
         {
-          "item": 176,
+          "item": 186,
           "cod": "BNY-PTC-3",
           "prod": "Pilar Tubo Caño",
           "long": 5743,
@@ -290865,43 +291045,43 @@
           "literal": "BNY"
         },
         {
-          "item": 177,
+          "item": 187,
           "cod": "BNY-PTC-4",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.64,
+          "peso": 654.12,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.64,
+          "arm_pend_peso": 654.12,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.64,
+          "pint_pend_peso": 654.12,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.64,
+          "env_pend_peso": 654.12,
           "literal": "BNY"
         },
         {
-          "item": 178,
+          "item": 188,
           "cod": "BNY-PTC-5",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 649.71,
+          "peso": 662.19,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 649.71,
+          "arm_pend_peso": 662.19,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 649.71,
+          "pint_pend_peso": 662.19,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 649.71,
+          "env_pend_peso": 662.19,
           "literal": "BNY"
         },
         {
-          "item": 179,
+          "item": 189,
           "cod": "BNY-PTC-6",
           "prod": "Pilar Tubo Caño",
           "long": 5600,
@@ -290919,43 +291099,43 @@
           "literal": "BNY"
         },
         {
-          "item": 180,
+          "item": 190,
           "cod": "BNY-PTC-7",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.64,
+          "peso": 654.12,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.64,
+          "arm_pend_peso": 654.12,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.64,
+          "pint_pend_peso": 654.12,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.64,
+          "env_pend_peso": 654.12,
           "literal": "BNY"
         },
         {
-          "item": 181,
+          "item": 191,
           "cod": "BNY-PTC-8",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.64,
+          "peso": 654.12,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.64,
+          "arm_pend_peso": 654.12,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.64,
+          "pint_pend_peso": 654.12,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.64,
+          "env_pend_peso": 654.12,
           "literal": "BNY"
         },
         {
-          "item": 182,
+          "item": 192,
           "cod": "BNY-PTC-9",
           "prod": "Pilar Tubo Caño",
           "long": 5600,
@@ -290973,61 +291153,61 @@
           "literal": "BNY"
         },
         {
-          "item": 183,
+          "item": 193,
           "cod": "BNY-PTC-10",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.64,
+          "peso": 651.32,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.64,
+          "arm_pend_peso": 651.32,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.64,
+          "pint_pend_peso": 651.32,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.64,
+          "env_pend_peso": 651.32,
           "literal": "BNY"
         },
         {
-          "item": 184,
+          "item": 194,
           "cod": "BNY-PTC-11",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 641.42,
+          "peso": 651.09,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 641.42,
+          "arm_pend_peso": 651.09,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 641.42,
+          "pint_pend_peso": 651.09,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 641.42,
+          "env_pend_peso": 651.09,
           "literal": "BNY"
         },
         {
-          "item": 185,
+          "item": 195,
           "cod": "BNY-PTC-12",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
           "cant": 1,
-          "peso": 636.93,
+          "peso": 654.96,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 636.93,
+          "arm_pend_peso": 654.96,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 636.93,
+          "pint_pend_peso": 654.96,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 636.93,
+          "env_pend_peso": 654.96,
           "literal": "BNY"
         },
         {
-          "item": 186,
+          "item": 196,
           "cod": "BNY-PTC-13",
           "prod": "Pilar Tubo Caño",
           "long": 3405,
@@ -291045,25 +291225,25 @@
           "literal": "BNY"
         },
         {
-          "item": 187,
+          "item": 197,
           "cod": "BNY-PTC-14",
           "prod": "Pilar Tubo Caño",
           "long": 7065,
           "cant": 1,
-          "peso": 492.4,
+          "peso": 499.58,
           "arm_lib": 0,
           "arm_pend": 1,
-          "arm_pend_peso": 492.4,
+          "arm_pend_peso": 499.58,
           "pint_ok": 0,
           "pint_pend": 1,
-          "pint_pend_peso": 492.4,
+          "pint_pend_peso": 499.58,
           "env_ok": 0,
           "env_pend": 1,
-          "env_pend_peso": 492.4,
+          "env_pend_peso": 499.58,
           "literal": "BNY"
         },
         {
-          "item": 188,
+          "item": 198,
           "cod": "BNY-PTC-15",
           "prod": "Pilar Tubo Caño",
           "long": 3565,
@@ -291081,7 +291261,7 @@
           "literal": "BNY"
         },
         {
-          "item": 189,
+          "item": 199,
           "cod": "BNY-PTC-16",
           "prod": "Pilar Tubo Caño",
           "long": 3565,
@@ -291099,7 +291279,7 @@
           "literal": "BNY"
         },
         {
-          "item": 190,
+          "item": 200,
           "cod": "BNY-SP-1",
           "prod": "SOPORTE",
           "long": 225,
@@ -291117,7 +291297,7 @@
           "literal": "BNY"
         },
         {
-          "item": 191,
+          "item": 201,
           "cod": "BNY-VAT-1",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3400,
@@ -291135,7 +291315,7 @@
           "literal": "BNY"
         },
         {
-          "item": 192,
+          "item": 202,
           "cod": "BNY-VAT-2",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 2792,
@@ -291153,7 +291333,7 @@
           "literal": "BNY"
         },
         {
-          "item": 193,
+          "item": 203,
           "cod": "BNY-VAT-3",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3889,
@@ -291171,7 +291351,7 @@
           "literal": "BNY"
         },
         {
-          "item": 194,
+          "item": 204,
           "cod": "BNY-VAT-4",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3337,
@@ -291189,7 +291369,7 @@
           "literal": "BNY"
         },
         {
-          "item": 195,
+          "item": 205,
           "cod": "BNY-VAT-5",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3007,
@@ -291207,7 +291387,7 @@
           "literal": "BNY"
         },
         {
-          "item": 196,
+          "item": 206,
           "cod": "BNY-VAT-6",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3926,
@@ -291225,7 +291405,7 @@
           "literal": "BNY"
         },
         {
-          "item": 197,
+          "item": 207,
           "cod": "BNY-VAT-7",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3447,
@@ -291243,7 +291423,7 @@
           "literal": "BNY"
         },
         {
-          "item": 198,
+          "item": 208,
           "cod": "BNY-VAT-8",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3299,
@@ -291261,7 +291441,7 @@
           "literal": "BNY"
         },
         {
-          "item": 199,
+          "item": 209,
           "cod": "BNY-VAT-9",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 3017,
@@ -291279,7 +291459,7 @@
           "literal": "BNY"
         },
         {
-          "item": 200,
+          "item": 210,
           "cod": "BNY-VPT-1",
           "prod": "Viga Principal tubo o caños",
           "long": 5740,
@@ -291297,7 +291477,7 @@
           "literal": "BNY"
         },
         {
-          "item": 201,
+          "item": 211,
           "cod": "BNY-VPT-2",
           "prod": "Viga Principal tubo o caños",
           "long": 8990,
@@ -291315,7 +291495,7 @@
           "literal": "BNY"
         },
         {
-          "item": 202,
+          "item": 212,
           "cod": "BNY-VST-1",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 3090,
@@ -291333,7 +291513,7 @@
           "literal": "BNY"
         },
         {
-          "item": 203,
+          "item": 213,
           "cod": "BNY-VST-2",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2790,
@@ -291351,7 +291531,7 @@
           "literal": "BNY"
         },
         {
-          "item": 204,
+          "item": 214,
           "cod": "BNY-VST-3",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2760,
@@ -291369,7 +291549,7 @@
           "literal": "BNY"
         },
         {
-          "item": 205,
+          "item": 215,
           "cod": "BNY-VST-4",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 2795,
@@ -291387,7 +291567,7 @@
           "literal": "BNY"
         },
         {
-          "item": 206,
+          "item": 216,
           "cod": "BNY-VST-5",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 5740,
@@ -291405,7 +291585,7 @@
           "literal": "BNY"
         },
         {
-          "item": 207,
+          "item": 217,
           "cod": "BNY-VST-6",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 1360,
@@ -291423,7 +291603,7 @@
           "literal": "BNY"
         },
         {
-          "item": 208,
+          "item": 218,
           "cod": "BNY-VST-7",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 886,
@@ -291441,7 +291621,7 @@
           "literal": "BNY"
         },
         {
-          "item": 209,
+          "item": 219,
           "cod": "BNY-VST-8",
           "prod": "Viga Secundaria Tubo o caños",
           "long": 3930,
@@ -291459,7 +291639,7 @@
           "literal": "BNY"
         },
         {
-          "item": 210,
+          "item": 220,
           "cod": "BNY-VTR-1",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 22145,
@@ -291477,7 +291657,7 @@
           "literal": "BNY"
         },
         {
-          "item": 211,
+          "item": 221,
           "cod": "BNY-VTR-2",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 22145,
@@ -291495,7 +291675,7 @@
           "literal": "BNY"
         },
         {
-          "item": 212,
+          "item": 222,
           "cod": "BNY-VTR-3",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 22145,
@@ -291513,7 +291693,7 @@
           "literal": "BNY"
         },
         {
-          "item": 213,
+          "item": 223,
           "cod": "BNY-VTR-4",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 22145,
@@ -291531,7 +291711,7 @@
           "literal": "BNY"
         },
         {
-          "item": 214,
+          "item": 224,
           "cod": "BNY-VTR-5",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 17620,
@@ -291549,7 +291729,7 @@
           "literal": "BNY"
         },
         {
-          "item": 215,
+          "item": 225,
           "cod": "BNY-VTT-1",
           "prod": "Viga de techo de tubos",
           "long": 22216,
@@ -291567,7 +291747,43 @@
           "literal": "BNY"
         },
         {
-          "item": 216,
+          "item": 226,
+          "cod": "BNY-PTC-17",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 660.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 660.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 660.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 660.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 227,
+          "cod": "BNY-PTC-18",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "peso": 660.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 660.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 660.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 660.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 228,
           "cod": "BNY-PTC-400",
           "prod": "Pilar Tubo Caño",
           "long": 1010,
@@ -291582,6 +291798,672 @@
           "env_ok": 0,
           "env_pend": 5,
           "env_pend_peso": 348.9,
+          "literal": "BNY"
+        },
+        {
+          "item": 229,
+          "cod": ".R.BNY-PL-300",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": ".R.BNY"
+        },
+        {
+          "item": 230,
+          "cod": "BNY-PL-301",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": "BNY"
+        },
+        {
+          "item": 231,
+          "cod": "BNY-PL-302",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": "BNY"
+        },
+        {
+          "item": 232,
+          "cod": "BNY-PL-303",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": "BNY"
+        },
+        {
+          "item": 233,
+          "cod": "BNY-PL-304",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": "BNY"
+        },
+        {
+          "item": 234,
+          "cod": "BNY-PL-305",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": "BNY"
+        },
+        {
+          "item": 235,
+          "cod": "BNY-PL-306",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
+          "literal": "BNY"
+        },
+        {
+          "item": 236,
+          "cod": "BNY-PL-307",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 22.44,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 22.44,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 22.44,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 22.44,
+          "literal": "BNY"
+        },
+        {
+          "item": 237,
+          "cod": "BNY-PL-308",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 22.44,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 22.44,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 22.44,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 22.44,
+          "literal": "BNY"
+        },
+        {
+          "item": 238,
+          "cod": "BNY-PL-309",
+          "prod": "Placa",
+          "long": 520,
+          "cant": 1,
+          "peso": 30.79,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 30.79,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 30.79,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 30.79,
+          "literal": "BNY"
+        },
+        {
+          "item": 239,
+          "cod": "BNY-PL-310",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 240,
+          "cod": "BNY-PL-311",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "peso": 24.02,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 24.02,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 24.02,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 24.02,
+          "literal": "BNY"
+        },
+        {
+          "item": 241,
+          "cod": "BNY-PL-312",
+          "prod": "Placa",
+          "long": 410,
+          "cant": 1,
+          "peso": 23,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 23,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 23,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 23,
+          "literal": "BNY"
+        },
+        {
+          "item": 242,
+          "cod": "BNY-PL-313",
+          "prod": "Placa",
+          "long": 410,
+          "cant": 1,
+          "peso": 20.44,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.44,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.44,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.44,
+          "literal": "BNY"
+        },
+        {
+          "item": 243,
+          "cod": "BNY-PL-314",
+          "prod": "Placa",
+          "long": 550,
+          "cant": 1,
+          "peso": 30.17,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 30.17,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 30.17,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 30.17,
+          "literal": "BNY"
+        },
+        {
+          "item": 244,
+          "cod": "BNY-PL-315",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 21.19,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 21.19,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 21.19,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 21.19,
+          "literal": "BNY"
+        },
+        {
+          "item": 245,
+          "cod": "BNY-PL-316",
+          "prod": "Placa",
+          "long": 570,
+          "cant": 1,
+          "peso": 29.13,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 29.13,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 29.13,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 29.13,
+          "literal": "BNY"
+        },
+        {
+          "item": 246,
+          "cod": "BNY-PL-317",
+          "prod": "Placa",
+          "long": 570,
+          "cant": 1,
+          "peso": 29.13,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 29.13,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 29.13,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 29.13,
+          "literal": "BNY"
+        },
+        {
+          "item": 247,
+          "cod": "BNY-PL-318",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 248,
+          "cod": "BNY-PL-319",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "peso": 23.44,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 23.44,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 23.44,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 23.44,
+          "literal": "BNY"
+        },
+        {
+          "item": 249,
+          "cod": "BNY-PL-320",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "peso": 20.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 250,
+          "cod": "BNY-PL-321",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "peso": 23.44,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 23.44,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 23.44,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 23.44,
+          "literal": "BNY"
+        },
+        {
+          "item": 251,
+          "cod": "BNY-PL-322",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 2,
+          "peso": 41.88,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 41.88,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 41.88,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 41.88,
+          "literal": "BNY"
+        },
+        {
+          "item": 252,
+          "cod": "BNY-PL-323",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "peso": 20.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 253,
+          "cod": "BNY-PL-324",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "peso": 20.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 254,
+          "cod": "BNY-PL-325",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 255,
+          "cod": "BNY-PL-326",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "peso": 20.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 256,
+          "cod": "BNY-PL-327",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 257,
+          "cod": "BNY-PL-328",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "peso": 20.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 258,
+          "cod": "BNY-PL-329",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 259,
+          "cod": "BNY-PL-330",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 260,
+          "cod": "BNY-PL-331",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 261,
+          "cod": "BNY-PL-332",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 20.94,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.94,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.94,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.94,
+          "literal": "BNY"
+        },
+        {
+          "item": 262,
+          "cod": "BNY-PL-333",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 263,
+          "cod": "BNY-PL-334",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 264,
+          "cod": "BNY-PL-335",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "peso": 19.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.95,
+          "literal": "BNY"
+        },
+        {
+          "item": 265,
+          "cod": "BNY-PL-336",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "peso": 25.24,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.24,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.24,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.24,
           "literal": "BNY"
         }
       ],
@@ -291919,8 +292801,8 @@
           "cod": "BNY-PTC-100",
           "prod": "Pilar Tubo Caño",
           "long": 6585,
-          "cant": 3,
-          "pend": 3
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-101",
@@ -291961,8 +292843,8 @@
           "cod": "BNY-PTC-106",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 6,
-          "pend": 6
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-107",
@@ -292038,8 +292920,8 @@
           "cod": "BNY-PTC-117",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 5,
-          "pend": 5
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-118",
@@ -292336,6 +293218,83 @@
           "pend": 1
         },
         {
+          "cod": "BNY-PTC-127",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-126",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-129",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-122",
+          "prod": "Pilar Tubo Caño",
+          "long": 6585,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-124",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-125",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-121",
+          "prod": "Pilar Tubo Caño",
+          "long": 6585,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-131",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-128",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-123",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-130",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
           "cod": "BNY-CH-1",
           "prod": "Cruz Horizontal",
           "long": 2472,
@@ -292458,8 +293417,8 @@
           "cod": "BNY-PTC-2",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 3,
-          "pend": 3
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-3",
@@ -292733,6 +293692,279 @@
           "long": 22216,
           "cant": 1,
           "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-17",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-18",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": ".R.BNY-PL-300",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-301",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-302",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-303",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-304",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-305",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-306",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-307",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-308",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-309",
+          "prod": "Placa",
+          "long": 520,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-310",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-311",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-312",
+          "prod": "Placa",
+          "long": 410,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-313",
+          "prod": "Placa",
+          "long": 410,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-314",
+          "prod": "Placa",
+          "long": 550,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-315",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-316",
+          "prod": "Placa",
+          "long": 570,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-317",
+          "prod": "Placa",
+          "long": 570,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-318",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-319",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-320",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-321",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-322",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BNY-PL-323",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-324",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-325",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-326",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-327",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-328",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-329",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-330",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-331",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-332",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-333",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-334",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-335",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-336",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
         }
       ],
       "pint_pend_items": [
@@ -292742,13 +293974,6 @@
           "long": 350,
           "cant": 152,
           "pend": 152
-        },
-        {
-          "cod": "BNY-PL-300",
-          "prod": "Placa",
-          "long": 320,
-          "cant": 38,
-          "pend": 38
         },
         {
           "cod": "BNY-CH-200",
@@ -293293,8 +294518,8 @@
           "cod": "BNY-PTC-100",
           "prod": "Pilar Tubo Caño",
           "long": 6585,
-          "cant": 3,
-          "pend": 3
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-101",
@@ -293335,8 +294560,8 @@
           "cod": "BNY-PTC-106",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 6,
-          "pend": 6
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-107",
@@ -293412,8 +294637,8 @@
           "cod": "BNY-PTC-117",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 5,
-          "pend": 5
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-118",
@@ -293710,6 +294935,83 @@
           "pend": 1
         },
         {
+          "cod": "BNY-PTC-127",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-126",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-129",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-122",
+          "prod": "Pilar Tubo Caño",
+          "long": 6585,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-124",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-125",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-121",
+          "prod": "Pilar Tubo Caño",
+          "long": 6585,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-131",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-128",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-123",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-130",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
           "cod": "BNY-CH-1",
           "prod": "Cruz Horizontal",
           "long": 2472,
@@ -293951,8 +295253,8 @@
           "cod": "BNY-PTC-2",
           "prod": "Pilar Tubo Caño",
           "long": 9403,
-          "cant": 3,
-          "pend": 3
+          "cant": 1,
+          "pend": 1
         },
         {
           "cod": "BNY-PTC-3",
@@ -294235,11 +295537,284 @@
           "pend": 1
         },
         {
+          "cod": "BNY-PTC-17",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PTC-18",
+          "prod": "Pilar Tubo Caño",
+          "long": 9403,
+          "cant": 1,
+          "pend": 1
+        },
+        {
           "cod": "BNY-PTC-400",
           "prod": "Pilar Tubo Caño",
           "long": 1010,
           "cant": 5,
           "pend": 5
+        },
+        {
+          "cod": ".R.BNY-PL-300",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-301",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-302",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-303",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-304",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-305",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-306",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-307",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-308",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-309",
+          "prod": "Placa",
+          "long": 520,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-310",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-311",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-312",
+          "prod": "Placa",
+          "long": 410,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-313",
+          "prod": "Placa",
+          "long": 410,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-314",
+          "prod": "Placa",
+          "long": 550,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-315",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-316",
+          "prod": "Placa",
+          "long": 570,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-317",
+          "prod": "Placa",
+          "long": 570,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-318",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-319",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-320",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-321",
+          "prod": "Placa",
+          "long": 470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-322",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BNY-PL-323",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-324",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-325",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-326",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-327",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-328",
+          "prod": "Placa",
+          "long": 420,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-329",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-330",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-331",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-332",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-333",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-334",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-335",
+          "prod": "Placa",
+          "long": 400,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BNY-PL-336",
+          "prod": "Placa",
+          "long": 450,
+          "cant": 1,
+          "pend": 1
         }
       ]
     },
