@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T21:51:29.373Z",
+  "updatedAt": "2026-12-01T21:53:36.966Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -195584,60 +195584,24 @@
       "avances": {
         "arm": 9,
         "pint": 0,
-        "env": 1,
+        "env": 0,
         "mont": 0
       },
       "totales": {
-        "cant": 4388,
-        "arm_lib": 413,
+        "cant": 4354,
+        "arm_lib": 379,
         "arm_pend": 3975,
         "pint_ok": 0,
-        "pint_pend": 4388,
-        "env_ok": 34,
+        "pint_pend": 4354,
+        "env_ok": 0,
         "env_pend": 4354,
-        "items": 304,
-        "peso_total": 147335.3699999999,
+        "items": 302,
+        "peso_total": 146532.62999999992,
         "arm_pend_peso": 135852.66499999992,
-        "pint_pend_peso": 147335.3699999999,
+        "pint_pend_peso": 146532.62999999992,
         "env_pend_peso": 146532.62999999992
       },
       "items": [
-        {
-          "item": 1,
-          "cod": "32347-AN-1",
-          "prod": "Anclaje",
-          "long": 0,
-          "cant": 24,
-          "peso": 566.64,
-          "arm_lib": 24,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 24,
-          "pint_pend_peso": 566.64,
-          "env_ok": 24,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "AN"
-        },
-        {
-          "item": 2,
-          "cod": "32348-AN-2",
-          "prod": "Anclaje",
-          "long": 0,
-          "cant": 10,
-          "peso": 236.1,
-          "arm_lib": 10,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 10,
-          "pint_pend_peso": 236.1,
-          "env_ok": 10,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "AN"
-        },
         {
           "item": 3,
           "cod": "32349-AN-3",
@@ -203025,20 +202989,6 @@
       ],
       "pint_pend_items": [
         {
-          "cod": "32347-AN-1",
-          "prod": "Anclaje",
-          "long": 0,
-          "cant": 24,
-          "pend": 24
-        },
-        {
-          "cod": "32348-AN-2",
-          "prod": "Anclaje",
-          "long": 0,
-          "cant": 10,
-          "pend": 10
-        },
-        {
           "cod": "32349-AN-3",
           "prod": "Anclaje",
           "long": 0,
@@ -205123,6 +205073,20 @@
           "long": 24833,
           "cant": 1,
           "pend": 1
+        },
+        {
+          "cod": "BKY-VTI-2",
+          "prod": "Viga Techo IS",
+          "long": 24833,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BKY-VTI-3",
+          "prod": "Viga Techo IS",
+          "long": 48442,
+          "cant": 10,
+          "pend": 10
         }
       ]
     },
