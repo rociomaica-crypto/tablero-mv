@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T19:33:30.773Z",
+  "updatedAt": "2026-12-02T21:28:42.691Z",
   "updatedBy": "Angel Villa",
   "checks": {
     "25257_1": {
@@ -11053,7 +11053,7 @@
       "pint_state": "pintado"
     },
     "25659_219": {
-      "qty_lib": 28,
+      "qty_lib": 30,
       "arm_state": "liberado",
       "pint_state": ""
     },
@@ -50822,7 +50822,8 @@
     },
     "24623_433": {
       "arm_state": "liberado",
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "24623_428": {
       "arm_state": "liberado",
@@ -52890,7 +52891,7 @@
     },
     "24623_203": {
       "arm_state": "armado",
-      "qty_lib": 1
+      "qty_lib": 10
     },
     "25257_11": {
       "arm_state": "liberado",
@@ -54136,7 +54137,7 @@
     },
     "25974_203": {
       "arm_state": "armado",
-      "qty_lib": 8
+      "qty_lib": 12
     },
     "25925_96": {
       "arm_state": "armado",
@@ -54425,15 +54426,16 @@
       "qty_lib": 1
     },
     "25870_377": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25938_50": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 1
     },
     "25938_49": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 1
     },
     "26034_1": {
@@ -54617,7 +54619,8 @@
     },
     "25925_20": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25938_102": {
       "arm_state": "liberado",
@@ -54658,19 +54661,23 @@
     },
     "25870_186": {
       "arm_state": "liberado",
-      "qty_lib": 10
+      "qty_lib": 10,
+      "pint_state": "pintado"
     },
     "25870_187": {
       "arm_state": "liberado",
-      "qty_lib": 19
+      "qty_lib": 19,
+      "pint_state": "pintado"
     },
     "25870_188": {
       "arm_state": "liberado",
-      "qty_lib": 70
+      "qty_lib": 70,
+      "pint_state": "pintado"
     },
     "25870_189": {
       "arm_state": "liberado",
-      "qty_lib": 20
+      "qty_lib": 20,
+      "pint_state": "pintado"
     },
     "25870_417": {
       "arm_state": "liberado",
@@ -55215,7 +55222,7 @@
       "qty_lib": 4
     },
     "25925_95": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 10
     },
     "25925_25": {
@@ -55249,7 +55256,8 @@
       "qty_lib": 80
     },
     "25925_101": {
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 400
     },
     "25925_115": {
       "arm_state": "liberado",
@@ -55264,28 +55272,37 @@
       "qty_lib": 90
     },
     "25925_125": {
+      "qty_lib": 33,
+      "arm_state": "liberado"
+    },
+    "25925_126": {
+      "arm_state": "liberado",
       "qty_lib": 33
     },
-    "25925_126": {},
     "26020_33": {
       "arm_state": "liberado",
-      "qty_lib": 6
+      "qty_lib": 6,
+      "pint_state": "pintado"
     },
     "26020_32": {
       "arm_state": "liberado",
-      "qty_lib": 6
+      "qty_lib": 6,
+      "pint_state": "pintado"
     },
     "26020_31": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26020_2": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26068_27": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_660": {
       "arm_state": "liberado",
@@ -55301,23 +55318,28 @@
     },
     "26068_22": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26068_23": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26068_24": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26068_25": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26068_26": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26068_4": {
       "arm_state": "liberado",
@@ -55342,7 +55364,7 @@
     "26068_8": {
       "arm_state": "liberado",
       "pint_state": "pintado",
-      "qty_lib": 1
+      "qty_lib": 2
     },
     "26068_9": {
       "arm_state": "liberado",
@@ -55382,7 +55404,7 @@
     "26068_29": {
       "arm_state": "liberado",
       "pint_state": "pintado",
-      "qty_lib": 3
+      "qty_lib": 4
     },
     "26068_30": {
       "arm_state": "liberado",
@@ -55411,11 +55433,13 @@
     },
     "26068_35": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26068_28": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25925_24": {
       "arm_state": "liberado",
@@ -55423,123 +55447,357 @@
     },
     "26068_3": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26068_2": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26068_1": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25870_382": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 24
     },
     "25870_383": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 24
     },
     "25870_375": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25870_376": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25925_107": {
-      "qty_lib": 4,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 4
     },
     "25925_108": {
-      "qty_lib": 4,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 4
     },
     "25925_109": {
-      "qty_lib": 4,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 4
     },
     "25969_1": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_2": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_3": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_4": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25965_20": {
-      "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 2
     },
     "25965_19": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25925_80": {
       "arm_state": "soldado"
     },
     "25965_27": {
-      "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 2
     },
     "25965_28": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25965_29": {
-      "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 2
     },
     "25965_30": {
-      "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 2
     },
     "25965_31": {
-      "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 2
     },
-    "25969_105": {
-      "qty_lib": 0
-    },
+    "25969_105": {},
     "25969_111": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_110": {
       "arm_state": "liberado",
       "qty_lib": 1
     },
     "25969_109": {
-      "qty_lib": 1,
-      "arm_state": "calibrado"
+      "arm_state": "calibrado",
+      "qty_lib": 1
     },
     "25969_108": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_106": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_114": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_107": {
       "arm_state": "liberado",
       "qty_lib": 1
     },
     "25969_113": {
-      "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25969_182": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25925_19": {
+      "arm_state": "liberado",
+      "qty_lib": 5
+    },
+    "25925_12": {
+      "arm_state": "liberado",
+      "qty_lib": 40
+    },
+    "25925_11": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25870_388": {
+      "arm_state": "liberado",
+      "qty_lib": 96
+    },
+    "25870_384": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 16
+    },
+    "25870_385": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 32
+    },
+    "25659_83": {
+      "arm_state": "armado",
+      "qty_lib": 8
+    },
+    "25381_751": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25381_752": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25870_409": {
+      "arm_state": "liberado",
+      "qty_lib": 40
+    },
+    "25870_408": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25870_360": {
+      "arm_state": "liberado",
+      "qty_lib": 35
+    },
+    "25870_330": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25870_329": {
+      "arm_state": "liberado",
+      "qty_lib": 20
+    },
+    "25870_328": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25870_327": {
+      "arm_state": "liberado",
+      "qty_lib": 20
+    },
+    "25870_266": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_267": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25870_416": {
+      "arm_state": "liberado",
+      "qty_lib": 168
+    },
+    "25870_401": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "24623_436": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "24623_437": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "24623_435": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_389": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25870_390": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_391": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_392": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_339": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_337": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_574": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25870_575": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25870_576": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_577": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25870_578": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25938_12": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 4
+    },
+    "25974_204": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25974_202": {
+      "arm_state": "armado",
+      "qty_lib": 1
+    },
+    "25974_205": {
+      "arm_state": "armado",
+      "qty_lib": 2
+    },
+    "25659_57": {
+      "arm_state": "armado",
+      "qty_lib": 5
+    },
+    "26020_8": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 12
+    },
+    "26020_23": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "26020_11": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_18": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "26020_4": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_16": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_7": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_6": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "26020_15": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_10": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_12": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26020_13": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_73": {
       "qty_lib": 1,
       "arm_state": "liberado"
     }
@@ -55549,26 +55807,26 @@
       "ot": "25107",
       "obra": "Centro Comercial Luque Opc 2",
       "cliente": "CHUTZPAH SOCIEDAD ANONIMA (CHUZA S.A.)",
-      "fecha": "16/11/2026",
+      "fecha": "1/12/2026",
       "avances": {
-        "arm": 67,
-        "pint": 45,
-        "env": 3,
+        "arm": 66,
+        "pint": 41,
+        "env": 4,
         "mont": 0
       },
       "totales": {
-        "cant": 2715,
-        "arm_lib": 1811,
-        "arm_pend": 904,
-        "pint_ok": 1224,
-        "pint_pend": 1491,
-        "env_ok": 93,
-        "env_pend": 2622,
-        "items": 406,
-        "peso_total": 39206.559999999925,
-        "arm_pend_peso": 23560.15,
-        "pint_pend_peso": 28964.56999999999,
-        "env_pend_peso": 36349.289999999935
+        "cant": 2198,
+        "arm_lib": 1443,
+        "arm_pend": 755,
+        "pint_ok": 910.67,
+        "pint_pend": 1287.33,
+        "env_ok": 91.66,
+        "env_pend": 2106.34,
+        "items": 296,
+        "peso_total": 20194.74999999999,
+        "arm_pend_peso": 13417.460000000001,
+        "pint_pend_peso": 13311.470000000005,
+        "env_pend_peso": 16795.039999999997
       },
       "items": [
         {
@@ -55752,60 +56010,6 @@
           "literal": "BKE"
         },
         {
-          "item": 903,
-          "cod": "BKU-CR-1",
-          "prod": "Correa Techo",
-          "long": 6667,
-          "cant": 5,
-          "peso": 320.3,
-          "arm_lib": 5,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 3,
-          "pint_pend_peso": 192.18,
-          "env_ok": 2,
-          "env_pend": 3,
-          "env_pend_peso": 192.18,
-          "literal": "BKU"
-        },
-        {
-          "item": 915,
-          "cod": "BKU-DI-5",
-          "prod": "Diagonal",
-          "long": 2344,
-          "cant": 2,
-          "peso": 2.38,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.38,
-          "literal": "BKU"
-        },
-        {
-          "item": 948,
-          "cod": "BKU-PL-1",
-          "prod": "Placa",
-          "long": 115,
-          "cant": 3,
-          "peso": 4.71,
-          "arm_lib": 3,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 3,
-          "pint_pend_peso": 4.71,
-          "env_ok": 0,
-          "env_pend": 3,
-          "env_pend_peso": 4.71,
-          "literal": "BKU"
-        },
-        {
           "item": 949,
           "cod": "BKU-SC-1",
           "prod": "Soporte Cruz",
@@ -55842,276 +56046,6 @@
           "literal": "BKU"
         },
         {
-          "item": 966,
-          "cod": "BKU-CH-200",
-          "prod": "Cruz Horizontal",
-          "long": 5968,
-          "cant": 1,
-          "peso": 5.32,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.32,
-          "literal": "BKU"
-        },
-        {
-          "item": 967,
-          "cod": "BKU-CH-201",
-          "prod": "Cruz Horizontal",
-          "long": 7710,
-          "cant": 1,
-          "peso": 6.88,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.88,
-          "literal": "BKU"
-        },
-        {
-          "item": 968,
-          "cod": "BKU-CH-202",
-          "prod": "Cruz Horizontal",
-          "long": 6258,
-          "cant": 4,
-          "peso": 22.32,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 22.32,
-          "literal": "BKU"
-        },
-        {
-          "item": 969,
-          "cod": "BKU-CH-203",
-          "prod": "Cruz Horizontal",
-          "long": 6292,
-          "cant": 1,
-          "peso": 5.61,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.61,
-          "literal": "BKU"
-        },
-        {
-          "item": 970,
-          "cod": "BKU-CH-204",
-          "prod": "Cruz Horizontal",
-          "long": 7075,
-          "cant": 1,
-          "peso": 6.31,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.31,
-          "literal": "BKU"
-        },
-        {
-          "item": 971,
-          "cod": "BKU-CH-205",
-          "prod": "Cruz Horizontal",
-          "long": 7559,
-          "cant": 1,
-          "peso": 6.75,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.75,
-          "literal": "BKU"
-        },
-        {
-          "item": 972,
-          "cod": "BKU-CH-206",
-          "prod": "Cruz Horizontal",
-          "long": 6740,
-          "cant": 1,
-          "peso": 6.01,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.01,
-          "literal": "BKU"
-        },
-        {
-          "item": 973,
-          "cod": "BKU-CH-207",
-          "prod": "Cruz Horizontal",
-          "long": 6143,
-          "cant": 1,
-          "peso": 5.48,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.48,
-          "literal": "BKU"
-        },
-        {
-          "item": 974,
-          "cod": "BKU-CH-208",
-          "prod": "Cruz Horizontal",
-          "long": 6161,
-          "cant": 2,
-          "peso": 10.98,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 10.98,
-          "literal": "BKU"
-        },
-        {
-          "item": 975,
-          "cod": "BKU-CH-209",
-          "prod": "Cruz Horizontal",
-          "long": 6178,
-          "cant": 1,
-          "peso": 5.51,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.51,
-          "literal": "BKU"
-        },
-        {
-          "item": 976,
-          "cod": "BKU-CH-210",
-          "prod": "Cruz Horizontal",
-          "long": 7890,
-          "cant": 1,
-          "peso": 7.04,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 7.04,
-          "literal": "BKU"
-        },
-        {
-          "item": 977,
-          "cod": "BKU-CH-211",
-          "prod": "Cruz Horizontal",
-          "long": 6942,
-          "cant": 1,
-          "peso": 6.19,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.19,
-          "literal": "BKU"
-        },
-        {
-          "item": 991,
-          "cod": "BKU-CV-200",
-          "prod": "Cruz Vertical",
-          "long": 3644,
-          "cant": 4,
-          "peso": 12.96,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 12.96,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 12.96,
-          "literal": "BKU"
-        },
-        {
-          "item": 992,
-          "cod": "BKU-CV-201",
-          "prod": "Cruz Vertical",
-          "long": 4911,
-          "cant": 1,
-          "peso": 4.38,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 4.38,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4.38,
-          "literal": "BKU"
-        },
-        {
-          "item": 993,
-          "cod": "BKU-CV-202",
-          "prod": "Cruz Vertical",
-          "long": 4904,
-          "cant": 1,
-          "peso": 4.37,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 4.37,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4.37,
-          "literal": "BKU"
-        },
-        {
           "item": 1012,
           "cod": "BKU-PCR-200",
           "prod": "Correa de Techo/ Perfilado",
@@ -56121,9 +56055,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 16.29,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 16.29,
@@ -56139,9 +56073,9 @@
           "arm_lib": 0,
           "arm_pend": 1,
           "arm_pend_peso": 14.71,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 14.71,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 14.71,
@@ -56157,9 +56091,9 @@
           "arm_lib": 0,
           "arm_pend": 7,
           "arm_pend_peso": 95.83,
-          "pint_ok": 6,
-          "pint_pend": 1,
-          "pint_pend_peso": 13.69,
+          "pint_ok": 7,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 6,
           "env_pend": 1,
           "env_pend_peso": 13.69,
@@ -56175,9 +56109,9 @@
           "arm_lib": 0,
           "arm_pend": 1,
           "arm_pend_peso": 13.69,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 13.69,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 13.69,
@@ -56220,222 +56154,6 @@
           "literal": "BKU"
         },
         {
-          "item": 1044,
-          "cod": "BKU-SD-200",
-          "prod": "Soporte Diagonal",
-          "long": 50,
-          "cant": 72,
-          "peso": 6.48,
-          "arm_lib": 72,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 72,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 72,
-          "env_pend_peso": 6.48,
-          "literal": "BKU"
-        },
-        {
-          "item": 1071,
-          "cod": "BKU-VTT-200",
-          "prod": "Viga de techo de tubos",
-          "long": 4482,
-          "cant": 1,
-          "peso": 59.75,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 59.75,
-          "literal": "BKU"
-        },
-        {
-          "item": 1074,
-          "cod": "BKU-CH-300",
-          "prod": "Cruz Horizontal",
-          "long": 6768,
-          "cant": 2,
-          "peso": 12.08,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 12.08,
-          "literal": "BKU"
-        },
-        {
-          "item": 1075,
-          "cod": "BKU-CH-301",
-          "prod": "Cruz Horizontal",
-          "long": 5692,
-          "cant": 1,
-          "peso": 5.07,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.07,
-          "literal": "BKU"
-        },
-        {
-          "item": 1076,
-          "cod": "BKU-CH-302",
-          "prod": "Cruz Horizontal",
-          "long": 6084,
-          "cant": 1,
-          "peso": 5.43,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.43,
-          "literal": "BKU"
-        },
-        {
-          "item": 1077,
-          "cod": "BKU-CH-303",
-          "prod": "Cruz Horizontal",
-          "long": 6809,
-          "cant": 1,
-          "peso": 6.07,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.07,
-          "literal": "BKU"
-        },
-        {
-          "item": 1078,
-          "cod": "BKU-CH-304",
-          "prod": "Cruz Horizontal",
-          "long": 6830,
-          "cant": 1,
-          "peso": 6.09,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 6.09,
-          "literal": "BKU"
-        },
-        {
-          "item": 1079,
-          "cod": "BKU-CH-305",
-          "prod": "Cruz Horizontal",
-          "long": 6616,
-          "cant": 1,
-          "peso": 5.9,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.9,
-          "literal": "BKU"
-        },
-        {
-          "item": 1080,
-          "cod": "BKU-CH-306",
-          "prod": "Cruz Horizontal",
-          "long": 6230,
-          "cant": 1,
-          "peso": 5.56,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 5.56,
-          "literal": "BKU"
-        },
-        {
-          "item": 1090,
-          "cod": "BKU-PCR-300",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 4553,
-          "cant": 7,
-          "peso": 129.15,
-          "arm_lib": 0,
-          "arm_pend": 7,
-          "arm_pend_peso": 129.15,
-          "pint_ok": 7,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 7,
-          "env_pend_peso": 129.15,
-          "literal": "BKU"
-        },
-        {
-          "item": 1091,
-          "cod": "BKU-PCR-301",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 4890,
-          "cant": 7,
-          "peso": 138.74,
-          "arm_lib": 0,
-          "arm_pend": 7,
-          "arm_pend_peso": 138.74,
-          "pint_ok": 7,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 7,
-          "env_pend_peso": 138.74,
-          "literal": "BKU"
-        },
-        {
-          "item": 1092,
-          "cod": "BKU-PCR-302",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 3242,
-          "cant": 7,
-          "peso": 91.98,
-          "arm_lib": 0,
-          "arm_pend": 7,
-          "arm_pend_peso": 91.98,
-          "pint_ok": 7,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 7,
-          "env_pend_peso": 91.98,
-          "literal": "BKU"
-        },
-        {
           "item": 1093,
           "cod": "BKU-PE-300",
           "prod": "Perno PCF",
@@ -56463,9 +56181,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 43.94,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 43.94,
@@ -56478,33 +56196,15 @@
           "long": 190,
           "cant": 1,
           "peso": 4.33,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.33,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.33,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 4.33,
-          "literal": "BKU"
-        },
-        {
-          "item": 1103,
-          "cod": "BKU-SD-300",
-          "prod": "Soporte Diagonal",
-          "long": 50,
-          "cant": 24,
-          "peso": 2.16,
-          "arm_lib": 24,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 24,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 24,
-          "env_pend_peso": 2.16,
           "literal": "BKU"
         },
         {
@@ -56517,9 +56217,9 @@
           "arm_lib": 6,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 6,
-          "pint_pend_peso": 32.52,
+          "pint_ok": 6,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 6,
           "env_pend_peso": 32.52,
@@ -56535,9 +56235,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 7.05,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 7.05,
@@ -56553,9 +56253,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 13.86,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 13.86,
@@ -56580,42 +56280,6 @@
           "literal": "BLR"
         },
         {
-          "item": 1193,
-          "cod": "BLR-PL-4",
-          "prod": "Placa",
-          "long": 280,
-          "cant": 3,
-          "peso": 13.41,
-          "arm_lib": 3,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 3,
-          "pint_pend_peso": 13.41,
-          "env_ok": 0,
-          "env_pend": 3,
-          "env_pend_peso": 13.41,
-          "literal": "BLR"
-        },
-        {
-          "item": 1199,
-          "cod": "BLR-PL-10",
-          "prod": "Placa",
-          "long": 155,
-          "cant": 1,
-          "peso": 0.58,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 0.58,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 0.58,
-          "literal": "BLR"
-        },
-        {
           "item": 1209,
           "cod": "BLR-TI-1",
           "prod": "Tilla de Traccion",
@@ -56632,42 +56296,6 @@
           "env_pend": 6,
           "env_pend_peso": 5.52,
           "literal": "BLR"
-        },
-        {
-          "item": 1259,
-          "cod": "BMU-AP-1",
-          "prod": "Elemento de fijacion",
-          "long": 280,
-          "cant": 1,
-          "peso": 11.26,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 11.26,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 11.26,
-          "literal": "BMU"
-        },
-        {
-          "item": 1260,
-          "cod": "BMU-AP-2",
-          "prod": "Elemento de fijacion",
-          "long": 280,
-          "cant": 9,
-          "peso": 101.34,
-          "arm_lib": 9,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 9,
-          "pint_pend_peso": 101.34,
-          "env_ok": 0,
-          "env_pend": 9,
-          "env_pend_peso": 101.34,
-          "literal": "BMU"
         },
         {
           "item": 1261,
@@ -56748,9 +56376,9 @@
           "long": 8801,
           "cant": 1,
           "peso": 7.86,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 3.93,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 7.86,
@@ -56838,9 +56466,9 @@
           "long": 9508,
           "cant": 1,
           "peso": 8.49,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 4.245,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 8.49,
@@ -56892,9 +56520,9 @@
           "long": 9487,
           "cant": 1,
           "peso": 8.47,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 4.235,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 8.47,
@@ -56928,9 +56556,9 @@
           "long": 8976,
           "cant": 1,
           "peso": 8.01,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 4.005,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 8.01,
@@ -57036,9 +56664,9 @@
           "long": 10819,
           "cant": 2,
           "peso": 19.34,
-          "arm_lib": 0.5,
-          "arm_pend": 1.5,
-          "arm_pend_peso": 14.505,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 19.34,
@@ -57072,9 +56700,9 @@
           "long": 9561,
           "cant": 1,
           "peso": 8.54,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 4.27,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 8.54,
@@ -57108,9 +56736,9 @@
           "long": 10198,
           "cant": 2,
           "peso": 18.22,
-          "arm_lib": 0.5,
-          "arm_pend": 1.5,
-          "arm_pend_peso": 13.665,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 18.22,
@@ -57126,9 +56754,9 @@
           "long": 10083,
           "cant": 2,
           "peso": 18.02,
-          "arm_lib": 0.5,
-          "arm_pend": 1.5,
-          "arm_pend_peso": 13.515,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 18.02,
@@ -57234,9 +56862,9 @@
           "long": 8786,
           "cant": 1,
           "peso": 7.84,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 3.92,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 7.84,
@@ -57270,9 +56898,9 @@
           "long": 11343,
           "cant": 1,
           "peso": 10.13,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 5.065,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 10.13,
@@ -57378,9 +57006,9 @@
           "long": 10751,
           "cant": 2,
           "peso": 19.2,
-          "arm_lib": 0.5,
-          "arm_pend": 1.5,
-          "arm_pend_peso": 14.4,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 19.2,
@@ -57396,9 +57024,9 @@
           "long": 10643,
           "cant": 2,
           "peso": 19.02,
-          "arm_lib": 0.5,
-          "arm_pend": 1.5,
-          "arm_pend_peso": 14.265,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 19.02,
@@ -57414,9 +57042,9 @@
           "long": 9628,
           "cant": 2,
           "peso": 17.2,
-          "arm_lib": 0.5,
-          "arm_pend": 1.5,
-          "arm_pend_peso": 12.9,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 17.2,
@@ -57594,9 +57222,9 @@
           "long": 8755,
           "cant": 1,
           "peso": 7.82,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 3.91,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 7.82,
@@ -57648,9 +57276,9 @@
           "long": 8808,
           "cant": 1,
           "peso": 7.86,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 3.93,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 7.86,
@@ -57927,528 +57555,6 @@
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 127.76,
-          "literal": "BMU"
-        },
-        {
-          "item": 1331,
-          "cod": "BMU-DI-1",
-          "prod": "Diagonal",
-          "long": 2306,
-          "cant": 4,
-          "peso": 4.68,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 4.68,
-          "literal": "BMU"
-        },
-        {
-          "item": 1332,
-          "cod": "BMU-DI-2",
-          "prod": "Diagonal",
-          "long": 2154,
-          "cant": 4,
-          "peso": 4.4,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 4.4,
-          "literal": "BMU"
-        },
-        {
-          "item": 1333,
-          "cod": "BMU-DI-3",
-          "prod": "Diagonal",
-          "long": 2170,
-          "cant": 4,
-          "peso": 4.44,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 4.44,
-          "literal": "BMU"
-        },
-        {
-          "item": 1334,
-          "cod": "BMU-DI-4",
-          "prod": "Diagonal",
-          "long": 2910,
-          "cant": 4,
-          "peso": 5.92,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 5.92,
-          "literal": "BMU"
-        },
-        {
-          "item": 1335,
-          "cod": "BMU-DI-5",
-          "prod": "Diagonal",
-          "long": 2801,
-          "cant": 8,
-          "peso": 11.36,
-          "arm_lib": 8,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 8,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 8,
-          "env_pend_peso": 11.36,
-          "literal": "BMU"
-        },
-        {
-          "item": 1336,
-          "cod": "BMU-DI-6",
-          "prod": "Diagonal",
-          "long": 2785,
-          "cant": 6,
-          "peso": 8.52,
-          "arm_lib": 6,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 6,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 6,
-          "env_pend_peso": 8.52,
-          "literal": "BMU"
-        },
-        {
-          "item": 1337,
-          "cod": "BMU-DI-7",
-          "prod": "Diagonal",
-          "long": 2901,
-          "cant": 6,
-          "peso": 8.82,
-          "arm_lib": 6,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 6,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 6,
-          "env_pend_peso": 8.82,
-          "literal": "BMU"
-        },
-        {
-          "item": 1338,
-          "cod": "BMU-DI-8",
-          "prod": "Diagonal",
-          "long": 2655,
-          "cant": 2,
-          "peso": 2.7,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.7,
-          "literal": "BMU"
-        },
-        {
-          "item": 1339,
-          "cod": "BMU-DI-9",
-          "prod": "Diagonal",
-          "long": 2653,
-          "cant": 2,
-          "peso": 2.7,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.7,
-          "literal": "BMU"
-        },
-        {
-          "item": 1340,
-          "cod": "BMU-DI-10",
-          "prod": "Diagonal",
-          "long": 2865,
-          "cant": 2,
-          "peso": 2.92,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.92,
-          "literal": "BMU"
-        },
-        {
-          "item": 1341,
-          "cod": "BMU-DI-11",
-          "prod": "Diagonal",
-          "long": 2793,
-          "cant": 2,
-          "peso": 2.84,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.84,
-          "literal": "BMU"
-        },
-        {
-          "item": 1342,
-          "cod": "BMU-DI-12",
-          "prod": "Diagonal",
-          "long": 2761,
-          "cant": 2,
-          "peso": 2.8,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.8,
-          "literal": "BMU"
-        },
-        {
-          "item": 1343,
-          "cod": "BMU-DI-13",
-          "prod": "Diagonal",
-          "long": 2733,
-          "cant": 2,
-          "peso": 2.78,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.78,
-          "literal": "BMU"
-        },
-        {
-          "item": 1344,
-          "cod": "BMU-DI-14",
-          "prod": "Diagonal",
-          "long": 3130,
-          "cant": 2,
-          "peso": 3.18,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 3.18,
-          "literal": "BMU"
-        },
-        {
-          "item": 1345,
-          "cod": "BMU-DI-15",
-          "prod": "Diagonal",
-          "long": 3007,
-          "cant": 2,
-          "peso": 3.06,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 3.06,
-          "literal": "BMU"
-        },
-        {
-          "item": 1346,
-          "cod": "BMU-DI-16",
-          "prod": "Diagonal",
-          "long": 2884,
-          "cant": 2,
-          "peso": 2.94,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.94,
-          "literal": "BMU"
-        },
-        {
-          "item": 1347,
-          "cod": "BMU-DI-17",
-          "prod": "Diagonal",
-          "long": 2852,
-          "cant": 1,
-          "peso": 1.45,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.45,
-          "literal": "BMU"
-        },
-        {
-          "item": 1348,
-          "cod": "BMU-DI-18",
-          "prod": "Diagonal",
-          "long": 2894,
-          "cant": 2,
-          "peso": 2.94,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.94,
-          "literal": "BMU"
-        },
-        {
-          "item": 1349,
-          "cod": "BMU-DI-19",
-          "prod": "Diagonal",
-          "long": 2873,
-          "cant": 1,
-          "peso": 1.46,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.46,
-          "literal": "BMU"
-        },
-        {
-          "item": 1350,
-          "cod": "BMU-DI-20",
-          "prod": "Diagonal",
-          "long": 2997,
-          "cant": 1,
-          "peso": 1.52,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.52,
-          "literal": "BMU"
-        },
-        {
-          "item": 1351,
-          "cod": "BMU-DI-21",
-          "prod": "Diagonal",
-          "long": 2923,
-          "cant": 3,
-          "peso": 4.44,
-          "arm_lib": 3,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 3,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 3,
-          "env_pend_peso": 4.44,
-          "literal": "BMU"
-        },
-        {
-          "item": 1352,
-          "cod": "BMU-DI-22",
-          "prod": "Diagonal",
-          "long": 3016,
-          "cant": 1,
-          "peso": 1.53,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.53,
-          "literal": "BMU"
-        },
-        {
-          "item": 1353,
-          "cod": "BMU-DI-23",
-          "prod": "Diagonal",
-          "long": 2818,
-          "cant": 1,
-          "peso": 1.43,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.43,
-          "literal": "BMU"
-        },
-        {
-          "item": 1354,
-          "cod": "BMU-DI-24",
-          "prod": "Diagonal",
-          "long": 3035,
-          "cant": 2,
-          "peso": 3.08,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 3.08,
-          "literal": "BMU"
-        },
-        {
-          "item": 1355,
-          "cod": "BMU-DI-25",
-          "prod": "Diagonal",
-          "long": 2941,
-          "cant": 2,
-          "peso": 2.98,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 2.98,
-          "literal": "BMU"
-        },
-        {
-          "item": 1356,
-          "cod": "BMU-DI-26",
-          "prod": "Diagonal",
-          "long": 2836,
-          "cant": 1,
-          "peso": 1.44,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.44,
-          "literal": "BMU"
-        },
-        {
-          "item": 1357,
-          "cod": "BMU-DI-27",
-          "prod": "Diagonal",
-          "long": 2969,
-          "cant": 1,
-          "peso": 1.51,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.51,
-          "literal": "BMU"
-        },
-        {
-          "item": 1358,
-          "cod": "BMU-DI-28",
-          "prod": "Diagonal",
-          "long": 2662,
-          "cant": 1,
-          "peso": 1.35,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.35,
-          "literal": "BMU"
-        },
-        {
-          "item": 1359,
-          "cod": "BMU-DI-29",
-          "prod": "Diagonal",
-          "long": 2712,
-          "cant": 1,
-          "peso": 1.38,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1.38,
           "literal": "BMU"
         },
         {
@@ -59370,456 +58476,6 @@
           "literal": "BMU"
         },
         {
-          "item": 1411,
-          "cod": "BMU-PIS-1",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 3,
-          "peso": 165.27,
-          "arm_lib": 0,
-          "arm_pend": 3,
-          "arm_pend_peso": 165.27,
-          "pint_ok": 0,
-          "pint_pend": 3,
-          "pint_pend_peso": 165.27,
-          "env_ok": 0,
-          "env_pend": 3,
-          "env_pend_peso": 165.27,
-          "literal": "BMU"
-        },
-        {
-          "item": 1412,
-          "cod": "BMU-PIS-2",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 2,
-          "peso": 117.6,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 117.6,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 117.6,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 117.6,
-          "literal": "BMU"
-        },
-        {
-          "item": 1413,
-          "cod": "BMU-PIS-3",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 2,
-          "peso": 117.6,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 117.6,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 117.6,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 117.6,
-          "literal": "BMU"
-        },
-        {
-          "item": 1414,
-          "cod": "BMU-PIS-4",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 1,
-          "peso": 57.67,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 57.67,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 57.67,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 57.67,
-          "literal": "BMU"
-        },
-        {
-          "item": 1415,
-          "cod": "BMU-PIS-5",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 1,
-          "peso": 57.67,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 57.67,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 57.67,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 57.67,
-          "literal": "BMU"
-        },
-        {
-          "item": 1416,
-          "cod": "BMU-PIS-6",
-          "prod": "Pilar Alma Llena",
-          "long": 780,
-          "cant": 1,
-          "peso": 91.81,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 91.81,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 91.81,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 91.81,
-          "literal": "BMU"
-        },
-        {
-          "item": 1417,
-          "cod": "BMU-PIS-7",
-          "prod": "Pilar Alma Llena",
-          "long": 785,
-          "cant": 1,
-          "peso": 91.83,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 91.83,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 91.83,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 91.83,
-          "literal": "BMU"
-        },
-        {
-          "item": 1418,
-          "cod": "BMU-PIS-8",
-          "prod": "Pilar Alma Llena",
-          "long": 762,
-          "cant": 1,
-          "peso": 84.51,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 84.51,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 84.51,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 84.51,
-          "literal": "BMU"
-        },
-        {
-          "item": 1419,
-          "cod": "BMU-PIS-9",
-          "prod": "Pilar Alma Llena",
-          "long": 1809,
-          "cant": 1,
-          "peso": 72.64,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 72.64,
-          "literal": "BMU"
-        },
-        {
-          "item": 1420,
-          "cod": "BMU-PIS-10",
-          "prod": "Pilar Alma Llena",
-          "long": 2393,
-          "cant": 1,
-          "peso": 77.72,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 77.72,
-          "literal": "BMU"
-        },
-        {
-          "item": 1421,
-          "cod": "BMU-PIS-11",
-          "prod": "Pilar Alma Llena",
-          "long": 2433,
-          "cant": 1,
-          "peso": 78.88,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 78.88,
-          "literal": "BMU"
-        },
-        {
-          "item": 1422,
-          "cod": "BMU-PIS-12",
-          "prod": "Pilar Alma Llena",
-          "long": 3213,
-          "cant": 1,
-          "peso": 124.23,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 124.23,
-          "literal": "BMU"
-        },
-        {
-          "item": 1423,
-          "cod": "BMU-PIS-13",
-          "prod": "Pilar Alma Llena",
-          "long": 2998,
-          "cant": 1,
-          "peso": 116.34,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 116.34,
-          "literal": "BMU"
-        },
-        {
-          "item": 1424,
-          "cod": "BMU-PIS-14",
-          "prod": "Pilar Alma Llena",
-          "long": 2221,
-          "cant": 1,
-          "peso": 72.69,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 72.69,
-          "literal": "BMU"
-        },
-        {
-          "item": 1425,
-          "cod": "BMU-PIS-15",
-          "prod": "Pilar Alma Llena",
-          "long": 2333,
-          "cant": 1,
-          "peso": 91.89,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 91.89,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 91.89,
-          "literal": "BMU"
-        },
-        {
-          "item": 1426,
-          "cod": "BMU-PIS-16",
-          "prod": "Pilar Alma Llena",
-          "long": 3113,
-          "cant": 1,
-          "peso": 120.56,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 120.56,
-          "literal": "BMU"
-        },
-        {
-          "item": 1427,
-          "cod": "BMU-PIS-17",
-          "prod": "Pilar Alma Llena",
-          "long": 2901,
-          "cant": 1,
-          "peso": 112.77,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 112.77,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 112.77,
-          "literal": "BMU"
-        },
-        {
-          "item": 1428,
-          "cod": "BMU-PIS-18",
-          "prod": "Pilar Alma Llena",
-          "long": 2176,
-          "cant": 1,
-          "peso": 87.21,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 87.21,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 87.21,
-          "literal": "BMU"
-        },
-        {
-          "item": 1429,
-          "cod": "BMU-PIS-19",
-          "prod": "Pilar Alma Llena",
-          "long": 1686,
-          "cant": 1,
-          "peso": 68.11,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 68.11,
-          "literal": "BMU"
-        },
-        {
-          "item": 1430,
-          "cod": "BMU-PIS-20",
-          "prod": "Pilar Alma Llena",
-          "long": 1434,
-          "cant": 1,
-          "peso": 49.63,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 49.63,
-          "literal": "BMU"
-        },
-        {
-          "item": 1431,
-          "cod": "BMU-PIS-21",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 1,
-          "peso": 56.21,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 56.21,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 56.21,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 56.21,
-          "literal": "BMU"
-        },
-        {
-          "item": 1432,
-          "cod": "BMU-PIS-22",
-          "prod": "Pilar Alma Llena",
-          "long": 2435,
-          "cant": 1,
-          "peso": 78.95,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 78.95,
-          "literal": "BMU"
-        },
-        {
-          "item": 1433,
-          "cod": "BMU-PIS-23",
-          "prod": "Pilar Alma Llena",
-          "long": 1434,
-          "cant": 1,
-          "peso": 49.63,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 49.63,
-          "literal": "BMU"
-        },
-        {
-          "item": 1434,
-          "cod": "BMU-PIS-24",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 1,
-          "peso": 56.21,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 56.21,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 56.21,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 56.21,
-          "literal": "BMU"
-        },
-        {
-          "item": 1435,
-          "cod": "BMU-PL-1",
-          "prod": "Placa",
-          "long": 311,
-          "cant": 1,
-          "peso": 8.69,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 8.69,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 8.69,
-          "literal": "BMU"
-        },
-        {
           "item": 1436,
           "cod": "BMU-SC-1",
           "prod": "Soporte Cruz",
@@ -59829,9 +58485,9 @@
           "arm_lib": 0,
           "arm_pend": 80,
           "arm_pend_peso": 33.6,
-          "pint_ok": 0,
-          "pint_pend": 80,
-          "pint_pend_peso": 33.6,
+          "pint_ok": 80,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 80,
           "env_pend_peso": 33.6,
@@ -60636,177 +59292,15 @@
           "long": 31430,
           "cant": 1,
           "peso": 1016,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 508,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 1016,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1016,
-          "literal": "BMU"
-        },
-        {
-          "item": 1482,
-          "cod": "BMU-VTI-2",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "peso": 2049.42,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 2049.42,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 2049.42,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 2049.42,
-          "literal": "BMU"
-        },
-        {
-          "item": 1483,
-          "cod": "BMU-VTI-3",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "peso": 2060.37,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 2060.37,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 2060.37,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 2060.37,
-          "literal": "BMU"
-        },
-        {
-          "item": 1484,
-          "cod": "BMU-VTI-4",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "peso": 2059.37,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 1029.685,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 2059.37,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 2059.37,
-          "literal": "BMU"
-        },
-        {
-          "item": 1485,
-          "cod": "BMU-VTI-5",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "peso": 2063.99,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 1031.995,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 2063.99,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 2063.99,
-          "literal": "BMU"
-        },
-        {
-          "item": 1486,
-          "cod": "BMU-VTI-6",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "peso": 2059.37,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 1029.685,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 2059.37,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 2059.37,
-          "literal": "BMU"
-        },
-        {
-          "item": 1487,
-          "cod": "BMU-VTI-7",
-          "prod": "Viga Techo IS",
-          "long": 476,
-          "cant": 1,
-          "peso": 334.23,
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 334.23,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 334.23,
-          "literal": "BMU"
-        },
-        {
-          "item": 1488,
-          "cod": "BMU-VTI-8",
-          "prod": "Viga Techo IS",
-          "long": 30478,
-          "cant": 1,
-          "peso": 1532.59,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1532.59,
-          "literal": "BMU"
-        },
-        {
-          "item": 1489,
-          "cod": "BMU-VTI-9",
-          "prod": "Viga Techo IS",
-          "long": 2955,
-          "cant": 1,
-          "peso": 729.03,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 364.515,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 729.03,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 729.03,
-          "literal": "BMU"
-        },
-        {
-          "item": 1490,
-          "cod": "BMU-VTI-10",
-          "prod": "Viga Techo IS",
-          "long": 22711,
-          "cant": 1,
-          "peso": 1111.64,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 1111.64,
+          "pint_ok": 0.67,
+          "pint_pend": 0.33,
+          "pint_pend_peso": 335.28,
+          "env_ok": 0.66,
+          "env_pend": 0.34,
+          "env_pend_peso": 345.44,
           "literal": "BMU"
         },
         {
@@ -60819,9 +59313,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 27.63,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 27.63,
@@ -60837,9 +59331,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 56.42,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 56.42,
@@ -60855,9 +59349,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 75.98,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 75.98,
@@ -60873,9 +59367,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 41.92,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 41.92,
@@ -60891,9 +59385,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 27.63,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 27.63,
@@ -60972,231 +59466,15 @@
           "literal": "CR"
         },
         {
-          "item": 1515,
-          "cod": "34729-CN-1",
-          "prod": "Canaleta x Kg.",
-          "long": 75000,
-          "cant": 1,
-          "peso": 675,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 675,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 675,
-          "literal": "CN"
-        },
-        {
-          "item": 1516,
-          "cod": "34729-TCN-2",
-          "prod": "Tapa de Canaleta",
-          "long": 375,
-          "cant": 8,
-          "peso": 4,
-          "arm_lib": 8,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 8,
-          "pint_pend_peso": 4,
-          "env_ok": 0,
-          "env_pend": 8,
-          "env_pend_peso": 4,
-          "literal": "TCN"
-        },
-        {
-          "item": 1517,
-          "cod": "34729-SCN-3",
-          "prod": "Soporte para canaleta",
-          "long": 655,
-          "cant": 48,
-          "peso": 72,
-          "arm_lib": 48,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 48,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 48,
-          "env_pend_peso": 72,
-          "literal": "SCN"
-        },
-        {
-          "item": 1518,
-          "cod": "34729-PS-4",
-          "prod": "Pieza Suelta",
-          "long": 200,
-          "cant": 48,
-          "peso": 11.04,
-          "arm_lib": 48,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 48,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 48,
-          "env_pend_peso": 11.04,
-          "literal": "PS"
-        },
-        {
-          "item": 1519,
-          "cod": "34729-PS-5",
-          "prod": "Pieza Suelta",
-          "long": 450,
-          "cant": 16,
-          "peso": 4.32,
-          "arm_lib": 16,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 16,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 16,
-          "env_pend_peso": 4.32,
-          "literal": "PS"
-        },
-        {
-          "item": 1520,
-          "cod": "34732-CN-1",
-          "prod": "Canaleta x Kg.",
-          "long": 48000,
-          "cant": 2,
-          "peso": 900,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 900,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 900,
-          "literal": "CN"
-        },
-        {
-          "item": 1521,
-          "cod": "34732-TCN-2",
-          "prod": "Tapa de Canaleta",
-          "long": 450,
-          "cant": 10,
-          "peso": 5,
-          "arm_lib": 10,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 10,
-          "pint_pend_peso": 5,
-          "env_ok": 0,
-          "env_pend": 10,
-          "env_pend_peso": 5,
-          "literal": "TCN"
-        },
-        {
-          "item": 1522,
-          "cod": "34732-SCN-3",
-          "prod": "Soporte para canaleta",
-          "long": 1370,
-          "cant": 22,
-          "peso": 33,
-          "arm_lib": 22,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 22,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 22,
-          "env_pend_peso": 33,
-          "literal": "SCN"
-        },
-        {
-          "item": 1523,
-          "cod": "34732-SCN-4",
-          "prod": "Soporte para canaleta",
-          "long": 790,
-          "cant": 28,
-          "peso": 56,
-          "arm_lib": 28,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 28,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 28,
-          "env_pend_peso": 56,
-          "literal": "SCN"
-        },
-        {
-          "item": 1524,
-          "cod": "34732-PS-8",
-          "prod": "Pieza Suelta",
-          "long": 300,
-          "cant": 50,
-          "peso": 0,
-          "arm_lib": 50,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 50,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 50,
-          "env_pend_peso": 0,
-          "literal": "PS"
-        },
-        {
-          "item": 1525,
-          "cod": "34732-BB-9",
-          "prod": "Babeta metálica - Ml",
-          "long": 52000,
-          "cant": 1,
-          "peso": 0,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 0,
-          "literal": "BB"
-        },
-        {
-          "item": 1526,
-          "cod": "34732-BB-10",
-          "prod": "Babeta metálica - Ml",
-          "long": 55500,
-          "cant": 1,
-          "peso": 0,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 0,
-          "literal": "BB"
-        },
-        {
           "item": 1527,
           "cod": "BLR-CH-800",
           "prod": "Cruz Horizontal",
           "long": 5134,
           "cant": 2,
           "peso": 9.16,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 9.16,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 9.16,
@@ -61212,9 +59490,9 @@
           "long": 5129,
           "cant": 1,
           "peso": 4.57,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.57,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.57,
@@ -61230,9 +59508,9 @@
           "long": 5139,
           "cant": 1,
           "peso": 4.58,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.58,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.58,
@@ -61248,9 +59526,9 @@
           "long": 4717,
           "cant": 1,
           "peso": 4.2,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.2,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.2,
@@ -61266,9 +59544,9 @@
           "long": 4713,
           "cant": 1,
           "peso": 4.2,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.2,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.2,
@@ -61284,9 +59562,9 @@
           "long": 4698,
           "cant": 1,
           "peso": 4.18,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.18,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.18,
@@ -61302,9 +59580,9 @@
           "long": 4698,
           "cant": 2,
           "peso": 8.36,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 8.36,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 8.36,
@@ -61320,9 +59598,9 @@
           "long": 4698,
           "cant": 1,
           "peso": 4.18,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 4.18,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 4.18,
@@ -61518,9 +59796,9 @@
           "long": 5334,
           "cant": 2,
           "peso": 9.5,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 9.5,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 9.5,
@@ -61536,9 +59814,9 @@
           "long": 5257,
           "cant": 2,
           "peso": 9.38,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 9.38,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 9.38,
@@ -61554,9 +59832,9 @@
           "long": 4938,
           "cant": 2,
           "peso": 8.8,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 8.8,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 8.8,
@@ -61572,9 +59850,9 @@
           "long": 4855,
           "cant": 2,
           "peso": 8.66,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 8.66,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 8.66,
@@ -61590,9 +59868,9 @@
           "long": 4355,
           "cant": 4,
           "peso": 15.52,
-          "arm_lib": 0,
-          "arm_pend": 4,
-          "arm_pend_peso": 15.52,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 4,
           "pint_pend_peso": 15.52,
@@ -61608,9 +59886,9 @@
           "long": 4447,
           "cant": 4,
           "peso": 15.84,
-          "arm_lib": 0,
-          "arm_pend": 4,
-          "arm_pend_peso": 15.84,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 4,
           "pint_pend_peso": 15.84,
@@ -62115,9 +60393,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 1.92,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 1.92,
@@ -62133,9 +60411,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 4.47,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 4.47,
@@ -62151,9 +60429,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 9.36,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 9.36,
@@ -62169,9 +60447,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 1.48,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 1.48,
@@ -62184,12 +60462,12 @@
           "long": 340,
           "cant": 2,
           "peso": 8.12,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 8.12,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 8.12,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 8.12,
@@ -62205,9 +60483,9 @@
           "arm_lib": 8,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 8,
-          "pint_pend_peso": 43.28,
+          "pint_ok": 5,
+          "pint_pend": 3,
+          "pint_pend_peso": 16.23,
           "env_ok": 0,
           "env_pend": 8,
           "env_pend_peso": 43.28,
@@ -62220,9 +60498,9 @@
           "long": 260,
           "cant": 4,
           "peso": 33.36,
-          "arm_lib": 0,
-          "arm_pend": 4,
-          "arm_pend_peso": 33.36,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 4,
           "pint_pend_peso": 33.36,
@@ -62241,9 +60519,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 2.64,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 2.64,
@@ -62259,9 +60537,9 @@
           "arm_lib": 10,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 10,
-          "pint_pend_peso": 11.9,
+          "pint_ok": 10,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 10,
           "env_pend_peso": 11.9,
@@ -62274,12 +60552,12 @@
           "long": 202,
           "cant": 4,
           "peso": 4.6,
-          "arm_lib": 0,
-          "arm_pend": 4,
-          "arm_pend_peso": 4.6,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 4.6,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 4.6,
@@ -62292,9 +60570,9 @@
           "long": 100,
           "cant": 2,
           "peso": 0.52,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 0.52,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 0.52,
@@ -62436,9 +60714,9 @@
           "long": 50,
           "cant": 36,
           "peso": 3.24,
-          "arm_lib": 0,
-          "arm_pend": 36,
-          "arm_pend_peso": 3.24,
+          "arm_lib": 36,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 36,
           "pint_pend_peso": 3.24,
@@ -62562,9 +60840,9 @@
           "long": 4834,
           "cant": 3,
           "peso": 90.75,
-          "arm_lib": 0,
-          "arm_pend": 3,
-          "arm_pend_peso": 90.75,
+          "arm_lib": 3,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 3,
           "pint_pend_peso": 90.75,
@@ -62580,9 +60858,9 @@
           "long": 4839,
           "cant": 1,
           "peso": 30.29,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 30.29,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 30.29,
@@ -62598,9 +60876,9 @@
           "long": 4390,
           "cant": 1,
           "peso": 27.52,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 27.52,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 27.52,
@@ -62616,9 +60894,9 @@
           "long": 4841,
           "cant": 2,
           "peso": 60.6,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 60.6,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 60.6,
@@ -62634,9 +60912,9 @@
           "long": 5171,
           "cant": 1,
           "peso": 32.32,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 32.32,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 32.32,
@@ -62652,9 +60930,9 @@
           "long": 4390,
           "cant": 1,
           "peso": 27.52,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 27.52,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 27.52,
@@ -62670,9 +60948,9 @@
           "long": 4390,
           "cant": 1,
           "peso": 27.52,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 27.52,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 27.52,
@@ -62688,9 +60966,9 @@
           "long": 1050,
           "cant": 2,
           "peso": 13.92,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 13.92,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 13.92,
@@ -62706,9 +60984,9 @@
           "long": 3822,
           "cant": 9,
           "peso": 216.27,
-          "arm_lib": 0,
-          "arm_pend": 9,
-          "arm_pend_peso": 216.27,
+          "arm_lib": 9,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 9,
           "pint_pend_peso": 216.27,
@@ -62952,144 +61230,11 @@
           "pend": 1
         },
         {
-          "cod": "BKU-PCR-300",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 4553,
-          "cant": 7,
-          "pend": 7
-        },
-        {
-          "cod": "BKU-PCR-301",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 4890,
-          "cant": 7,
-          "pend": 7
-        },
-        {
-          "cod": "BKU-PCR-302",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 3242,
-          "cant": 7,
-          "pend": 7
-        },
-        {
-          "cod": "BKU-PL-301",
-          "prod": "Placa",
-          "long": 190,
-          "cant": 1,
-          "pend": 1
-        },
-        {
           "cod": "BLR-TI-1",
           "prod": "Tilla de Traccion",
           "long": 1720,
           "cant": 6,
           "pend": 6
-        },
-        {
-          "cod": "BMU-CH-5",
-          "prod": "Cruz Horizontal",
-          "long": 8801,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-10",
-          "prod": "Cruz Horizontal",
-          "long": 9508,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-13",
-          "prod": "Cruz Horizontal",
-          "long": 9487,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-15",
-          "prod": "Cruz Horizontal",
-          "long": 8976,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-21",
-          "prod": "Cruz Horizontal",
-          "long": 10819,
-          "cant": 2,
-          "pend": 1.5
-        },
-        {
-          "cod": "BMU-CH-23",
-          "prod": "Cruz Horizontal",
-          "long": 9561,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-25",
-          "prod": "Cruz Horizontal",
-          "long": 10198,
-          "cant": 2,
-          "pend": 1.5
-        },
-        {
-          "cod": "BMU-CH-26",
-          "prod": "Cruz Horizontal",
-          "long": 10083,
-          "cant": 2,
-          "pend": 1.5
-        },
-        {
-          "cod": "BMU-CH-32",
-          "prod": "Cruz Horizontal",
-          "long": 8786,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-34",
-          "prod": "Cruz Horizontal",
-          "long": 11343,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-40",
-          "prod": "Cruz Horizontal",
-          "long": 10751,
-          "cant": 2,
-          "pend": 1.5
-        },
-        {
-          "cod": "BMU-CH-41",
-          "prod": "Cruz Horizontal",
-          "long": 10643,
-          "cant": 2,
-          "pend": 1.5
-        },
-        {
-          "cod": "BMU-CH-42",
-          "prod": "Cruz Horizontal",
-          "long": 9628,
-          "cant": 2,
-          "pend": 1.5
-        },
-        {
-          "cod": "BMU-CH-52",
-          "prod": "Cruz Horizontal",
-          "long": 8755,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-CH-55",
-          "prod": "Cruz Horizontal",
-          "long": 8808,
-          "cant": 1,
-          "pend": 0.5
         },
         {
           "cod": "BMU-CR-1",
@@ -63519,76 +61664,6 @@
           "pend": 10
         },
         {
-          "cod": "BMU-PIS-1",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 3,
-          "pend": 3
-        },
-        {
-          "cod": "BMU-PIS-2",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMU-PIS-3",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMU-PIS-4",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-5",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-6",
-          "prod": "Pilar Alma Llena",
-          "long": 780,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-7",
-          "prod": "Pilar Alma Llena",
-          "long": 785,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-8",
-          "prod": "Pilar Alma Llena",
-          "long": 762,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-21",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-24",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 1,
-          "pend": 1
-        },
-        {
           "cod": "BMU-SC-1",
           "prod": "Soporte Cruz",
           "long": 125,
@@ -63638,55 +61713,6 @@
           "pend": 42
         },
         {
-          "cod": "BMU-VTI-1",
-          "prod": "Viga Techo IS",
-          "long": 31430,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-VTI-2",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-3",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-4",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-VTI-5",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-VTI-6",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BMU-VTI-9",
-          "prod": "Viga Techo IS",
-          "long": 2955,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
           "cod": "34595-PS-5",
           "prod": "Pieza Suelta",
           "long": 120,
@@ -63697,62 +61723,6 @@
           "cod": "34547-CR-03",
           "prod": "Correa Techo",
           "long": 0,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CH-800",
-          "prod": "Cruz Horizontal",
-          "long": 5134,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-CH-801",
-          "prod": "Cruz Horizontal",
-          "long": 5129,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CH-802",
-          "prod": "Cruz Horizontal",
-          "long": 5139,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CH-803",
-          "prod": "Cruz Horizontal",
-          "long": 4717,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CH-804",
-          "prod": "Cruz Horizontal",
-          "long": 4713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CH-805",
-          "prod": "Cruz Horizontal",
-          "long": 4698,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CH-806",
-          "prod": "Cruz Horizontal",
-          "long": 4698,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-CH-807",
-          "prod": "Cruz Horizontal",
-          "long": 4698,
           "cant": 1,
           "pend": 1
         },
@@ -63811,48 +61781,6 @@
           "long": 5957,
           "cant": 1,
           "pend": 1
-        },
-        {
-          "cod": "BLR-CV-800",
-          "prod": "Cruz Vertical",
-          "long": 5334,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-CV-801",
-          "prod": "Cruz Vertical",
-          "long": 5257,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-CV-802",
-          "prod": "Cruz Vertical",
-          "long": 4938,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-CV-803",
-          "prod": "Cruz Vertical",
-          "long": 4855,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-CV-804",
-          "prod": "Cruz Vertical",
-          "long": 4355,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BLR-CV-805",
-          "prod": "Cruz Vertical",
-          "long": 4447,
-          "cant": 4,
-          "pend": 4
         },
         {
           "cod": "BLR-DI-800",
@@ -64044,34 +61972,6 @@
           "pend": 1
         },
         {
-          "cod": "BLR-PL-804",
-          "prod": "Placa",
-          "long": 340,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-PL-806",
-          "prod": "Placa",
-          "long": 260,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BLR-PL-809",
-          "prod": "Placa",
-          "long": 202,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BLR-PL-810",
-          "prod": "Placa",
-          "long": 100,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BLR-PTC-800",
           "prod": "Pilar Tubo Caño",
           "long": 681,
@@ -64121,13 +62021,6 @@
           "pend": 2
         },
         {
-          "cod": "BLR-SD-800",
-          "prod": "Soporte Diagonal",
-          "long": 50,
-          "cant": 36,
-          "pend": 36
-        },
-        {
           "cod": "BLR-SP-800",
           "prod": "SOPORTE",
           "long": 135,
@@ -64168,69 +62061,6 @@
           "long": 1568,
           "cant": 3,
           "pend": 3
-        },
-        {
-          "cod": "BLR-VAT-800",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4834,
-          "cant": 3,
-          "pend": 3
-        },
-        {
-          "cod": "BLR-VAT-801",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4839,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-VAT-802",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4390,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-VAT-803",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4841,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-VAT-804",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 5171,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-VAT-805",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4390,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-VAT-806",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4390,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-VAT-807",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 1050,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-VAT-808",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 3822,
-          "cant": 9,
-          "pend": 9
         },
         {
           "cod": "BLR-VTI-800",
@@ -64305,69 +62135,6 @@
           "pend": 10
         },
         {
-          "cod": "BKU-CR-1",
-          "prod": "Correa Techo",
-          "long": 6667,
-          "cant": 5,
-          "pend": 3
-        },
-        {
-          "cod": "BKU-PL-1",
-          "prod": "Placa",
-          "long": 115,
-          "cant": 3,
-          "pend": 3
-        },
-        {
-          "cod": "BKU-CV-200",
-          "prod": "Cruz Vertical",
-          "long": 3644,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BKU-CV-201",
-          "prod": "Cruz Vertical",
-          "long": 4911,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BKU-CV-202",
-          "prod": "Cruz Vertical",
-          "long": 4904,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BKU-PCR-200",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 4019,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BKU-PCR-206",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 3630,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BKU-PCR-211",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 3377,
-          "cant": 7,
-          "pend": 1
-        },
-        {
-          "cod": "BKU-PCR-213",
-          "prod": "Correa de Techo/ Perfilado",
-          "long": 3377,
-          "cant": 1,
-          "pend": 1
-        },
-        {
           "cod": "BKU-SC-200",
           "prod": "Soporte Cruz",
           "long": 125,
@@ -64389,67 +62156,11 @@
           "pend": 6
         },
         {
-          "cod": "BKU-PL-300",
-          "prod": "Placa",
-          "long": 440,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BKU-PL-301",
           "prod": "Placa",
           "long": 190,
           "cant": 1,
           "pend": 1
-        },
-        {
-          "cod": "BLR-CH-14",
-          "prod": "Cruz Horizontal",
-          "long": 6079,
-          "cant": 6,
-          "pend": 6
-        },
-        {
-          "cod": "BLR-CH-19",
-          "prod": "Cruz Horizontal",
-          "long": 7895,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-CV-7",
-          "prod": "Cruz Vertical",
-          "long": 7759,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-PL-4",
-          "prod": "Placa",
-          "long": 280,
-          "cant": 3,
-          "pend": 3
-        },
-        {
-          "cod": "BLR-PL-10",
-          "prod": "Placa",
-          "long": 155,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-AP-1",
-          "prod": "Elemento de fijacion",
-          "long": 280,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-AP-2",
-          "prod": "Elemento de fijacion",
-          "long": 280,
-          "cant": 9,
-          "pend": 9
         },
         {
           "cod": "BMU-CH-1",
@@ -65229,111 +62940,6 @@
           "pend": 10
         },
         {
-          "cod": "BMU-PIS-1",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 3,
-          "pend": 3
-        },
-        {
-          "cod": "BMU-PIS-2",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMU-PIS-3",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMU-PIS-4",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-5",
-          "prod": "Pilar Alma Llena",
-          "long": 684,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-6",
-          "prod": "Pilar Alma Llena",
-          "long": 780,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-7",
-          "prod": "Pilar Alma Llena",
-          "long": 785,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-8",
-          "prod": "Pilar Alma Llena",
-          "long": 762,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-15",
-          "prod": "Pilar Alma Llena",
-          "long": 2333,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-17",
-          "prod": "Pilar Alma Llena",
-          "long": 2901,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-18",
-          "prod": "Pilar Alma Llena",
-          "long": 2176,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-21",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PIS-24",
-          "prod": "Pilar Alma Llena",
-          "long": 683,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-PL-1",
-          "prod": "Placa",
-          "long": 311,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-SC-1",
-          "prod": "Soporte Cruz",
-          "long": 125,
-          "cant": 80,
-          "pend": 80
-        },
-        {
           "cod": "BMU-SC-2",
           "prod": "Soporte Cruz",
           "long": 125,
@@ -65429,91 +63035,7 @@
           "prod": "Viga Techo IS",
           "long": 31430,
           "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-2",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-3",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-4",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-5",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-6",
-          "prod": "Viga Techo IS",
-          "long": 2713,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-7",
-          "prod": "Viga Techo IS",
-          "long": 476,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VTI-9",
-          "prod": "Viga Techo IS",
-          "long": 2955,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VAT-204",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4804,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VAT-201",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4923,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMU-VAT-202",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 6920,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMU-VAT-205",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 7722,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMU-VAT-203",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 4804,
-          "cant": 1,
-          "pend": 1
+          "pend": 0.33
         },
         {
           "cod": "34595-TCN-2",
@@ -65540,48 +63062,6 @@
           "cod": "34547-CR-03",
           "prod": "Correa Techo",
           "long": 0,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "34729-CN-1",
-          "prod": "Canaleta x Kg.",
-          "long": 75000,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "34729-TCN-2",
-          "prod": "Tapa de Canaleta",
-          "long": 375,
-          "cant": 8,
-          "pend": 8
-        },
-        {
-          "cod": "34732-CN-1",
-          "prod": "Canaleta x Kg.",
-          "long": 48000,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "34732-TCN-2",
-          "prod": "Tapa de Canaleta",
-          "long": 450,
-          "cant": 10,
-          "pend": 10
-        },
-        {
-          "cod": "34732-BB-9",
-          "prod": "Babeta metálica - Ml",
-          "long": 52000,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "34732-BB-10",
-          "prod": "Babeta metálica - Ml",
-          "long": 55500,
           "cant": 1,
           "pend": 1
         },
@@ -65943,72 +63423,16 @@
           "pend": 1
         },
         {
-          "cod": "BLR-PL-800",
-          "prod": "Placa",
-          "long": 130,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BLR-PL-801",
-          "prod": "Placa",
-          "long": 280,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-PL-802",
-          "prod": "Placa",
-          "long": 300,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-PL-803",
-          "prod": "Placa",
-          "long": 220,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-PL-804",
-          "prod": "Placa",
-          "long": 340,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BLR-PL-805",
           "prod": "Placa",
           "long": 860,
           "cant": 8,
-          "pend": 8
+          "pend": 3
         },
         {
           "cod": "BLR-PL-806",
           "prod": "Placa",
           "long": 260,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BLR-PL-807",
-          "prod": "Placa",
-          "long": 221,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BLR-PL-808",
-          "prod": "Placa",
-          "long": 199,
-          "cant": 10,
-          "pend": 10
-        },
-        {
-          "cod": "BLR-PL-809",
-          "prod": "Placa",
-          "long": 202,
           "cant": 4,
           "pend": 4
         },
