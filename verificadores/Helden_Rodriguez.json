@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T19:23:19.911Z",
+  "updatedAt": "2026-12-04T10:39:05.016Z",
   "updatedBy": "Helden Rodriguez",
   "checks": {
     "24969_1": {
@@ -55287,7 +55287,8 @@
       "qty_lib": 1
     },
     "25925_80": {
-      "arm_state": "soldado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25965_27": {
       "arm_state": "liberado",
@@ -55636,7 +55637,7 @@
       "qty_lib": 1
     },
     "25925_87": {
-      "arm_state": "armado"
+      "arm_state": "soldado"
     },
     "24623_34": {
       "arm_state": "armado"
@@ -55670,7 +55671,8 @@
       "arm_state": "armado"
     },
     "25925_65": {
-      "arm_state": "soldado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25925_76": {
       "arm_state": "armado"
@@ -56280,6 +56282,31 @@
       "qty_lib": 1,
       "arm_state": "liberado",
       "pint_state": "pintado"
+    },
+    "25925_74": {
+      "arm_state": "armado"
+    },
+    "25925_72": {
+      "arm_state": "soldado"
+    },
+    "25925_75": {
+      "arm_state": "armado"
+    },
+    "25814_293": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25814_297": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25814_298": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25814_299": {
+      "arm_state": "liberado",
+      "qty_lib": 1
     }
   },
   "otMeta": {}
