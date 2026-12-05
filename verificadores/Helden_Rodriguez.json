@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T10:44:19.751Z",
+  "updatedAt": "2026-12-05T10:44:50.402Z",
   "updatedBy": "Helden Rodriguez",
   "checks": {
     "24969_1": {
@@ -47680,7 +47680,7 @@
     },
     "25986_28": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2
     },
     "25986_19": {
       "arm_state": "liberado",
@@ -47773,7 +47773,7 @@
     },
     "25986_33": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 5
     },
     "26032_6": {
       "qty_lib": 24,
@@ -56724,6 +56724,10 @@
     },
     "25986_21": {
       "qty_lib": 1,
+      "arm_state": "liberado"
+    },
+    "25986_29": {
+      "qty_lib": 2,
       "arm_state": "liberado"
     }
   },
