@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T11:52:53.648Z",
+  "updatedAt": "2026-12-06T11:55:59.136Z",
   "updatedBy": "Angel Villa",
   "checks": {
     "25257_1": {
@@ -51032,11 +51032,13 @@
     },
     "25258_145": {
       "arm_state": "liberado",
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_147": {
       "arm_state": "liberado",
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_125": {
       "arm_state": "liberado",
@@ -51369,7 +51371,8 @@
       "pint_state": "pintado"
     },
     "25258_143": {
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25258_163": {
       "arm_state": "armado"
@@ -51396,7 +51399,8 @@
       "arm_state": "armado"
     },
     "25258_155": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25258_153": {
       "arm_state": "armado"
