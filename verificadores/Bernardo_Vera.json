@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T10:24:39.847Z",
+  "updatedAt": "2026-12-07T14:38:45.533Z",
   "updatedBy": "Bernardo Vera",
   "checks": {
     "25694_1": {
@@ -33952,23 +33952,28 @@
     },
     "25381_81": {
       "qty_lib": 15,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_84": {
       "qty_lib": 7,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_459": {
       "qty_lib": 8,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_460": {
       "qty_lib": 6,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_607": {
       "qty_lib": 28,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_22": {
       "qty_lib": 1,
@@ -34224,19 +34229,23 @@
     },
     "25381_80": {
       "qty_lib": 15,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_83": {
       "qty_lib": 5,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_452": {
       "qty_lib": 10,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_453": {
       "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_454": {
       "qty_lib": 16,
@@ -34258,11 +34267,13 @@
     },
     "25381_703": {
       "qty_lib": 11,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_704": {
       "qty_lib": 5,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_605": {
       "qty_lib": 18,
@@ -34571,16 +34582,18 @@
     },
     "25381_82": {
       "qty_lib": 18,
-      "arm_state": "armado"
+      "arm_state": "armado",
+      "pint_state": "en_pintura"
     },
     "25381_85": {
       "qty_lib": 28,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "en_pintura"
     },
     "25381_302": {
       "qty_lib": 4,
       "arm_state": "liberado",
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "25815_125": {
       "qty_lib": 2,
@@ -49402,27 +49415,33 @@
     },
     "25381_456": {
       "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_77": {
       "qty_lib": 124,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_86": {
       "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_648": {
       "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_647": {
       "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_603": {
       "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25381_78": {
       "qty_lib": 93,
@@ -51310,7 +51329,8 @@
     },
     "25258_164": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25258_165": {
       "arm_state": "armado"
@@ -51332,11 +51352,13 @@
     },
     "25258_155": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25258_153": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25258_150": {
       "arm_state": "armado"
@@ -54146,7 +54168,7 @@
     },
     "25974_203": {
       "qty_lib": 12,
-      "arm_state": "armado"
+      "arm_state": "liberado"
     },
     "25925_96": {
       "qty_lib": 180,
@@ -55842,8 +55864,8 @@
       "arm_state": "liberado"
     },
     "25974_202": {
-      "qty_lib": 1,
-      "arm_state": "armado"
+      "qty_lib": 12,
+      "arm_state": "liberado"
     },
     "25974_205": {
       "qty_lib": 2,
@@ -56852,7 +56874,9 @@
       "qty_lib": 88
     },
     "25925_137": {
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "arm_state": "liberado",
+      "qty_lib": 112
     },
     "25925_129": {
       "arm_state": "armado",
@@ -57775,6 +57799,89 @@
       "qty_lib": 17
     },
     "25870_399": {
+      "qty_lib": 1,
+      "arm_state": "liberado",
+      "pint_state": "pintado"
+    },
+    "25925_141": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 44
+    },
+    "25925_142": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 56
+    },
+    "25925_131": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_132": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_133": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25925_134": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25925_138": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_139": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25925_140": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 12
+    },
+    "25835_16": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25835_17": {
+      "arm_state": "liberado",
+      "qty_lib": 16
+    },
+    "25835_18": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25835_19": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25835_20": {
+      "arm_state": "liberado",
+      "qty_lib": 32
+    },
+    "25974_214": {
+      "qty_lib": 3,
+      "arm_state": "liberado"
+    },
+    "25974_215": {
+      "qty_lib": 2,
+      "arm_state": "liberado"
+    },
+    "25986_79": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25381_705": {
       "qty_lib": 1,
       "arm_state": "liberado",
       "pint_state": "pintado"
