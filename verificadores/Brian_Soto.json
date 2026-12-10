@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:34:41.430Z",
+  "updatedAt": "2026-12-10T16:36:10.502Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -152300,26 +152300,26 @@
       "ot": "25659",
       "obra": "NAVE 4 CDLUQUE CHACOMER OP PILAR 16M",
       "cliente": "Kinetik SA",
-      "fecha": "1/12/2026",
+      "fecha": "10/12/2026",
       "avances": {
-        "arm": 47,
-        "pint": 45,
-        "env": 22,
+        "arm": 52,
+        "pint": 49,
+        "env": 23,
         "mont": 0
       },
       "totales": {
-        "cant": 15315,
-        "arm_lib": 7145,
-        "arm_pend": 8170,
-        "pint_ok": 6872.5,
-        "pint_pend": 8442.5,
+        "cant": 15295,
+        "arm_lib": 8025,
+        "arm_pend": 7270,
+        "pint_ok": 7426.5,
+        "pint_pend": 7868.5,
         "env_ok": 3445,
-        "env_pend": 11870,
-        "items": 198,
-        "peso_total": 601713.8,
-        "arm_pend_peso": 318182.87500000006,
-        "pint_pend_peso": 307303.6200000001,
-        "env_pend_peso": 421353.35000000003
+        "env_pend": 11850,
+        "items": 197,
+        "peso_total": 601600.8,
+        "arm_pend_peso": 311016.37000000005,
+        "pint_pend_peso": 295366.67000000016,
+        "env_pend_peso": 421240.35000000003
       },
       "items": [
         {
@@ -152656,9 +152656,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 80.28,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 80.28,
@@ -152674,9 +152674,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 39.94,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 39.94,
@@ -153124,9 +153124,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 80.28,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 80.28,
@@ -153142,9 +153142,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 39.94,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 39.94,
@@ -153211,9 +153211,9 @@
           "long": 1486,
           "cant": 416,
           "peso": 332.8,
-          "arm_lib": 0,
-          "arm_pend": 416,
-          "arm_pend_peso": 332.8,
+          "arm_lib": 416,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 416,
           "pint_pend_peso": 332.8,
@@ -153229,12 +153229,12 @@
           "long": 5425,
           "cant": 27,
           "peso": 1234.44,
-          "arm_lib": 12,
-          "arm_pend": 15,
-          "arm_pend_peso": 685.8,
-          "pint_ok": 0,
-          "pint_pend": 27,
-          "pint_pend_peso": 1234.44,
+          "arm_lib": 22,
+          "arm_pend": 5,
+          "arm_pend_peso": 228.6,
+          "pint_ok": 24,
+          "pint_pend": 3,
+          "pint_pend_peso": 137.16,
           "env_ok": 0,
           "env_pend": 27,
           "env_pend_peso": 1234.44,
@@ -153283,9 +153283,9 @@
           "long": 21942,
           "cant": 15,
           "peso": 12316.65,
-          "arm_lib": 0,
-          "arm_pend": 15,
-          "arm_pend_peso": 12316.65,
+          "arm_lib": 2.5,
+          "arm_pend": 12.5,
+          "arm_pend_peso": 10263.875,
           "pint_ok": 0,
           "pint_pend": 15,
           "pint_pend_peso": 12316.65,
@@ -153301,9 +153301,9 @@
           "long": 21942,
           "cant": 8,
           "peso": 6605.6,
-          "arm_lib": 0.5,
-          "arm_pend": 7.5,
-          "arm_pend_peso": 6192.75,
+          "arm_lib": 1.5,
+          "arm_pend": 6.5,
+          "arm_pend_peso": 5367.05,
           "pint_ok": 0,
           "pint_pend": 8,
           "pint_pend_peso": 6605.6,
@@ -153319,9 +153319,9 @@
           "long": 21942,
           "cant": 8,
           "peso": 6605.6,
-          "arm_lib": 0,
-          "arm_pend": 8,
-          "arm_pend_peso": 6605.6,
+          "arm_lib": 1.5,
+          "arm_pend": 6.5,
+          "arm_pend_peso": 5367.05,
           "pint_ok": 0,
           "pint_pend": 8,
           "pint_pend_peso": 6605.6,
@@ -153592,9 +153592,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 80.28,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 80.28,
@@ -153610,9 +153610,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 39.94,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 39.94,
@@ -153679,9 +153679,9 @@
           "long": 1486,
           "cant": 416,
           "peso": 332.8,
-          "arm_lib": 0,
-          "arm_pend": 416,
-          "arm_pend_peso": 332.8,
+          "arm_lib": 416,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 416,
           "pint_pend_peso": 332.8,
@@ -153700,9 +153700,9 @@
           "arm_lib": 27,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 8,
-          "pint_pend": 19,
-          "pint_pend_peso": 868.68,
+          "pint_ok": 27,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 27,
           "env_pend_peso": 1234.44,
@@ -154366,9 +154366,9 @@
           "arm_lib": 0,
           "arm_pend": 5,
           "arm_pend_peso": 187.4,
-          "pint_ok": 0,
-          "pint_pend": 5,
-          "pint_pend_peso": 187.4,
+          "pint_ok": 4,
+          "pint_pend": 1,
+          "pint_pend_peso": 37.48,
           "env_ok": 0,
           "env_pend": 5,
           "env_pend_peso": 187.4,
@@ -154384,9 +154384,9 @@
           "arm_lib": 0,
           "arm_pend": 51,
           "arm_pend_peso": 1757.97,
-          "pint_ok": 0,
-          "pint_pend": 51,
-          "pint_pend_peso": 1757.97,
+          "pint_ok": 47,
+          "pint_pend": 4,
+          "pint_pend_peso": 137.88,
           "env_ok": 0,
           "env_pend": 51,
           "env_pend_peso": 1757.97,
@@ -154402,9 +154402,9 @@
           "arm_lib": 0,
           "arm_pend": 28,
           "arm_pend_peso": 939.68,
-          "pint_ok": 0,
-          "pint_pend": 28,
-          "pint_pend_peso": 939.68,
+          "pint_ok": 26,
+          "pint_pend": 2,
+          "pint_pend_peso": 67.12,
           "env_ok": 0,
           "env_pend": 28,
           "env_pend_peso": 939.68,
@@ -154420,9 +154420,9 @@
           "arm_lib": 0,
           "arm_pend": 5,
           "arm_pend_peso": 187.4,
-          "pint_ok": 0,
-          "pint_pend": 5,
-          "pint_pend_peso": 187.4,
+          "pint_ok": 4,
+          "pint_pend": 1,
+          "pint_pend_peso": 37.48,
           "env_ok": 0,
           "env_pend": 5,
           "env_pend_peso": 187.4,
@@ -154456,9 +154456,9 @@
           "arm_lib": 80,
           "arm_pend": 150,
           "arm_pend_peso": 607.5,
-          "pint_ok": 80,
-          "pint_pend": 150,
-          "pint_pend_peso": 607.5,
+          "pint_ok": 199,
+          "pint_pend": 31,
+          "pint_pend_peso": 125.55,
           "env_ok": 80,
           "env_pend": 150,
           "env_pend_peso": 607.5,
@@ -154492,9 +154492,9 @@
           "arm_lib": 320,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 168,
-          "pint_pend": 152,
-          "pint_pend_peso": 538.08,
+          "pint_ok": 320,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 168,
           "env_pend": 152,
           "env_pend_peso": 538.08,
@@ -154510,9 +154510,9 @@
           "arm_lib": 165,
           "arm_pend": 155,
           "arm_pend_peso": 548.7,
-          "pint_ok": 165,
-          "pint_pend": 155,
-          "pint_pend_peso": 548.7,
+          "pint_ok": 316,
+          "pint_pend": 4,
+          "pint_pend_peso": 14.16,
           "env_ok": 165,
           "env_pend": 155,
           "env_pend_peso": 548.7,
@@ -154669,12 +154669,12 @@
           "long": 5495,
           "cant": 176,
           "peso": 9672.96,
-          "arm_lib": 125,
-          "arm_pend": 51,
-          "arm_pend_peso": 2802.96,
-          "pint_ok": 108,
-          "pint_pend": 68,
-          "pint_pend_peso": 3737.28,
+          "arm_lib": 158,
+          "arm_pend": 18,
+          "arm_pend_peso": 989.28,
+          "pint_ok": 115,
+          "pint_pend": 61,
+          "pint_pend_peso": 3352.56,
           "env_ok": 108,
           "env_pend": 68,
           "env_pend_peso": 3737.28,
@@ -154708,9 +154708,9 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 1174.03,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 1174.03,
@@ -154726,9 +154726,9 @@
           "arm_lib": 6,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 5,
-          "pint_pend": 1,
-          "pint_pend_peso": 1280.41,
+          "pint_ok": 6,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 3,
           "env_pend": 3,
           "env_pend_peso": 3841.23,
@@ -154798,9 +154798,9 @@
           "arm_lib": 5,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 1,
-          "pint_pend_peso": 2424.11,
+          "pint_ok": 5,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 3,
           "env_pend": 2,
           "env_pend_peso": 4848.22,
@@ -155399,24 +155399,6 @@
           "env_pend": 2,
           "env_pend_peso": 1,
           "literal": "TCN"
-        },
-        {
-          "item": 273,
-          "cod": "16101-CNP-1",
-          "prod": "Caño Pintado",
-          "long": 6000,
-          "cant": 20,
-          "peso": 113,
-          "arm_lib": 0,
-          "arm_pend": 20,
-          "arm_pend_peso": 113,
-          "pint_ok": 20,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 20,
-          "env_pend_peso": 113,
-          "literal": "CNP"
         },
         {
           "item": 274,
@@ -156036,18 +156018,11 @@
           "pend": 126
         },
         {
-          "cod": "BJK-TI-100",
-          "prod": "Tilla de Traccion",
-          "long": 1486,
-          "cant": 416,
-          "pend": 416
-        },
-        {
           "cod": "BJK-VAT-100",
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 5425,
           "cant": 27,
-          "pend": 15
+          "pend": 5
         },
         {
           "cod": "BJK-VTR-100",
@@ -156068,21 +156043,21 @@
           "prod": "Viga Techo Reticulada de angulos",
           "long": 21942,
           "cant": 15,
-          "pend": 15
+          "pend": 12.5
         },
         {
           "cod": "BJK-VTR-103",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 21942,
           "cant": 8,
-          "pend": 7.5
+          "pend": 6.5
         },
         {
           "cod": "BJK-VTR-104",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 21942,
           "cant": 8,
-          "pend": 8
+          "pend": 6.5
         },
         {
           "cod": "BJK-CT-201",
@@ -156118,13 +156093,6 @@
           "long": 125,
           "cant": 126,
           "pend": 126
-        },
-        {
-          "cod": "BJK-TI-200",
-          "prod": "Tilla de Traccion",
-          "long": 1486,
-          "cant": 416,
-          "pend": 416
         },
         {
           "cod": "BJK-VTR-201",
@@ -156278,7 +156246,7 @@
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 5495,
           "cant": 176,
-          "pend": 51
+          "pend": 18
         },
         {
           "cod": "BJK-PIS-608",
@@ -156370,13 +156338,6 @@
           "long": 5615,
           "cant": 120,
           "pend": 120
-        },
-        {
-          "cod": "16101-CNP-1",
-          "prod": "Caño Pintado",
-          "long": 6000,
-          "cant": 20,
-          "pend": 20
         },
         {
           "cod": "BNK-CH-1",
@@ -156647,20 +156608,6 @@
           "pend": 2
         },
         {
-          "cod": "BJK-SP-2",
-          "prod": "SOPORTE",
-          "long": 6000,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BJK-SP-3",
-          "prod": "SOPORTE",
-          "long": 6000,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BJK-TC-2",
           "prod": "Tilla de compresion",
           "long": 1098,
@@ -156766,20 +156713,6 @@
           "pend": 2
         },
         {
-          "cod": "BJK-SP-101",
-          "prod": "SOPORTE",
-          "long": 6000,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BJK-SP-102",
-          "prod": "SOPORTE",
-          "long": 6000,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BJK-TI-100",
           "prod": "Tilla de Traccion",
           "long": 1486,
@@ -156791,7 +156724,7 @@
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 5425,
           "cant": 27,
-          "pend": 27
+          "pend": 3
         },
         {
           "cod": "BJK-VTR-100",
@@ -156878,20 +156811,6 @@
           "pend": 2
         },
         {
-          "cod": "BJK-SP-201",
-          "prod": "SOPORTE",
-          "long": 6000,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BJK-SP-202",
-          "prod": "SOPORTE",
-          "long": 6000,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BJK-TC-200",
           "prod": "Tilla de compresion",
           "long": 1098,
@@ -156904,13 +156823,6 @@
           "long": 1486,
           "cant": 416,
           "pend": 416
-        },
-        {
-          "cod": "BJK-VAT-200",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 5425,
-          "cant": 27,
-          "pend": 19
         },
         {
           "cod": "BJK-VTR-201",
@@ -157001,28 +156913,28 @@
           "prod": "Cruz Vertical",
           "long": 8219,
           "cant": 5,
-          "pend": 5
+          "pend": 1
         },
         {
           "cod": "BJK-CV-604",
           "prod": "Cruz Vertical",
           "long": 7559,
           "cant": 51,
-          "pend": 51
+          "pend": 4
         },
         {
           "cod": "BJK-CV-605",
           "prod": "Cruz Vertical",
           "long": 7359,
           "cant": 28,
-          "pend": 28
+          "pend": 2
         },
         {
           "cod": "BJK-CV-611",
           "prod": "Cruz Vertical",
           "long": 8219,
           "cant": 5,
-          "pend": 5
+          "pend": 1
         },
         {
           "cod": "BJK-DI-600",
@@ -157036,7 +156948,7 @@
           "prod": "Mano Francesa",
           "long": 1119,
           "cant": 230,
-          "pend": 150
+          "pend": 31
         },
         {
           "cod": "BJK-MF-601",
@@ -157046,18 +156958,11 @@
           "pend": 150
         },
         {
-          "cod": "BJK-MF-602",
-          "prod": "Mano Francesa",
-          "long": 978,
-          "cant": 320,
-          "pend": 152
-        },
-        {
           "cod": "BJK-MF-603",
           "prod": "Mano Francesa",
           "long": 978,
           "cant": 320,
-          "pend": 155
+          "pend": 4
         },
         {
           "cod": "BJK-TI-600",
@@ -157071,28 +156976,7 @@
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 5495,
           "cant": 176,
-          "pend": 68
-        },
-        {
-          "cod": "BJK-PIS-601",
-          "prod": "Pilar Alma Llena",
-          "long": 16250,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BJK-PIS-602",
-          "prod": "Pilar Alma Llena",
-          "long": 17030,
-          "cant": 6,
-          "pend": 1
-        },
-        {
-          "cod": "BJK-PIS-606",
-          "prod": "Pilar Alma Llena",
-          "long": 16250,
-          "cant": 5,
-          "pend": 1
+          "pend": 61
         },
         {
           "cod": "BJK-PIS-608",
