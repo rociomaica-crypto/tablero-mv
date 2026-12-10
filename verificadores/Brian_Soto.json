@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:46:01.170Z",
+  "updatedAt": "2026-12-10T16:31:56.162Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -17069,7 +17069,7 @@
     },
     "25381_225": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 3
     },
     "25381_226": {
@@ -17780,12 +17780,12 @@
     },
     "25381_477": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25381_472": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25381_239": {
@@ -17795,17 +17795,17 @@
     },
     "25381_471": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25381_476": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25381_474": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25659_207": {
@@ -31964,7 +31964,10 @@
       "pint_state": "pintado",
       "qty_lib": 4
     },
-    "24623_223": {},
+    "24623_223": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
     "25197_98": {
       "arm_state": "liberado",
       "pint_state": "pintado",
@@ -33618,7 +33621,7 @@
     },
     "25659_204": {
       "arm_state": "armado",
-      "qty_lib": 101
+      "qty_lib": 109
     },
     "25623_281": {
       "arm_state": "liberado",
@@ -37498,8 +37501,9 @@
       "qty_lib": 1
     },
     "25659_205": {
-      "arm_state": "armado",
-      "qty_lib": 2
+      "arm_state": "liberado",
+      "qty_lib": 40,
+      "pint_state": "pintado"
     },
     "25659_135": {
       "arm_state": "armado",
@@ -37507,7 +37511,8 @@
     },
     "25381_581": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_305": {
       "arm_state": "liberado",
@@ -37519,7 +37524,8 @@
     },
     "25381_301": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25381_560": {
       "arm_state": "liberado",
@@ -37733,23 +37739,28 @@
     },
     "25381_81": {
       "arm_state": "liberado",
-      "qty_lib": 15
+      "qty_lib": 15,
+      "pint_state": "pintado"
     },
     "25381_84": {
       "arm_state": "liberado",
-      "qty_lib": 7
+      "qty_lib": 7,
+      "pint_state": "pintado"
     },
     "25381_459": {
       "arm_state": "liberado",
-      "qty_lib": 8
+      "qty_lib": 8,
+      "pint_state": "pintado"
     },
     "25381_460": {
       "arm_state": "liberado",
-      "qty_lib": 6
+      "qty_lib": 6,
+      "pint_state": "pintado"
     },
     "25381_607": {
       "arm_state": "liberado",
-      "qty_lib": 28
+      "qty_lib": 28,
+      "pint_state": "pintado"
     },
     "25381_22": {
       "arm_state": "liberado",
@@ -37990,27 +38001,33 @@
     },
     "25381_80": {
       "arm_state": "liberado",
-      "qty_lib": 15
+      "qty_lib": 15,
+      "pint_state": "pintado"
     },
     "25381_83": {
       "arm_state": "liberado",
-      "qty_lib": 5
+      "qty_lib": 5,
+      "pint_state": "pintado"
     },
     "25381_452": {
       "arm_state": "liberado",
-      "qty_lib": 10
+      "qty_lib": 10,
+      "pint_state": "pintado"
     },
     "25381_453": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25381_454": {
       "arm_state": "liberado",
-      "qty_lib": 16
+      "qty_lib": 16,
+      "pint_state": "pintado"
     },
     "25381_455": {
       "arm_state": "liberado",
-      "qty_lib": 16
+      "qty_lib": 16,
+      "pint_state": "pintado"
     },
     "25381_701": {
       "arm_state": "liberado",
@@ -38022,11 +38039,13 @@
     },
     "25381_703": {
       "arm_state": "liberado",
-      "qty_lib": 11
+      "qty_lib": 11,
+      "pint_state": "pintado"
     },
     "25381_704": {
       "arm_state": "liberado",
-      "qty_lib": 5
+      "qty_lib": 5,
+      "pint_state": "pintado"
     },
     "25381_605": {
       "arm_state": "liberado",
@@ -38285,15 +38304,17 @@
     },
     "25381_82": {
       "arm_state": "armado",
-      "qty_lib": 18
+      "qty_lib": 18,
+      "pint_state": "en_pintura"
     },
     "25381_85": {
       "arm_state": "liberado",
-      "qty_lib": 28
+      "qty_lib": 28,
+      "pint_state": "en_pintura"
     },
     "25381_302": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 4
     },
     "25815_125": {
@@ -38678,7 +38699,7 @@
     },
     "25381_42": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 6
     },
     "25381_36": {
@@ -39786,7 +39807,7 @@
       "qty_lib": 2
     },
     "25258_159": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "pint_state": "en_pintura",
       "qty_lib": 1
     },
@@ -40652,11 +40673,12 @@
     },
     "25381_424": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25381_423": {
-      "arm_state": "armado",
-      "qty_lib": 3
+      "arm_state": "liberado",
+      "qty_lib": 4
     },
     "25841_4": {
       "arm_state": "liberado",
@@ -40744,15 +40766,18 @@
     },
     "25381_418": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_419": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_420": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_426": {
       "arm_state": "liberado",
@@ -40765,13 +40790,14 @@
       "qty_lib": 2
     },
     "25381_655": {
-      "arm_state": "armado",
-      "pint_state": "en_pintura",
+      "arm_state": "liberado",
+      "pint_state": "pintado",
       "qty_lib": 9
     },
     "25381_48": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_429": {
       "arm_state": "liberado",
@@ -40790,7 +40816,7 @@
     },
     "25381_422": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 10
     },
     "25659_15": {
@@ -41012,8 +41038,8 @@
     },
     "25381_35": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
-      "qty_lib": 2
+      "pint_state": "pintado",
+      "qty_lib": 3
     },
     "25381_32": {
       "arm_state": "liberado",
@@ -41032,17 +41058,18 @@
     },
     "25381_654": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25381_657": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 1
     },
     "25381_421": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25876_11": {
       "arm_state": "liberado",
@@ -41061,7 +41088,8 @@
     },
     "25381_317": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_27": {
       "arm_state": "liberado",
@@ -42672,7 +42700,7 @@
     },
     "25381_527": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 6
     },
     "25381_529": {
@@ -42912,7 +42940,7 @@
     },
     "25381_531": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 2
     },
     "25659_53": {
@@ -43334,20 +43362,20 @@
       "qty_lib": 128
     },
     "25659_180": {
-      "arm_state": "armado",
-      "qty_lib": 80
+      "arm_state": "liberado",
+      "qty_lib": 230
     },
     "25659_181": {
-      "arm_state": "armado",
-      "qty_lib": 80
+      "arm_state": "liberado",
+      "qty_lib": 230
     },
     "25659_182": {
-      "arm_state": "armado",
-      "qty_lib": 168
+      "arm_state": "liberado",
+      "qty_lib": 320
     },
     "25659_183": {
-      "arm_state": "armado",
-      "qty_lib": 165
+      "arm_state": "liberado",
+      "qty_lib": 320
     },
     "25659_197": {
       "arm_state": "liberado",
@@ -45802,7 +45830,7 @@
     "25833_168": {
       "arm_state": "liberado",
       "qty_lib": 3,
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "25381_510": {
       "arm_state": "liberado",
@@ -46328,11 +46356,13 @@
     },
     "25381_530": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_535": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_525": {
       "arm_state": "liberado",
@@ -46674,7 +46704,7 @@
     "25833_171": {
       "arm_state": "liberado",
       "qty_lib": 1,
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "25856_270": {
       "arm_state": "liberado",
@@ -48070,12 +48100,12 @@
     "25833_170": {
       "arm_state": "liberado",
       "qty_lib": 1,
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "25833_169": {
       "arm_state": "liberado",
       "qty_lib": 2,
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "25849_1": {
       "arm_state": "liberado",
@@ -48836,31 +48866,38 @@
     },
     "25381_690": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25381_683": {
       "arm_state": "liberado",
-      "qty_lib": 6
+      "qty_lib": 6,
+      "pint_state": "pintado"
     },
     "25381_687": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_685": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_686": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25381_684": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_688": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_689": {
       "arm_state": "liberado",
@@ -49163,39 +49200,48 @@
     },
     "25381_456": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_77": {
       "arm_state": "liberado",
-      "qty_lib": 124
+      "qty_lib": 124,
+      "pint_state": "pintado"
     },
     "25381_86": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25381_648": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25381_647": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25381_603": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_78": {
       "arm_state": "liberado",
-      "qty_lib": 93
+      "qty_lib": 93,
+      "pint_state": "pintado"
     },
     "25381_604": {
       "arm_state": "liberado",
-      "qty_lib": 21
+      "qty_lib": 21,
+      "pint_state": "pintado"
     },
     "25381_79": {
       "arm_state": "liberado",
-      "qty_lib": 94
+      "qty_lib": 94,
+      "pint_state": "pintado"
     },
     "25107_1362": {
       "arm_state": "liberado",
@@ -50676,11 +50722,13 @@
     },
     "25258_145": {
       "arm_state": "liberado",
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_147": {
       "arm_state": "liberado",
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_125": {
       "arm_state": "liberado",
@@ -51013,13 +51061,17 @@
       "pint_state": "pintado"
     },
     "25258_143": {
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25258_163": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25258_164": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_165": {
       "arm_state": "armado"
@@ -51040,10 +51092,14 @@
       "arm_state": "armado"
     },
     "25258_155": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_153": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_150": {
       "arm_state": "armado"
@@ -51157,7 +51213,8 @@
       "pint_state": "pintado"
     },
     "24623_23": {
-      "arm_state": "armado"
+      "arm_state": "calibrado",
+      "qty_lib": 1
     },
     "24623_24": {
       "arm_state": "liberado",
@@ -51165,7 +51222,8 @@
       "pint_state": "pintado"
     },
     "24623_25": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_29": {
       "arm_state": "liberado",
@@ -51177,7 +51235,8 @@
       "qty_lib": 1
     },
     "24623_27": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_30": {
       "arm_state": "liberado",
@@ -51185,10 +51244,12 @@
       "pint_state": "pintado"
     },
     "24623_31": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_32": {
-      "arm_state": "armado"
+      "arm_state": "armado",
+      "qty_lib": 1
     },
     "24623_33": {
       "arm_state": "armado"
@@ -53882,7 +53943,7 @@
       "qty_lib": 1
     },
     "25974_203": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 12
     },
     "25925_96": {
@@ -53991,11 +54052,13 @@
     },
     "25870_369": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25870_359": {
       "arm_state": "liberado",
-      "qty_lib": 17
+      "qty_lib": 17,
+      "pint_state": "pintado"
     },
     "25938_61": {
       "arm_state": "liberado",
@@ -54137,7 +54200,7 @@
     },
     "25986_84": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2
     },
     "25986_83": {
       "arm_state": "liberado",
@@ -55072,7 +55135,7 @@
     },
     "25925_101": {
       "arm_state": "liberado",
-      "qty_lib": 400
+      "qty_lib": 779
     },
     "25925_115": {
       "arm_state": "liberado",
@@ -55434,7 +55497,7 @@
     },
     "25659_83": {
       "arm_state": "armado",
-      "qty_lib": 18
+      "qty_lib": 24
     },
     "25381_751": {
       "arm_state": "liberado",
@@ -55458,7 +55521,8 @@
     },
     "25870_360": {
       "arm_state": "liberado",
-      "qty_lib": 35
+      "qty_lib": 35,
+      "pint_state": "pintado"
     },
     "25870_330": {
       "arm_state": "liberado",
@@ -55576,16 +55640,16 @@
       "qty_lib": 3
     },
     "25974_202": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 12
     },
     "25974_205": {
       "arm_state": "armado",
       "qty_lib": 2
     },
     "25659_57": {
-      "arm_state": "armado",
-      "qty_lib": 13
+      "arm_state": "liberado",
+      "qty_lib": 27
     },
     "26020_8": {
       "arm_state": "liberado",
@@ -55652,7 +55716,8 @@
       "qty_lib": 1
     },
     "25925_87": {
-      "arm_state": "soldado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_34": {
       "arm_state": "armado"
@@ -55661,16 +55726,19 @@
       "arm_state": "armado"
     },
     "24623_37": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_36": {
       "arm_state": "armado"
     },
     "24623_38": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_39": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_40": {
       "arm_state": "armado"
@@ -55685,25 +55753,28 @@
       "arm_state": "armado"
     },
     "25974_221": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25974_222": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25925_65": {
       "arm_state": "liberado",
       "qty_lib": 1
     },
     "25925_76": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25814_211": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 6
     },
     "25814_224": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2
     },
     "25814_210": {
       "arm_state": "liberado",
@@ -56097,39 +56168,47 @@
     },
     "25107_1324": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1326": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1321": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1319": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1329": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1328": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 2
     },
     "25107_1323": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1330": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1322": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25381_741": {
       "arm_state": "liberado",
@@ -56289,11 +56368,13 @@
     },
     "25986_58": {
       "arm_state": "liberado",
-      "qty_lib": 10
+      "qty_lib": 10,
+      "pint_state": "pintado"
     },
     "25986_57": {
       "arm_state": "liberado",
-      "qty_lib": 10
+      "qty_lib": 10,
+      "pint_state": "pintado"
     },
     "25835_8": {
       "arm_state": "liberado",
@@ -56349,10 +56430,12 @@
       "qty_lib": 1
     },
     "25925_72": {
-      "arm_state": "soldado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25925_75": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25814_293": {
       "arm_state": "liberado",
@@ -56405,18 +56488,20 @@
       "qty_lib": 88
     },
     "25925_137": {
-      "pint_state": "pintado"
+      "pint_state": "pintado",
+      "arm_state": "liberado",
+      "qty_lib": 112
     },
     "25925_129": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 10
     },
     "25925_130": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 1
     },
     "25925_128": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "qty_lib": 1
     },
     "25814_294": {
@@ -56842,6 +56927,764 @@
       "qty_lib": 1
     },
     "25986_71": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_120": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25974_126": {
+      "arm_state": "armado",
+      "qty_lib": 2
+    },
+    "25974_129": {
+      "arm_state": "armado",
+      "qty_lib": 2
+    },
+    "24623_462": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_460": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_461": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_463": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_464": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_465": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_466": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_467": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_468": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_458": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25258_60": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 7
+    },
+    "25258_71": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_73": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_67": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_62": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_26": {
+      "arm_state": "armado",
+      "qty_lib": 7
+    },
+    "24623_108": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25870_521": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25870_522": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25870_523": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25870_517": {
+      "arm_state": "liberado",
+      "qty_lib": 16
+    },
+    "25870_518": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25870_519": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25870_520": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25870_372": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25870_338": {
+      "arm_state": "liberado",
+      "qty_lib": 96
+    },
+    "25870_340": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25107_1327": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1320": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1325": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_8": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25969_11": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25969_7": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25107_1548": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25107_1550": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25107_1534": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1528": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1533": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25107_1545": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25107_1532": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1546": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25107_1527": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25107_1529": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1549": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25107_1530": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1531": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1547": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "24623_219": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25969_152": {
+      "arm_state": "liberado",
+      "qty_lib": 60
+    },
+    "25969_150": {
+      "arm_state": "liberado",
+      "qty_lib": 60
+    },
+    "25969_149": {
+      "arm_state": "liberado",
+      "qty_lib": 30
+    },
+    "25969_148": {
+      "arm_state": "liberado",
+      "qty_lib": 30
+    },
+    "25969_151": {
+      "arm_state": "liberado",
+      "qty_lib": 30
+    },
+    "25969_18": {
+      "arm_state": "liberado",
+      "qty_lib": 9
+    },
+    "25969_22": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25969_20": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_17": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25969_21": {
+      "arm_state": "liberado",
+      "qty_lib": 5
+    },
+    "25969_15": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25969_27": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_36": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25969_39": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_38": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_37": {
+      "arm_state": "armado",
+      "qty_lib": 2
+    },
+    "25969_26": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_41": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_24": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_48": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_44": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_28": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_35": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_30": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_45": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_14": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_19": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_33": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_43": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_32": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_23": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_29": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_46": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_49": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_31": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_34": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_47": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_40": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_25": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_16": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_147": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25856_448": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25856_449": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_450": {
+      "qty_lib": 1
+    },
+    "25856_451": {
+      "qty_lib": 1
+    },
+    "25856_452": {
+      "qty_lib": 1
+    },
+    "25856_453": {
+      "qty_lib": 1
+    },
+    "25856_454": {
+      "qty_lib": 2
+    },
+    "25856_455": {
+      "qty_lib": 1
+    },
+    "25856_456": {
+      "qty_lib": 1
+    },
+    "25856_462": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_461": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_460": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_459": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_458": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "26020_1": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25986_168": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_175": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_123": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_416": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25856_410": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_417": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25856_412": {
+      "arm_state": "armado",
+      "qty_lib": 1
+    },
+    "25856_418": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_419": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_156": {
+      "arm_state": "liberado",
+      "qty_lib": 7
+    },
+    "25986_161": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25986_160": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25986_155": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25986_157": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_158": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25986_173": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_172": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_170": {
+      "arm_state": "liberado",
+      "qty_lib": 6
+    },
+    "25986_174": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25870_354": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_355": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_356": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_357": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_358": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25814_296": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_80": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_87": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25974_17": {
+      "arm_state": "liberado",
+      "qty_lib": 17
+    },
+    "25833_344": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 10
+    },
+    "25986_78": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 3
+    },
+    "25986_198": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_192": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25986_195": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 3
+    },
+    "25986_196": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_193": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 3
+    },
+    "25986_197": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25986_199": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25986_191": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 3
+    },
+    "25986_182": {
+      "arm_state": "armado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25986_126": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25974_189": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25974_192": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25969_9": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_58": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_84": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_83": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_75": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_69": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_399": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_141": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 44
+    },
+    "25925_142": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 56
+    },
+    "25925_131": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_132": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_133": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25925_134": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25925_138": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25925_139": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25925_140": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 12
+    },
+    "25986_79": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25835_16": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25835_17": {
+      "arm_state": "liberado",
+      "qty_lib": 16
+    },
+    "25835_18": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25835_19": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25835_20": {
+      "arm_state": "liberado",
+      "qty_lib": 32
+    },
+    "25974_214": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25974_215": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25381_705": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25974_223": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25965_32": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25814_227": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25814_212": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25814_225": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_224": {
       "arm_state": "liberado",
       "qty_lib": 1
     }
@@ -251821,46 +252664,28 @@
       "ot": "25925",
       "obra": "Puerto San José Ampliación -  Galpon 2- Op2",
       "cliente": "Concret Mix S.A",
-      "fecha": "1/12/2026",
+      "fecha": "10/12/2026",
       "avances": {
-        "arm": 78,
-        "pint": 14,
+        "arm": 81,
+        "pint": 42,
         "env": 1,
         "mont": 0
       },
       "totales": {
-        "cant": 4629,
-        "arm_lib": 3604,
-        "arm_pend": 1025,
-        "pint_ok": 633.38,
-        "pint_pend": 3995.62,
-        "env_ok": 54,
-        "env_pend": 4575,
-        "items": 142,
-        "peso_total": 139636,
-        "arm_pend_peso": 48698.19499999996,
-        "pint_pend_peso": 35550.5756,
-        "env_pend_peso": 123908.53000000007
+        "cant": 4562,
+        "arm_lib": 3705.5,
+        "arm_pend": 856.5,
+        "pint_ok": 1914,
+        "pint_pend": 2648,
+        "env_ok": 37.3,
+        "env_pend": 4524.7,
+        "items": 122,
+        "peso_total": 115359.24000000008,
+        "arm_pend_peso": 43625.90999999998,
+        "pint_pend_peso": 13004.390000000003,
+        "env_pend_peso": 97427.95550000004
       },
       "items": [
-        {
-          "item": 1,
-          "cod": "33778-AN-1",
-          "prod": "Anclaje",
-          "long": 800,
-          "cant": 34,
-          "peso": 2583.66,
-          "arm_lib": 34,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 34,
-          "pint_pend_peso": 2583.66,
-          "env_ok": 34,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "AN"
-        },
         {
           "item": 2,
           "cod": "BNG-CA-1",
@@ -251871,12 +252696,12 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0.34,
-          "pint_pend": 0.66,
-          "pint_pend_peso": 2885.4144,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4371.84,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
+          "env_ok": 0.66,
+          "env_pend": 0.34,
+          "env_pend_peso": 1486.4256,
           "literal": "BNG"
         },
         {
@@ -251898,24 +252723,6 @@
           "literal": "BNG"
         },
         {
-          "item": 4,
-          "cod": "BNG-CA-3",
-          "prod": "Cabriada Angulos",
-          "long": 46564,
-          "cant": 1,
-          "peso": 4337.66,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0.37,
-          "pint_pend": 0.63,
-          "pint_pend_peso": 2732.7258,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4337.66,
-          "literal": "BNG"
-        },
-        {
           "item": 5,
           "cod": "BNG-CA-4",
           "prod": "Cabriada Angulos",
@@ -251928,9 +252735,9 @@
           "pint_ok": 2,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 8728.62,
+          "env_ok": 0.66,
+          "env_pend": 1.34,
+          "env_pend_peso": 5848.1754,
           "literal": "BNG"
         },
         {
@@ -251943,12 +252750,12 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0.67,
-          "pint_pend": 0.33,
-          "pint_pend_peso": 1440.5754,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4365.38,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
+          "env_ok": 0.33,
+          "env_pend": 0.67,
+          "env_pend_peso": 2924.8046,
           "literal": "BNG"
         },
         {
@@ -251982,9 +252789,9 @@
           "pint_ok": 1,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4338.17,
+          "env_ok": 0.66,
+          "env_pend": 0.34,
+          "env_pend_peso": 1474.9778,
           "literal": "BNG"
         },
         {
@@ -252000,9 +252807,9 @@
           "pint_ok": 1,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4362.65,
+          "env_ok": 0.66,
+          "env_pend": 0.34,
+          "env_pend_peso": 1483.301,
           "literal": "BNG"
         },
         {
@@ -252018,9 +252825,9 @@
           "pint_ok": 1,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 4370.33,
+          "env_ok": 0.33,
+          "env_pend": 0.67,
+          "env_pend_peso": 2928.1211,
           "literal": "BNG"
         },
         {
@@ -252033,9 +252840,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 68.68,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 68.68,
@@ -252051,9 +252858,9 @@
           "arm_lib": 40,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 40,
-          "pint_pend_peso": 698.4,
+          "pint_ok": 40,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 40,
           "env_pend_peso": 698.4,
@@ -252087,9 +252894,9 @@
           "arm_lib": 32,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 32,
-          "pint_pend_peso": 528.64,
+          "pint_ok": 32,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 32,
           "env_pend_peso": 528.64,
@@ -252105,9 +252912,9 @@
           "arm_lib": 16,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 16,
-          "pint_pend_peso": 222.08,
+          "pint_ok": 16,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 16,
           "env_pend_peso": 222.08,
@@ -252123,9 +252930,9 @@
           "arm_lib": 8,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 8,
-          "pint_pend_peso": 114.16,
+          "pint_ok": 8,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 8,
           "env_pend_peso": 114.16,
@@ -252174,12 +252981,12 @@
           "long": 3000,
           "cant": 5,
           "peso": 92.3,
-          "arm_lib": 0,
-          "arm_pend": 5,
-          "arm_pend_peso": 92.3,
-          "pint_ok": 0,
-          "pint_pend": 5,
-          "pint_pend_peso": 92.3,
+          "arm_lib": 5,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 5,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 5,
           "env_pend_peso": 92.3,
@@ -252267,9 +253074,9 @@
           "arm_lib": 16,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 16,
-          "pint_pend_peso": 413.76,
+          "pint_ok": 16,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 16,
           "env_pend_peso": 413.76,
@@ -252285,9 +253092,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 87.64,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 87.64,
@@ -252303,9 +253110,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 93.2,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 93.2,
@@ -252996,141 +253803,15 @@
           "literal": "BNG"
         },
         {
-          "item": 65,
-          "cod": "BNG-PM-1",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "peso": 737.65,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 368.825,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 737.65,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 737.65,
-          "literal": "BNG"
-        },
-        {
-          "item": 66,
-          "cod": "BNG-PM-2",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "peso": 735.92,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 1,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 67,
-          "cod": "BNG-PM-3",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 1,
-          "peso": 642.9,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 1,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 68,
-          "cod": "BNG-PM-4",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 4,
-          "peso": 2569.28,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 2,
-          "env_pend": 2,
-          "env_pend_peso": 1284.64,
-          "literal": "BNG"
-        },
-        {
-          "item": 69,
-          "cod": "BNG-PM-5",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 2,
-          "peso": 1288.42,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 2,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 70,
-          "cod": "BNG-PM-6",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 2,
-          "peso": 1288.42,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 2,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 71,
-          "cod": "BNG-PM-7",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 1,
-          "peso": 642.9,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 1,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
           "item": 72,
           "cod": "BNG-PM-8",
           "prod": "Pilar Reticulado",
           "long": 10225,
           "cant": 1,
           "peso": 395.84,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 395.84,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 395.84,
@@ -253146,9 +253827,9 @@
           "long": 10225,
           "cant": 1,
           "peso": 394.81,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 197.405,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 394.81,
@@ -253164,9 +253845,9 @@
           "long": 11161,
           "cant": 1,
           "peso": 421.42,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 421.42,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 421.42,
@@ -253200,51 +253881,15 @@
           "long": 12092,
           "cant": 1,
           "peso": 444.64,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 444.64,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 444.64,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 444.64,
-          "literal": "BNG"
-        },
-        {
-          "item": 77,
-          "cod": "BNG-PM-13",
-          "prod": "Pilar Reticulado",
-          "long": 12092,
-          "cant": 1,
-          "peso": 444.64,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 444.64,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 444.64,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 444.64,
-          "literal": "BNG"
-        },
-        {
-          "item": 78,
-          "cod": "BNG-PM-14",
-          "prod": "Pilar Reticulado",
-          "long": 11161,
-          "cant": 1,
-          "peso": 421.42,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 421.42,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 421.42,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 421.42,
           "literal": "BNG"
         },
         {
@@ -253254,12 +253899,12 @@
           "long": 11161,
           "cant": 1,
           "peso": 420.39,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 210.195,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 420.39,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 420.39,
@@ -253272,12 +253917,12 @@
           "long": 10225,
           "cant": 1,
           "peso": 395.84,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 197.92,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 395.84,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 395.84,
@@ -253293,138 +253938,12 @@
           "arm_lib": 1,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 394.81,
+          "pint_ok": 1,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 1,
           "env_pend_peso": 394.81,
-          "literal": "BNG"
-        },
-        {
-          "item": 82,
-          "cod": "BNG-PM-18",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 1,
-          "peso": 651.33,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 1,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 83,
-          "cod": "BNG-PM-19",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 2,
-          "peso": 1305.28,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 2,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 84,
-          "cod": "BNG-PM-20",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 2,
-          "peso": 1305.28,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 2,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 85,
-          "cod": "BNG-PM-21",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 1,
-          "peso": 651.33,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 1,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 86,
-          "cod": "BNG-PM-22",
-          "prod": "Pilar Reticulado",
-          "long": 8175,
-          "cant": 4,
-          "peso": 2603.04,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 4,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "BNG"
-        },
-        {
-          "item": 87,
-          "cod": "BNG-PM-23",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "peso": 746.08,
-          "arm_lib": 0.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 373.04,
-          "pint_ok": 0,
-          "pint_pend": 1,
-          "pint_pend_peso": 746.08,
-          "env_ok": 0,
-          "env_pend": 1,
-          "env_pend_peso": 746.08,
-          "literal": "BNG"
-        },
-        {
-          "item": 88,
-          "cod": "BNG-PM-24",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "peso": 744.35,
-          "arm_lib": 1,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 1,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 1,
-          "env_pend": 0,
-          "env_pend_peso": 0,
           "literal": "BNG"
         },
         {
@@ -253473,9 +253992,9 @@
           "arm_lib": 116,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 116,
-          "pint_pend_peso": 81.2,
+          "pint_ok": 116,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 116,
           "env_pend_peso": 81.2,
@@ -253491,9 +254010,9 @@
           "arm_lib": 116,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 116,
-          "pint_pend_peso": 81.2,
+          "pint_ok": 116,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 116,
           "env_pend_peso": 81.2,
@@ -253509,9 +254028,9 @@
           "arm_lib": 752,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 752,
-          "pint_pend_peso": 67.68,
+          "pint_ok": 151,
+          "pint_pend": 601,
+          "pint_pend_peso": 54.09,
           "env_ok": 0,
           "env_pend": 752,
           "env_pend_peso": 67.68,
@@ -253545,9 +254064,9 @@
           "arm_lib": 10,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 10,
-          "pint_pend_peso": 284.2,
+          "pint_ok": 10,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 10,
           "env_pend_peso": 284.2,
@@ -253563,9 +254082,9 @@
           "arm_lib": 180,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 180,
-          "pint_pend_peso": 585,
+          "pint_ok": 180,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 180,
           "env_pend_peso": 585,
@@ -253581,9 +254100,9 @@
           "arm_lib": 132,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 132,
-          "pint_pend_peso": 442.2,
+          "pint_ok": 132,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 132,
           "env_pend_peso": 442.2,
@@ -253650,9 +254169,9 @@
           "long": 1540,
           "cant": 877,
           "peso": 719.14,
-          "arm_lib": 840,
-          "arm_pend": 37,
-          "arm_pend_peso": 30.34,
+          "arm_lib": 877,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 877,
           "pint_pend_peso": 719.14,
@@ -253674,9 +254193,9 @@
           "pint_ok": 4,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 407.56,
+          "env_ok": 2,
+          "env_pend": 2,
+          "env_pend_peso": 203.78,
           "literal": "BNG"
         },
         {
@@ -253692,45 +254211,9 @@
           "pint_ok": 32,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 32,
-          "env_pend_peso": 3336.32,
-          "literal": "BNG"
-        },
-        {
-          "item": 104,
-          "cod": "BNG-VAT-3",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 9531,
-          "cant": 4,
-          "peso": 407.2,
-          "arm_lib": 4,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 4,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 407.2,
-          "literal": "BNG"
-        },
-        {
-          "item": 105,
-          "cod": "BNG-VAT-4",
-          "prod": "Viga  Arriostre de tubos o caños",
-          "long": 9531,
-          "cant": 2,
-          "peso": 203.6,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 2,
-          "pint_pend": 0,
-          "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 203.6,
+          "env_ok": 25,
+          "env_pend": 7,
+          "env_pend_peso": 729.82,
           "literal": "BNG"
         },
         {
@@ -253746,9 +254229,9 @@
           "pint_ok": 8,
           "pint_pend": 0,
           "pint_pend_peso": 0,
-          "env_ok": 0,
-          "env_pend": 8,
-          "env_pend_peso": 834.08,
+          "env_ok": 7,
+          "env_pend": 1,
+          "env_pend_peso": 104.26,
           "literal": "BNG"
         },
         {
@@ -253761,9 +254244,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 1134.88,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 1134.88,
@@ -253779,9 +254262,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 1166.24,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 1166.24,
@@ -253797,9 +254280,9 @@
           "arm_lib": 4,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 1171,
+          "pint_ok": 4,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 4,
           "env_pend_peso": 1171,
@@ -253815,9 +254298,9 @@
           "arm_lib": 22,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 22,
-          "pint_pend_peso": 305.8,
+          "pint_ok": 22,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 22,
           "env_pend_peso": 305.8,
@@ -254031,9 +254514,9 @@
           "arm_lib": 44,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 44,
-          "pint_pend_peso": 30.8,
+          "pint_ok": 44,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 44,
           "env_pend_peso": 30.8,
@@ -254049,9 +254532,9 @@
           "arm_lib": 44,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 44,
-          "pint_pend_peso": 30.8,
+          "pint_ok": 44,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 44,
           "env_pend_peso": 30.8,
@@ -254067,9 +254550,9 @@
           "arm_lib": 0,
           "arm_pend": 176,
           "arm_pend_peso": 15.84,
-          "pint_ok": 0,
-          "pint_pend": 176,
-          "pint_pend_peso": 15.84,
+          "pint_ok": 176,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 176,
           "env_pend_peso": 15.84,
@@ -254085,9 +254568,9 @@
           "arm_lib": 33,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 33,
-          "pint_pend_peso": 99.66,
+          "pint_ok": 33,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 33,
           "env_pend_peso": 99.66,
@@ -254103,9 +254586,9 @@
           "arm_lib": 33,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 33,
-          "pint_pend_peso": 114.51,
+          "pint_ok": 33,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 33,
           "env_pend_peso": 114.51,
@@ -254154,12 +254637,12 @@
           "long": 6142,
           "cant": 10,
           "peso": 2144,
-          "arm_lib": 5,
-          "arm_pend": 5,
-          "arm_pend_peso": 1072,
-          "pint_ok": 0,
-          "pint_pend": 10,
-          "pint_pend_peso": 2144,
+          "arm_lib": 9.5,
+          "arm_pend": 0.5,
+          "arm_pend_peso": 107.2,
+          "pint_ok": 7,
+          "pint_pend": 3,
+          "pint_pend_peso": 643.2,
           "env_ok": 0,
           "env_pend": 10,
           "env_pend_peso": 2144,
@@ -254226,9 +254709,9 @@
           "long": 111000,
           "cant": 2,
           "peso": 2034,
-          "arm_lib": 1.5,
-          "arm_pend": 0.5,
-          "arm_pend_peso": 508.5,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 2034,
@@ -254244,9 +254727,9 @@
           "long": 375,
           "cant": 4,
           "peso": 2,
-          "arm_lib": 2,
-          "arm_pend": 2,
-          "arm_pend_peso": 1,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 4,
           "pint_pend_peso": 2,
@@ -254297,16 +254780,16 @@
           "prod": "Pieza Suelta",
           "long": 200,
           "cant": 112,
-          "peso": 0,
-          "arm_lib": 0,
-          "arm_pend": 112,
+          "peso": 33.6,
+          "arm_lib": 112,
+          "arm_pend": 0,
           "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 112,
-          "pint_pend_peso": 0,
+          "pint_pend_peso": 33.6,
           "env_ok": 0,
           "env_pend": 112,
-          "env_pend_peso": 0,
+          "env_pend_peso": 33.6,
           "literal": "PS"
         },
         {
@@ -254373,8 +254856,8 @@
           "arm_lib": 0,
           "arm_pend": 44,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 44,
+          "pint_ok": 44,
+          "pint_pend": 0,
           "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 44,
@@ -254391,8 +254874,8 @@
           "arm_lib": 0,
           "arm_pend": 56,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 56,
+          "pint_ok": 56,
+          "pint_pend": 0,
           "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 56,
@@ -254401,13 +254884,6 @@
         }
       ],
       "arm_pend_items": [
-        {
-          "cod": "BNG-CNP-1",
-          "prod": "Caño Pintado",
-          "long": 3000,
-          "cant": 5,
-          "pend": 5
-        },
         {
           "cod": "BNG-PCL-1",
           "prod": "Correa Lateral/ Perfilado",
@@ -254612,88 +255088,11 @@
           "pend": 2
         },
         {
-          "cod": "BNG-PM-1",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BNG-PM-8",
-          "prod": "Pilar Reticulado",
-          "long": 10225,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-9",
-          "prod": "Pilar Reticulado",
-          "long": 10225,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BNG-PM-10",
-          "prod": "Pilar Reticulado",
-          "long": 11161,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-12",
-          "prod": "Pilar Reticulado",
-          "long": 12092,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-13",
-          "prod": "Pilar Reticulado",
-          "long": 12092,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-14",
-          "prod": "Pilar Reticulado",
-          "long": 11161,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-15",
-          "prod": "Pilar Reticulado",
-          "long": 11161,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BNG-PM-16",
-          "prod": "Pilar Reticulado",
-          "long": 10225,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
-          "cod": "BNG-PM-23",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "pend": 0.5
-        },
-        {
           "cod": "BNG-SP-1",
           "prod": "SOPORTE",
           "long": 6000,
           "cant": 16,
           "pend": 16
-        },
-        {
-          "cod": "BNG-TI-3",
-          "prod": "Tilla de Traccion",
-          "long": 1540,
-          "cant": 877,
-          "pend": 37
         },
         {
           "cod": "BNG-PCR-500",
@@ -254756,7 +255155,7 @@
           "prod": "Viga Marquesina Reticulado",
           "long": 6142,
           "cant": 10,
-          "pend": 5
+          "pend": 0.5
         },
         {
           "cod": "BNG-VMR-502",
@@ -254778,27 +255177,6 @@
           "long": 123000,
           "cant": 1,
           "pend": 1
-        },
-        {
-          "cod": "34954-CN-3",
-          "prod": "Canaleta x Kg.",
-          "long": 111000,
-          "cant": 2,
-          "pend": 0.5
-        },
-        {
-          "cod": "34954-TCN-4",
-          "prod": "Tapa de Canaleta",
-          "long": 375,
-          "cant": 4,
-          "pend": 2
-        },
-        {
-          "cod": "34954-PS-7",
-          "prod": "Pieza Suelta",
-          "long": 200,
-          "cant": 112,
-          "pend": 112
         },
         {
           "cod": "34955-SCN-3",
@@ -254824,102 +255202,11 @@
       ],
       "pint_pend_items": [
         {
-          "cod": "33778-AN-1",
-          "prod": "Anclaje",
-          "long": 800,
-          "cant": 34,
-          "pend": 34
-        },
-        {
-          "cod": "BNG-CA-1",
-          "prod": "Cabriada Angulos",
-          "long": 46564,
-          "cant": 1,
-          "pend": 0.66
-        },
-        {
-          "cod": "BNG-CA-3",
-          "prod": "Cabriada Angulos",
-          "long": 46564,
-          "cant": 1,
-          "pend": 0.63
-        },
-        {
-          "cod": "BNG-CA-5",
-          "prod": "Cabriada Angulos",
-          "long": 46564,
-          "cant": 1,
-          "pend": 0.33
-        },
-        {
-          "cod": "BNG-CH-1",
-          "prod": "Cruz Horizontal",
-          "long": 12284,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BNG-CH-2",
-          "prod": "Cruz Horizontal",
-          "long": 12492,
-          "cant": 40,
-          "pend": 40
-        },
-        {
           "cod": "BNG-CH-3",
           "prod": "Cruz Horizontal",
           "long": 9748,
           "cant": 16,
           "pend": 16
-        },
-        {
-          "cod": "BNG-CH-4",
-          "prod": "Cruz Horizontal",
-          "long": 11814,
-          "cant": 32,
-          "pend": 32
-        },
-        {
-          "cod": "BNG-CH-5",
-          "prod": "Cruz Horizontal",
-          "long": 9932,
-          "cant": 16,
-          "pend": 16
-        },
-        {
-          "cod": "BNG-CH-6",
-          "prod": "Cruz Horizontal",
-          "long": 10206,
-          "cant": 8,
-          "pend": 8
-        },
-        {
-          "cod": "BNG-CNP-1",
-          "prod": "Caño Pintado",
-          "long": 3000,
-          "cant": 5,
-          "pend": 5
-        },
-        {
-          "cod": "BNG-CV-1",
-          "prod": "Cruz Vertical",
-          "long": 12777,
-          "cant": 16,
-          "pend": 16
-        },
-        {
-          "cod": "BNG-CV-2",
-          "prod": "Cruz Vertical",
-          "long": 10824,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BNG-CV-3",
-          "prod": "Cruz Vertical",
-          "long": 11512,
-          "cant": 4,
-          "pend": 4
         },
         {
           "cod": "BNG-DI-1",
@@ -255048,13 +255335,6 @@
           "pend": 10
         },
         {
-          "cod": "BNG-PM-1",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "pend": 1
-        },
-        {
           "cod": "BNG-PM-8",
           "prod": "Pilar Reticulado",
           "long": 10225,
@@ -255090,48 +255370,6 @@
           "pend": 1
         },
         {
-          "cod": "BNG-PM-13",
-          "prod": "Pilar Reticulado",
-          "long": 12092,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-14",
-          "prod": "Pilar Reticulado",
-          "long": 11161,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-15",
-          "prod": "Pilar Reticulado",
-          "long": 11161,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-16",
-          "prod": "Pilar Reticulado",
-          "long": 10225,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-17",
-          "prod": "Pilar Reticulado",
-          "long": 10225,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BNG-PM-23",
-          "prod": "Pilar Reticulado",
-          "long": 9468,
-          "cant": 1,
-          "pend": 1
-        },
-        {
           "cod": "BNG-SC-1",
           "prod": "Soporte Cruz",
           "long": 140,
@@ -255146,25 +255384,11 @@
           "pend": 24
         },
         {
-          "cod": "BNG-SC-3",
-          "prod": "Soporte Cruz",
-          "long": 130,
-          "cant": 116,
-          "pend": 116
-        },
-        {
-          "cod": "BNG-SC-4",
-          "prod": "Soporte Cruz",
-          "long": 130,
-          "cant": 116,
-          "pend": 116
-        },
-        {
           "cod": "BNG-SD-1",
           "prod": "Soporte Diagonal",
           "long": 50,
           "cant": 752,
-          "pend": 752
+          "pend": 601
         },
         {
           "cod": "BNG-SP-1",
@@ -255172,27 +255396,6 @@
           "long": 6000,
           "cant": 16,
           "pend": 16
-        },
-        {
-          "cod": "BNG-SP-2",
-          "prod": "SOPORTE",
-          "long": 4602,
-          "cant": 10,
-          "pend": 10
-        },
-        {
-          "cod": "BNG-TC-1",
-          "prod": "Tilla de compresion",
-          "long": 1398,
-          "cant": 180,
-          "pend": 180
-        },
-        {
-          "cod": "BNG-TC-2",
-          "prod": "Tilla de compresion",
-          "long": 1448,
-          "cant": 132,
-          "pend": 132
         },
         {
           "cod": "BNG-TE-1",
@@ -255223,34 +255426,6 @@
           "pend": 877
         },
         {
-          "cod": "BNG-VTI-1",
-          "prod": "Viga Techo IS",
-          "long": 7158,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BNG-VTI-2",
-          "prod": "Viga Techo IS",
-          "long": 7360,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BNG-VTI-3",
-          "prod": "Viga Techo IS",
-          "long": 7363,
-          "cant": 4,
-          "pend": 4
-        },
-        {
-          "cod": "BNG-CH-500",
-          "prod": "Cruz Horizontal",
-          "long": 9941,
-          "cant": 22,
-          "pend": 22
-        },
-        {
           "cod": "BNG-CH-501",
           "prod": "Cruz Horizontal",
           "long": 9959,
@@ -255272,41 +255447,6 @@
           "pend": 44
         },
         {
-          "cod": "BNG-SC-500",
-          "prod": "Soporte Cruz",
-          "long": 130,
-          "cant": 44,
-          "pend": 44
-        },
-        {
-          "cod": "BNG-SC-501",
-          "prod": "Soporte Cruz",
-          "long": 130,
-          "cant": 44,
-          "pend": 44
-        },
-        {
-          "cod": "BNG-SD-500",
-          "prod": "Soporte Diagonal",
-          "long": 50,
-          "cant": 176,
-          "pend": 176
-        },
-        {
-          "cod": "BNG-TC-500",
-          "prod": "Tilla de compresion",
-          "long": 1272,
-          "cant": 33,
-          "pend": 33
-        },
-        {
-          "cod": "BNG-TC-501",
-          "prod": "Tilla de compresion",
-          "long": 1513,
-          "cant": 33,
-          "pend": 33
-        },
-        {
           "cod": "BNG-TI-500",
           "prod": "Tilla de Traccion",
           "long": 1607,
@@ -255325,7 +255465,7 @@
           "prod": "Viga Marquesina Reticulado",
           "long": 6142,
           "cant": 10,
-          "pend": 10
+          "pend": 3
         },
         {
           "cod": "BNG-VMR-502",
@@ -255403,20 +255543,6 @@
           "long": 840,
           "cant": 12,
           "pend": 12
-        },
-        {
-          "cod": "34955-SCN-4",
-          "prod": "Soporte para canaleta",
-          "long": 480,
-          "cant": 44,
-          "pend": 44
-        },
-        {
-          "cod": "34955-PS-5",
-          "prod": "Pieza Suelta",
-          "long": 120,
-          "cant": 56,
-          "pend": 56
         }
       ]
     },
