@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:31:56.162Z",
+  "updatedAt": "2026-12-10T16:33:57.907Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -255550,118 +255550,28 @@
       "ot": "25926",
       "obra": "GALPÓN MIZUMO - MOTOR PARAGUAY",
       "cliente": "CHI TANG TSAI",
-      "fecha": "26/11/2026",
+      "fecha": "10/12/2026",
       "avances": {
-        "arm": 1,
+        "arm": 0,
         "pint": 0,
         "env": 0,
         "mont": 0
       },
       "totales": {
-        "cant": 8038,
-        "arm_lib": 75,
+        "cant": 7963,
+        "arm_lib": 0,
         "arm_pend": 7963,
         "pint_ok": 0,
-        "pint_pend": 8038,
+        "pint_pend": 7963,
         "env_ok": 0,
-        "env_pend": 8038,
-        "items": 526,
-        "peso_total": 366092.66000000003,
+        "env_pend": 7963,
+        "items": 521,
+        "peso_total": 362507.66000000003,
         "arm_pend_peso": 362507.66000000003,
-        "pint_pend_peso": 366092.66000000003,
-        "env_pend_peso": 366092.66000000003
+        "pint_pend_peso": 362507.66000000003,
+        "env_pend_peso": 362507.66000000003
       },
       "items": [
-        {
-          "item": 1,
-          "cod": "25926-AN-01",
-          "prod": "Anclaje",
-          "long": 950,
-          "cant": 56,
-          "peso": 2520,
-          "arm_lib": 56,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 56,
-          "pint_pend_peso": 2520,
-          "env_ok": 0,
-          "env_pend": 56,
-          "env_pend_peso": 2520,
-          "literal": "AN"
-        },
-        {
-          "item": 2,
-          "cod": "25926-AN-02",
-          "prod": "Anclaje",
-          "long": 950,
-          "cant": 5,
-          "peso": 675,
-          "arm_lib": 5,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 5,
-          "pint_pend_peso": 675,
-          "env_ok": 0,
-          "env_pend": 5,
-          "env_pend_peso": 675,
-          "literal": "AN"
-        },
-        {
-          "item": 3,
-          "cod": "25926-AN-03",
-          "prod": "Anclaje",
-          "long": 560,
-          "cant": 2,
-          "peso": 20,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 20,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 20,
-          "literal": "AN"
-        },
-        {
-          "item": 4,
-          "cod": "25926-AN-04",
-          "prod": "Anclaje",
-          "long": 560,
-          "cant": 2,
-          "peso": 10,
-          "arm_lib": 2,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 10,
-          "env_ok": 0,
-          "env_pend": 2,
-          "env_pend_peso": 10,
-          "literal": "AN"
-        },
-        {
-          "item": 5,
-          "cod": "25926-AN-05",
-          "prod": "Anclaje",
-          "long": 801,
-          "cant": 10,
-          "peso": 360,
-          "arm_lib": 10,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 10,
-          "pint_pend_peso": 360,
-          "env_ok": 0,
-          "env_pend": 10,
-          "env_pend_peso": 360,
-          "literal": "AN"
-        },
         {
           "item": 6,
           "cod": "BOL-CH-1",
@@ -267145,41 +267055,6 @@
       ],
       "pint_pend_items": [
         {
-          "cod": "25926-AN-01",
-          "prod": "Anclaje",
-          "long": 950,
-          "cant": 56,
-          "pend": 56
-        },
-        {
-          "cod": "25926-AN-02",
-          "prod": "Anclaje",
-          "long": 950,
-          "cant": 5,
-          "pend": 5
-        },
-        {
-          "cod": "25926-AN-03",
-          "prod": "Anclaje",
-          "long": 560,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "25926-AN-04",
-          "prod": "Anclaje",
-          "long": 560,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "25926-AN-05",
-          "prod": "Anclaje",
-          "long": 801,
-          "cant": 10,
-          "pend": 10
-        },
-        {
           "cod": "BOL-CH-1",
           "prod": "Cruz Horizontal",
           "long": 10005,
@@ -269243,6 +269118,41 @@
           "long": 7435,
           "cant": 1,
           "pend": 1
+        },
+        {
+          "cod": "BOL-VAI-8",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 7435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOL-VAI-9",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 7424,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOL-VAI-10",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 7424,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOL-VAI-11",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 7574,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOL-VAI-12",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 7574,
+          "cant": 14,
+          "pend": 14
         }
       ]
     },
