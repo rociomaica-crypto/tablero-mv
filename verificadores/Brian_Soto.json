@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T13:00:55.260Z",
+  "updatedAt": "2026-12-14T14:46:43.110Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -16422,7 +16422,8 @@
     },
     "24623_28": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25748_247": {
       "arm_state": "liberado",
@@ -39809,8 +39810,8 @@
     },
     "25258_159": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
-      "qty_lib": 1
+      "pint_state": "pintado",
+      "qty_lib": 2
     },
     "25258_152": {
       "arm_state": "liberado",
@@ -47547,11 +47548,13 @@
     },
     "25986_81": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_89": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_100": {
       "arm_state": "liberado",
@@ -47569,7 +47572,8 @@
     },
     "25986_130": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_124": {
       "arm_state": "liberado",
@@ -47595,7 +47599,8 @@
     },
     "25986_131": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_38": {
       "arm_state": "liberado",
@@ -47612,7 +47617,8 @@
     },
     "25986_3": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_37": {
       "arm_state": "liberado",
@@ -47729,7 +47735,8 @@
     },
     "25986_77": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_76": {
       "arm_state": "liberado",
@@ -47766,7 +47773,8 @@
     },
     "25986_12": {
       "arm_state": "liberado",
-      "qty_lib": 8
+      "qty_lib": 8,
+      "pint_state": "pintado"
     },
     "25986_16": {
       "arm_state": "liberado",
@@ -47778,7 +47786,8 @@
     },
     "25986_66": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_17": {
       "arm_state": "liberado",
@@ -51096,7 +51105,8 @@
     },
     "25258_163": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25258_164": {
       "arm_state": "liberado",
@@ -51110,10 +51120,14 @@
       "arm_state": "armado"
     },
     "25258_161": {
-      "arm_state": "armado"
+      "arm_state": "armado",
+      "pint_state": "en_pintura",
+      "qty_lib": 2
     },
     "25258_158": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "25258_157": {
       "arm_state": "armado"
@@ -51132,7 +51146,9 @@
       "qty_lib": 1
     },
     "25258_150": {
-      "arm_state": "armado"
+      "arm_state": "armado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
     },
     "25938_3": {
       "arm_state": "liberado",
@@ -51253,7 +51269,8 @@
     },
     "24623_25": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_29": {
       "arm_state": "liberado",
@@ -51262,11 +51279,13 @@
     },
     "24623_26": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_27": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_30": {
       "arm_state": "liberado",
@@ -51275,11 +51294,13 @@
     },
     "24623_31": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_32": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_33": {
       "arm_state": "armado"
@@ -54202,19 +54223,23 @@
     },
     "25986_2": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_1": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_6": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_7": {
       "arm_state": "liberado",
-      "qty_lib": 68
+      "qty_lib": 68,
+      "pint_state": "pintado"
     },
     "25986_27": {
       "arm_state": "liberado",
@@ -54223,7 +54248,8 @@
     },
     "25986_34": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_56": {
       "arm_state": "liberado",
@@ -54232,7 +54258,8 @@
     },
     "25986_90": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25986_103": {
       "arm_state": "liberado",
@@ -54241,7 +54268,8 @@
     },
     "25986_84": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_83": {
       "arm_state": "liberado",
@@ -54258,7 +54286,8 @@
     },
     "25986_86": {
       "arm_state": "liberado",
-      "qty_lib": 10
+      "qty_lib": 10,
+      "pint_state": "pintado"
     },
     "25938_165": {
       "arm_state": "liberado",
@@ -54326,7 +54355,8 @@
     },
     "25969_131": {
       "arm_state": "liberado",
-      "qty_lib": 160
+      "qty_lib": 160,
+      "pint_state": "pintado"
     },
     "25969_128": {
       "arm_state": "liberado",
@@ -55774,18 +55804,24 @@
       "qty_lib": 1
     },
     "24623_36": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "24623_38": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_39": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_40": {
-      "arm_state": "armado"
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
     },
     "24623_41": {},
     "26020_34": {
@@ -56783,8 +56819,8 @@
       "qty_lib": 4
     },
     "25974_213": {
-      "arm_state": "armado",
-      "qty_lib": 4,
+      "arm_state": "liberado",
+      "qty_lib": 16,
       "pint_state": "en_pintura"
     },
     "25974_212": {
@@ -56843,9 +56879,9 @@
       "pint_state": "pintado"
     },
     "25986_141": {
-      "arm_state": "armado",
-      "qty_lib": 8,
-      "pint_state": "en_pintura"
+      "arm_state": "liberado",
+      "qty_lib": 9,
+      "pint_state": "pintado"
     },
     "25986_144": {
       "arm_state": "liberado",
@@ -57583,11 +57619,13 @@
     },
     "25986_80": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_87": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25974_17": {
       "arm_state": "liberado",
@@ -57645,7 +57683,7 @@
     },
     "25986_182": {
       "arm_state": "liberado",
-      "pint_state": "en_pintura",
+      "pint_state": "pintado",
       "qty_lib": 4
     },
     "25986_126": {
@@ -57770,7 +57808,8 @@
     },
     "25974_214": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25974_215": {
       "arm_state": "liberado",
@@ -57964,12 +58003,12 @@
     "25258_81": {
       "arm_state": "armado",
       "pint_state": "en_pintura",
-      "qty_lib": 2
+      "qty_lib": 5
     },
     "25258_80": {
       "arm_state": "armado",
       "pint_state": "en_pintura",
-      "qty_lib": 2
+      "qty_lib": 4
     },
     "24623_210": {
       "arm_state": "liberado",
@@ -58047,15 +58086,18 @@
     },
     "25969_10": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25969_12": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25969_13": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_225": {
       "arm_state": "liberado",
@@ -58374,23 +58416,28 @@
     },
     "25986_178": {
       "arm_state": "liberado",
-      "qty_lib": 8
+      "qty_lib": 8,
+      "pint_state": "pintado"
     },
     "25986_179": {
       "arm_state": "liberado",
-      "qty_lib": 9
+      "qty_lib": 9,
+      "pint_state": "pintado"
     },
     "25986_185": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_188": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25986_189": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25974_151": {
       "arm_state": "liberado",
@@ -58531,6 +58578,99 @@
       "qty_lib": 2
     },
     "25728_29": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "24623_160": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "24623_243": {
+      "arm_state": "liberado",
+      "qty_lib": 12
+    },
+    "25969_200": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_194": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25969_209": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_207": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25258_100": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_94": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_106": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_90": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_114": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_680": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 40
+    },
+    "25986_88": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_186": {
+      "arm_state": "armado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25986_190": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 7
+    },
+    "25814_287": {
+      "arm_state": "armado",
+      "qty_lib": 4
+    },
+    "25870_502": {
+      "arm_state": "armado",
+      "qty_lib": 2
+    },
+    "25870_501": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25870_503": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25870_499": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25258_64": {
       "arm_state": "liberado",
       "qty_lib": 2
     }
@@ -252896,6 +253036,5432 @@
           "long": 600,
           "cant": 60,
           "pend": 60
+        }
+      ]
+    },
+    "25883": {
+      "ot": "25883",
+      "obra": "Ampliación Vemarcorp",
+      "cliente": "VEMARCORP SA",
+      "fecha": "14/12/2026",
+      "avances": {
+        "arm": 1,
+        "pint": 0,
+        "env": 1,
+        "mont": 0
+      },
+      "totales": {
+        "cant": 1044,
+        "arm_lib": 12,
+        "arm_pend": 1032,
+        "pint_ok": 0,
+        "pint_pend": 1044,
+        "env_ok": 12,
+        "env_pend": 1032,
+        "items": 169,
+        "peso_total": 49858.66,
+        "arm_pend_peso": 49552.66,
+        "pint_pend_peso": 49858.66,
+        "env_pend_peso": 49552.66
+      },
+      "items": [
+        {
+          "item": 1,
+          "cod": "34263-AN-1",
+          "prod": "Anclaje",
+          "long": 940,
+          "cant": 6,
+          "peso": 153,
+          "arm_lib": 6,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 153,
+          "env_ok": 6,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "AN"
+        },
+        {
+          "item": 2,
+          "cod": ".R.34263-AN-1",
+          "prod": "Anclaje",
+          "long": 940,
+          "cant": 6,
+          "peso": 153,
+          "arm_lib": 6,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 153,
+          "env_ok": 6,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": ".R.34263"
+        },
+        {
+          "item": 3,
+          "cod": "BPN-CT-1",
+          "prod": "Correa Timpano",
+          "long": 6000,
+          "cant": 2,
+          "peso": 77.18,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 77.18,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 77.18,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 77.18,
+          "literal": "BPN"
+        },
+        {
+          "item": 4,
+          "cod": "BPN-CT-2",
+          "prod": "Correa Timpano",
+          "long": 6000,
+          "cant": 2,
+          "peso": 77.86,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 77.86,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 77.86,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 77.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 5,
+          "cod": "BPN-CV-1",
+          "prod": "Cruz Vertical",
+          "long": 10835,
+          "cant": 1,
+          "peso": 15.15,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 15.15,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 15.15,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 15.15,
+          "literal": "BPN"
+        },
+        {
+          "item": 6,
+          "cod": "BPN-CV-2",
+          "prod": "Cruz Vertical",
+          "long": 10721,
+          "cant": 1,
+          "peso": 14.99,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 14.99,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 14.99,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 14.99,
+          "literal": "BPN"
+        },
+        {
+          "item": 7,
+          "cod": "BPN-CV-3",
+          "prod": "Cruz Vertical",
+          "long": 11652,
+          "cant": 1,
+          "peso": 16.29,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 16.29,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 16.29,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 16.29,
+          "literal": "BPN"
+        },
+        {
+          "item": 8,
+          "cod": "BPN-CV-4",
+          "prod": "Cruz Vertical",
+          "long": 13805,
+          "cant": 4,
+          "peso": 402.72,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 402.72,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 402.72,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 402.72,
+          "literal": "BPN"
+        },
+        {
+          "item": 9,
+          "cod": "BPN-CV-5",
+          "prod": "Cruz Vertical",
+          "long": 12866,
+          "cant": 4,
+          "peso": 375.32,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 375.32,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 375.32,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 375.32,
+          "literal": "BPN"
+        },
+        {
+          "item": 10,
+          "cod": "BPN-CV-6",
+          "prod": "Cruz Vertical",
+          "long": 12330,
+          "cant": 2,
+          "peso": 179.84,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 179.84,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 179.84,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 179.84,
+          "literal": "BPN"
+        },
+        {
+          "item": 11,
+          "cod": "BPN-CV-7",
+          "prod": "Cruz Vertical",
+          "long": 12332,
+          "cant": 2,
+          "peso": 179.88,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 179.88,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 179.88,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 179.88,
+          "literal": "BPN"
+        },
+        {
+          "item": 12,
+          "cod": "BPN-CV-8",
+          "prod": "Cruz Vertical",
+          "long": 10715,
+          "cant": 1,
+          "peso": 14.98,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 14.98,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 14.98,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 14.98,
+          "literal": "BPN"
+        },
+        {
+          "item": 13,
+          "cod": "BPN-DI-1",
+          "prod": "Diagonal",
+          "long": 3123,
+          "cant": 4,
+          "peso": 6.36,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 6.36,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 6.36,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 6.36,
+          "literal": "BPN"
+        },
+        {
+          "item": 14,
+          "cod": "BPN-DI-2",
+          "prod": "Diagonal",
+          "long": 3140,
+          "cant": 8,
+          "peso": 12.72,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 12.72,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 12.72,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 12.72,
+          "literal": "BPN"
+        },
+        {
+          "item": 15,
+          "cod": "BPN-DI-3",
+          "prod": "Diagonal",
+          "long": 3210,
+          "cant": 20,
+          "peso": 32.6,
+          "arm_lib": 0,
+          "arm_pend": 20,
+          "arm_pend_peso": 32.6,
+          "pint_ok": 0,
+          "pint_pend": 20,
+          "pint_pend_peso": 32.6,
+          "env_ok": 0,
+          "env_pend": 20,
+          "env_pend_peso": 32.6,
+          "literal": "BPN"
+        },
+        {
+          "item": 16,
+          "cod": "BPN-DI-4",
+          "prod": "Diagonal",
+          "long": 3306,
+          "cant": 16,
+          "peso": 26.88,
+          "arm_lib": 0,
+          "arm_pend": 16,
+          "arm_pend_peso": 26.88,
+          "pint_ok": 0,
+          "pint_pend": 16,
+          "pint_pend_peso": 26.88,
+          "env_ok": 0,
+          "env_pend": 16,
+          "env_pend_peso": 26.88,
+          "literal": "BPN"
+        },
+        {
+          "item": 17,
+          "cod": "BPN-DI-5",
+          "prod": "Diagonal",
+          "long": 3079,
+          "cant": 16,
+          "peso": 24.96,
+          "arm_lib": 0,
+          "arm_pend": 16,
+          "arm_pend_peso": 24.96,
+          "pint_ok": 0,
+          "pint_pend": 16,
+          "pint_pend_peso": 24.96,
+          "env_ok": 0,
+          "env_pend": 16,
+          "env_pend_peso": 24.96,
+          "literal": "BPN"
+        },
+        {
+          "item": 18,
+          "cod": "BPN-DI-6",
+          "prod": "Diagonal",
+          "long": 3050,
+          "cant": 16,
+          "peso": 24.8,
+          "arm_lib": 0,
+          "arm_pend": 16,
+          "arm_pend_peso": 24.8,
+          "pint_ok": 0,
+          "pint_pend": 16,
+          "pint_pend_peso": 24.8,
+          "env_ok": 0,
+          "env_pend": 16,
+          "env_pend_peso": 24.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 19,
+          "cod": "BPN-ME-1",
+          "prod": "Mensula",
+          "long": 600,
+          "cant": 1,
+          "peso": 44.86,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 44.86,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 44.86,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 44.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 20,
+          "cod": "BPN-ME-2",
+          "prod": "Mensula",
+          "long": 600,
+          "cant": 4,
+          "peso": 179.44,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 179.44,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 179.44,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 179.44,
+          "literal": "BPN"
+        },
+        {
+          "item": 21,
+          "cod": "BPN-MF-1",
+          "prod": "Mano Francesa",
+          "long": 1357,
+          "cant": 5,
+          "peso": 24.55,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 24.55,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 24.55,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 24.55,
+          "literal": "BPN"
+        },
+        {
+          "item": 22,
+          "cod": "BPN-MF-2",
+          "prod": "Mano Francesa",
+          "long": 1356,
+          "cant": 5,
+          "peso": 24.55,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 24.55,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 24.55,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 24.55,
+          "literal": "BPN"
+        },
+        {
+          "item": 23,
+          "cod": "BPN-MF-5",
+          "prod": "Mano Francesa",
+          "long": 1105,
+          "cant": 16,
+          "peso": 64,
+          "arm_lib": 0,
+          "arm_pend": 16,
+          "arm_pend_peso": 64,
+          "pint_ok": 0,
+          "pint_pend": 16,
+          "pint_pend_peso": 64,
+          "env_ok": 0,
+          "env_pend": 16,
+          "env_pend_peso": 64,
+          "literal": "BPN"
+        },
+        {
+          "item": 24,
+          "cod": "BPN-MF-6",
+          "prod": "Mano Francesa",
+          "long": 1120,
+          "cant": 4,
+          "peso": 16.24,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 16.24,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 16.24,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 16.24,
+          "literal": "BPN"
+        },
+        {
+          "item": 25,
+          "cod": "BPN-MF-7",
+          "prod": "Mano Francesa",
+          "long": 1441,
+          "cant": 1,
+          "peso": 5.22,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 5.22,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 5.22,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 5.22,
+          "literal": "BPN"
+        },
+        {
+          "item": 26,
+          "cod": "BPN-MF-8",
+          "prod": "Mano Francesa",
+          "long": 1441,
+          "cant": 1,
+          "peso": 5.22,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 5.22,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 5.22,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 5.22,
+          "literal": "BPN"
+        },
+        {
+          "item": 27,
+          "cod": "BPN-MF-9",
+          "prod": "Mano Francesa",
+          "long": 1203,
+          "cant": 4,
+          "peso": 17.44,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 17.44,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 17.44,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 17.44,
+          "literal": "BPN"
+        },
+        {
+          "item": 28,
+          "cod": "BPN-MF-10",
+          "prod": "Mano Francesa",
+          "long": 1306,
+          "cant": 4,
+          "peso": 18.92,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 18.92,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 18.92,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 18.92,
+          "literal": "BPN"
+        },
+        {
+          "item": 29,
+          "cod": "BPN-MF-11",
+          "prod": "Mano Francesa",
+          "long": 1590,
+          "cant": 4,
+          "peso": 23.04,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 23.04,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 23.04,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 23.04,
+          "literal": "BPN"
+        },
+        {
+          "item": 30,
+          "cod": "BPN-MF-12",
+          "prod": "Mano Francesa",
+          "long": 1878,
+          "cant": 3,
+          "peso": 20.4,
+          "arm_lib": 0,
+          "arm_pend": 3,
+          "arm_pend_peso": 20.4,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 20.4,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 20.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 31,
+          "cod": "BPN-MF-13",
+          "prod": "Mano Francesa",
+          "long": 1992,
+          "cant": 4,
+          "peso": 28.84,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 28.84,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 28.84,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 28.84,
+          "literal": "BPN"
+        },
+        {
+          "item": 32,
+          "cod": "BPN-MF-14",
+          "prod": "Mano Francesa",
+          "long": 2274,
+          "cant": 4,
+          "peso": 50.2,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 50.2,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 50.2,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 50.2,
+          "literal": "BPN"
+        },
+        {
+          "item": 33,
+          "cod": "BPN-MF-15",
+          "prod": "Mano Francesa",
+          "long": 2374,
+          "cant": 8,
+          "peso": 68.8,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 68.8,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 68.8,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 68.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 34,
+          "cod": "BPN-MF-20",
+          "prod": "Mano Francesa",
+          "long": 2374,
+          "cant": 8,
+          "peso": 68.8,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 68.8,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 68.8,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 68.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 35,
+          "cod": "BPN-MF-21",
+          "prod": "Mano Francesa",
+          "long": 2274,
+          "cant": 4,
+          "peso": 50.2,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 50.2,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 50.2,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 50.2,
+          "literal": "BPN"
+        },
+        {
+          "item": 36,
+          "cod": "BPN-MF-22",
+          "prod": "Mano Francesa",
+          "long": 1992,
+          "cant": 4,
+          "peso": 28.84,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 28.84,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 28.84,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 28.84,
+          "literal": "BPN"
+        },
+        {
+          "item": 37,
+          "cod": "BPN-MF-23",
+          "prod": "Mano Francesa",
+          "long": 1878,
+          "cant": 3,
+          "peso": 20.4,
+          "arm_lib": 0,
+          "arm_pend": 3,
+          "arm_pend_peso": 20.4,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 20.4,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 20.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 38,
+          "cod": "BPN-MF-24",
+          "prod": "Mano Francesa",
+          "long": 1590,
+          "cant": 4,
+          "peso": 23.04,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 23.04,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 23.04,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 23.04,
+          "literal": "BPN"
+        },
+        {
+          "item": 39,
+          "cod": "BPN-MF-25",
+          "prod": "Mano Francesa",
+          "long": 1306,
+          "cant": 4,
+          "peso": 18.92,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 18.92,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 18.92,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 18.92,
+          "literal": "BPN"
+        },
+        {
+          "item": 40,
+          "cod": "BPN-MF-26",
+          "prod": "Mano Francesa",
+          "long": 1203,
+          "cant": 4,
+          "peso": 17.44,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 17.44,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 17.44,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 17.44,
+          "literal": "BPN"
+        },
+        {
+          "item": 41,
+          "cod": "BPN-MF-27",
+          "prod": "Mano Francesa",
+          "long": 1120,
+          "cant": 4,
+          "peso": 16.24,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 16.24,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 16.24,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 16.24,
+          "literal": "BPN"
+        },
+        {
+          "item": 42,
+          "cod": "BPN-MF-28",
+          "prod": "Mano Francesa",
+          "long": 1105,
+          "cant": 16,
+          "peso": 64,
+          "arm_lib": 0,
+          "arm_pend": 16,
+          "arm_pend_peso": 64,
+          "pint_ok": 0,
+          "pint_pend": 16,
+          "pint_pend_peso": 64,
+          "env_ok": 0,
+          "env_pend": 16,
+          "env_pend_peso": 64,
+          "literal": "BPN"
+        },
+        {
+          "item": 43,
+          "cod": "BPN-MF-29",
+          "prod": "Mano Francesa",
+          "long": 1874,
+          "cant": 1,
+          "peso": 6.79,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.79,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.79,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.79,
+          "literal": "BPN"
+        },
+        {
+          "item": 44,
+          "cod": "BPN-MF-30",
+          "prod": "Mano Francesa",
+          "long": 1874,
+          "cant": 1,
+          "peso": 6.79,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.79,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.79,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.79,
+          "literal": "BPN"
+        },
+        {
+          "item": 45,
+          "cod": "BPN-PC-1",
+          "prod": "Porta Correas Metalicas",
+          "long": 514,
+          "cant": 4,
+          "peso": 23.4,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 23.4,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 23.4,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 23.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 46,
+          "cod": "BPN-PCL-1",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 11472,
+          "cant": 4,
+          "peso": 436.04,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 436.04,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 436.04,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 436.04,
+          "literal": "BPN"
+        },
+        {
+          "item": 47,
+          "cod": "BPN-PCL-2",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 5,
+          "peso": 625.7,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 625.7,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 625.7,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 625.7,
+          "literal": "BPN"
+        },
+        {
+          "item": 48,
+          "cod": "BPN-PCL-3",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "peso": 125.14,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 125.14,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 125.14,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 125.14,
+          "literal": "BPN"
+        },
+        {
+          "item": 49,
+          "cod": "BPN-PCL-4",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "peso": 125.14,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 125.14,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 125.14,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 125.14,
+          "literal": "BPN"
+        },
+        {
+          "item": 50,
+          "cod": "BPN-PCL-5",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "peso": 125.14,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 125.14,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 125.14,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 125.14,
+          "literal": "BPN"
+        },
+        {
+          "item": 51,
+          "cod": "BPN-PCL-6",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "peso": 125.14,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 125.14,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 125.14,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 125.14,
+          "literal": "BPN"
+        },
+        {
+          "item": 52,
+          "cod": "BPN-PCL-7",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 5,
+          "peso": 617.4,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 617.4,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 617.4,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 617.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 53,
+          "cod": "BPN-PCL-8",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 54,
+          "cod": "BPN-PCL-9",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 55,
+          "cod": "BPN-PCL-10",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 56,
+          "cod": "BPN-PCL-11",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 57,
+          "cod": "BPN-PCL-12",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 5,
+          "peso": 617.4,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 617.4,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 617.4,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 617.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 58,
+          "cod": "BPN-PCL-13",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 59,
+          "cod": "BPN-PCL-14",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 60,
+          "cod": "BPN-PCL-15",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 61,
+          "cod": "BPN-PCL-16",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 62,
+          "cod": "BPN-PCL-17",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 5,
+          "peso": 639.25,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 639.25,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 639.25,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 639.25,
+          "literal": "BPN"
+        },
+        {
+          "item": 63,
+          "cod": "BPN-PCL-18",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 64,
+          "cod": "BPN-PCL-19",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 65,
+          "cod": "BPN-PCL-20",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 66,
+          "cod": "BPN-PCL-21",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 67,
+          "cod": "BPN-PCR-1",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 10,
+          "peso": 1279.5,
+          "arm_lib": 0,
+          "arm_pend": 10,
+          "arm_pend_peso": 1279.5,
+          "pint_ok": 0,
+          "pint_pend": 10,
+          "pint_pend_peso": 1279.5,
+          "env_ok": 0,
+          "env_pend": 10,
+          "env_pend_peso": 1279.5,
+          "literal": "BPN"
+        },
+        {
+          "item": 68,
+          "cod": "BPN-PCR-2",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "peso": 127.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.95,
+          "literal": "BPN"
+        },
+        {
+          "item": 69,
+          "cod": "BPN-PCR-3",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "peso": 127.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.95,
+          "literal": "BPN"
+        },
+        {
+          "item": 70,
+          "cod": "BPN-PCR-4",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 2,
+          "peso": 255.9,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 255.9,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 255.9,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 255.9,
+          "literal": "BPN"
+        },
+        {
+          "item": 71,
+          "cod": "BPN-PCR-5",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 2,
+          "peso": 255.9,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 255.9,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 255.9,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 255.9,
+          "literal": "BPN"
+        },
+        {
+          "item": 72,
+          "cod": "BPN-PCR-6",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "peso": 127.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.95,
+          "literal": "BPN"
+        },
+        {
+          "item": 73,
+          "cod": "BPN-PCR-7",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "peso": 127.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.95,
+          "literal": "BPN"
+        },
+        {
+          "item": 74,
+          "cod": "BPN-PCR-8",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "peso": 127.95,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.95,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.95,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.95,
+          "literal": "BPN"
+        },
+        {
+          "item": 75,
+          "cod": "BPN-PCR-9",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 10,
+          "peso": 1234.8,
+          "arm_lib": 0,
+          "arm_pend": 10,
+          "arm_pend_peso": 1234.8,
+          "pint_ok": 0,
+          "pint_pend": 10,
+          "pint_pend_peso": 1234.8,
+          "env_ok": 0,
+          "env_pend": 10,
+          "env_pend_peso": 1234.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 76,
+          "cod": "BPN-PCR-10",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 77,
+          "cod": "BPN-PCR-11",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 78,
+          "cod": "BPN-PCR-12",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 2,
+          "peso": 246.96,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 246.96,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 246.96,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 246.96,
+          "literal": "BPN"
+        },
+        {
+          "item": 79,
+          "cod": "BPN-PCR-13",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 2,
+          "peso": 246.96,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 246.96,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 246.96,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 246.96,
+          "literal": "BPN"
+        },
+        {
+          "item": 80,
+          "cod": "BPN-PCR-14",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 81,
+          "cod": "BPN-PCR-15",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 82,
+          "cod": "BPN-PCR-16",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 83,
+          "cod": "BPN-PCR-17",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 10,
+          "peso": 1234.8,
+          "arm_lib": 0,
+          "arm_pend": 10,
+          "arm_pend_peso": 1234.8,
+          "pint_ok": 0,
+          "pint_pend": 10,
+          "pint_pend_peso": 1234.8,
+          "env_ok": 0,
+          "env_pend": 10,
+          "env_pend_peso": 1234.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 84,
+          "cod": "BPN-PCR-18",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 85,
+          "cod": "BPN-PCR-19",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 86,
+          "cod": "BPN-PCR-20",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 3,
+          "peso": 370.44,
+          "arm_lib": 0,
+          "arm_pend": 3,
+          "arm_pend_peso": 370.44,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 370.44,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 370.44,
+          "literal": "BPN"
+        },
+        {
+          "item": 87,
+          "cod": "BPN-PCR-21",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 88,
+          "cod": "BPN-PCR-22",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 89,
+          "cod": "BPN-PCR-23",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 90,
+          "cod": "BPN-PCR-24",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "peso": 123.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 91,
+          "cod": "BPN-PCR-25",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 10,
+          "peso": 1278.5,
+          "arm_lib": 0,
+          "arm_pend": 10,
+          "arm_pend_peso": 1278.5,
+          "pint_ok": 0,
+          "pint_pend": 10,
+          "pint_pend_peso": 1278.5,
+          "env_ok": 0,
+          "env_pend": 10,
+          "env_pend_peso": 1278.5,
+          "literal": "BPN"
+        },
+        {
+          "item": 92,
+          "cod": "BPN-PCR-26",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 93,
+          "cod": "BPN-PCR-27",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 94,
+          "cod": "BPN-PCR-28",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 3,
+          "peso": 383.55,
+          "arm_lib": 0,
+          "arm_pend": 3,
+          "arm_pend_peso": 383.55,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 383.55,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 383.55,
+          "literal": "BPN"
+        },
+        {
+          "item": 95,
+          "cod": "BPN-PCR-29",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 96,
+          "cod": "BPN-PCR-30",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 97,
+          "cod": "BPN-PCR-31",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 98,
+          "cod": "BPN-PCR-32",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "peso": 127.85,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 127.85,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 127.85,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 127.85,
+          "literal": "BPN"
+        },
+        {
+          "item": 99,
+          "cod": "BPN-PCT-1",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 2,
+          "peso": 245.52,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 245.52,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 245.52,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 245.52,
+          "literal": "BPN"
+        },
+        {
+          "item": 100,
+          "cod": "BPN-PCT-2",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 1,
+          "peso": 122.76,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 122.76,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 122.76,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 122.76,
+          "literal": "BPN"
+        },
+        {
+          "item": 101,
+          "cod": "BPN-PCT-3",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 1,
+          "peso": 122.76,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 122.76,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 122.76,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 122.76,
+          "literal": "BPN"
+        },
+        {
+          "item": 102,
+          "cod": "BPN-PCT-4",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 13000,
+          "cant": 1,
+          "peso": 123.52,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 123.52,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 123.52,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 123.52,
+          "literal": "BPN"
+        },
+        {
+          "item": 103,
+          "cod": "BPN-PCT-5",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "peso": 120.86,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 120.86,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 120.86,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 120.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 104,
+          "cod": "BPN-PCT-6",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "peso": 120.86,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 120.86,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 120.86,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 120.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 105,
+          "cod": "BPN-PCT-7",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "peso": 120.86,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 120.86,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 120.86,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 120.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 106,
+          "cod": "BPN-PCT-8",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "peso": 120.86,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 120.86,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 120.86,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 120.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 107,
+          "cod": "BPN-PIS-1",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "peso": 1981.71,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 1981.71,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 1981.71,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 1981.71,
+          "literal": "BPN"
+        },
+        {
+          "item": 108,
+          "cod": "BPN-PIS-2",
+          "prod": "Pilar Alma Llena",
+          "long": 12764,
+          "cant": 1,
+          "peso": 1345.26,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 1345.26,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 1345.26,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 1345.26,
+          "literal": "BPN"
+        },
+        {
+          "item": 109,
+          "cod": "BPN-PIS-3",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 2,
+          "peso": 3904.08,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 3904.08,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 3904.08,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 3904.08,
+          "literal": "BPN"
+        },
+        {
+          "item": 110,
+          "cod": "BPN-PIS-4",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "peso": 1944.66,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 1944.66,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 1944.66,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 1944.66,
+          "literal": "BPN"
+        },
+        {
+          "item": 111,
+          "cod": "BPN-PIS-5",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "peso": 1952.04,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 1952.04,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 1952.04,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 1952.04,
+          "literal": "BPN"
+        },
+        {
+          "item": 112,
+          "cod": "BPN-PL-1",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 6,
+          "peso": 31.86,
+          "arm_lib": 0,
+          "arm_pend": 6,
+          "arm_pend_peso": 31.86,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 31.86,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 31.86,
+          "literal": "BPN"
+        },
+        {
+          "item": 113,
+          "cod": "BPN-PL-2",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "peso": 12.14,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 12.14,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 12.14,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 12.14,
+          "literal": "BPN"
+        },
+        {
+          "item": 114,
+          "cod": "BPN-PL-3",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "peso": 17.48,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 17.48,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 17.48,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 17.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 115,
+          "cod": "BPN-PL-4",
+          "prod": "Placa",
+          "long": 115,
+          "cant": 10,
+          "peso": 424.2,
+          "arm_lib": 0,
+          "arm_pend": 10,
+          "arm_pend_peso": 424.2,
+          "pint_ok": 0,
+          "pint_pend": 10,
+          "pint_pend_peso": 424.2,
+          "env_ok": 0,
+          "env_pend": 10,
+          "env_pend_peso": 424.2,
+          "literal": "BPN"
+        },
+        {
+          "item": 116,
+          "cod": "BPN-PL-5",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 4,
+          "peso": 27.08,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 27.08,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 27.08,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 27.08,
+          "literal": "BPN"
+        },
+        {
+          "item": 117,
+          "cod": "BPN-PL-6",
+          "prod": "Placa",
+          "long": 880,
+          "cant": 2,
+          "peso": 87.74,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 87.74,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 87.74,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 87.74,
+          "literal": "BPN"
+        },
+        {
+          "item": 118,
+          "cod": "BPN-PL-7",
+          "prod": "Placa",
+          "long": 190,
+          "cant": 8,
+          "peso": 37.92,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 37.92,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 37.92,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 37.92,
+          "literal": "BPN"
+        },
+        {
+          "item": 119,
+          "cod": "BPN-PL-8",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 1,
+          "peso": 0.43,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 0.43,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 0.43,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 0.43,
+          "literal": "BPN"
+        },
+        {
+          "item": 120,
+          "cod": "BPN-PL-9",
+          "prod": "Placa",
+          "long": 600,
+          "cant": 5,
+          "peso": 65.1,
+          "arm_lib": 0,
+          "arm_pend": 5,
+          "arm_pend_peso": 65.1,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 65.1,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 65.1,
+          "literal": "BPN"
+        },
+        {
+          "item": 121,
+          "cod": "BPN-PL-10",
+          "prod": "Placa",
+          "long": 171,
+          "cant": 2,
+          "peso": 4.58,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 4.58,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 4.58,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 4.58,
+          "literal": "BPN"
+        },
+        {
+          "item": 122,
+          "cod": "BPN-PL-11",
+          "prod": "Placa",
+          "long": 237,
+          "cant": 4,
+          "peso": 10.56,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 10.56,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 10.56,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 10.56,
+          "literal": "BPN"
+        },
+        {
+          "item": 123,
+          "cod": "BPN-PL-12",
+          "prod": "Placa",
+          "long": 186,
+          "cant": 8,
+          "peso": 11.12,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 11.12,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 11.12,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 11.12,
+          "literal": "BPN"
+        },
+        {
+          "item": 124,
+          "cod": "BPN-PL-13",
+          "prod": "Placa",
+          "long": 80,
+          "cant": 6,
+          "peso": 2.88,
+          "arm_lib": 0,
+          "arm_pend": 6,
+          "arm_pend_peso": 2.88,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 2.88,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 2.88,
+          "literal": "BPN"
+        },
+        {
+          "item": 125,
+          "cod": "BPN-PL-14",
+          "prod": "Placa",
+          "long": 171,
+          "cant": 2,
+          "peso": 4.58,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 4.58,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 4.58,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 4.58,
+          "literal": "BPN"
+        },
+        {
+          "item": 126,
+          "cod": "BPN-PL-15",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "peso": 41.58,
+          "arm_lib": 0,
+          "arm_pend": 7,
+          "arm_pend_peso": 41.58,
+          "pint_ok": 0,
+          "pint_pend": 7,
+          "pint_pend_peso": 41.58,
+          "env_ok": 0,
+          "env_pend": 7,
+          "env_pend_peso": 41.58,
+          "literal": "BPN"
+        },
+        {
+          "item": 127,
+          "cod": "BPN-PL-16",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "peso": 44.45,
+          "arm_lib": 0,
+          "arm_pend": 7,
+          "arm_pend_peso": 44.45,
+          "pint_ok": 0,
+          "pint_pend": 7,
+          "pint_pend_peso": 44.45,
+          "env_ok": 0,
+          "env_pend": 7,
+          "env_pend_peso": 44.45,
+          "literal": "BPN"
+        },
+        {
+          "item": 128,
+          "cod": "BPN-PL-17",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "peso": 46.69,
+          "arm_lib": 0,
+          "arm_pend": 7,
+          "arm_pend_peso": 46.69,
+          "pint_ok": 0,
+          "pint_pend": 7,
+          "pint_pend_peso": 46.69,
+          "env_ok": 0,
+          "env_pend": 7,
+          "env_pend_peso": 46.69,
+          "literal": "BPN"
+        },
+        {
+          "item": 129,
+          "cod": "BPN-PL-18",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "peso": 78.08,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 78.08,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 78.08,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 78.08,
+          "literal": "BPN"
+        },
+        {
+          "item": 130,
+          "cod": "BPN-PL-19",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "peso": 83.2,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 83.2,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 83.2,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 83.2,
+          "literal": "BPN"
+        },
+        {
+          "item": 131,
+          "cod": "BPN-PL-20",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "peso": 94.8,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 94.8,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 94.8,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 94.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 132,
+          "cod": "BPN-PL-21",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 16,
+          "peso": 185.6,
+          "arm_lib": 0,
+          "arm_pend": 16,
+          "arm_pend_peso": 185.6,
+          "pint_ok": 0,
+          "pint_pend": 16,
+          "pint_pend_peso": 185.6,
+          "env_ok": 0,
+          "env_pend": 16,
+          "env_pend_peso": 185.6,
+          "literal": "BPN"
+        },
+        {
+          "item": 133,
+          "cod": "BPN-PL-22",
+          "prod": "Placa",
+          "long": 880,
+          "cant": 8,
+          "peso": 614.16,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 614.16,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 614.16,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 614.16,
+          "literal": "BPN"
+        },
+        {
+          "item": 134,
+          "cod": "BPN-PL-23",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "peso": 11.82,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 11.82,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 11.82,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 11.82,
+          "literal": "BPN"
+        },
+        {
+          "item": 135,
+          "cod": "BPN-PL-24",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "peso": 5.7,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 5.7,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 5.7,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 5.7,
+          "literal": "BPN"
+        },
+        {
+          "item": 136,
+          "cod": "BPN-PL-25",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "peso": 6.09,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.09,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.09,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.09,
+          "literal": "BPN"
+        },
+        {
+          "item": 137,
+          "cod": "BPN-PL-26",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "peso": 6.4,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.4,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.4,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 138,
+          "cod": "BPN-SC-1",
+          "prod": "Soporte Cruz",
+          "long": 130,
+          "cant": 4,
+          "peso": 2.8,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 2.8,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 2.8,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 2.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 139,
+          "cod": "BPN-SC-2",
+          "prod": "Soporte Cruz",
+          "long": 130,
+          "cant": 4,
+          "peso": 2.8,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 2.8,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 2.8,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 2.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 140,
+          "cod": "BPN-SD-1",
+          "prod": "Soporte Diagonal",
+          "long": 50,
+          "cant": 160,
+          "peso": 14.4,
+          "arm_lib": 0,
+          "arm_pend": 160,
+          "arm_pend_peso": 14.4,
+          "pint_ok": 0,
+          "pint_pend": 160,
+          "pint_pend_peso": 14.4,
+          "env_ok": 0,
+          "env_pend": 160,
+          "env_pend_peso": 14.4,
+          "literal": "BPN"
+        },
+        {
+          "item": 141,
+          "cod": "BPN-TC-1",
+          "prod": "Tilla de compresion",
+          "long": 1372,
+          "cant": 3,
+          "peso": 9.36,
+          "arm_lib": 0,
+          "arm_pend": 3,
+          "arm_pend_peso": 9.36,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 9.36,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 9.36,
+          "literal": "BPN"
+        },
+        {
+          "item": 142,
+          "cod": "BPN-TC-2",
+          "prod": "Tilla de compresion",
+          "long": 1565,
+          "cant": 21,
+          "peso": 72.87,
+          "arm_lib": 0,
+          "arm_pend": 21,
+          "arm_pend_peso": 72.87,
+          "pint_ok": 0,
+          "pint_pend": 21,
+          "pint_pend_peso": 72.87,
+          "env_ok": 0,
+          "env_pend": 21,
+          "env_pend_peso": 72.87,
+          "literal": "BPN"
+        },
+        {
+          "item": 143,
+          "cod": "BPN-TC-3",
+          "prod": "Tilla de compresion",
+          "long": 1755,
+          "cant": 12,
+          "peso": 45.84,
+          "arm_lib": 0,
+          "arm_pend": 12,
+          "arm_pend_peso": 45.84,
+          "pint_ok": 0,
+          "pint_pend": 12,
+          "pint_pend_peso": 45.84,
+          "env_ok": 0,
+          "env_pend": 12,
+          "env_pend_peso": 45.84,
+          "literal": "BPN"
+        },
+        {
+          "item": 144,
+          "cod": "BPN-TC-4",
+          "prod": "Tilla de compresion",
+          "long": 1251,
+          "cant": 12,
+          "peso": 34.68,
+          "arm_lib": 0,
+          "arm_pend": 12,
+          "arm_pend_peso": 34.68,
+          "pint_ok": 0,
+          "pint_pend": 12,
+          "pint_pend_peso": 34.68,
+          "env_ok": 0,
+          "env_pend": 12,
+          "env_pend_peso": 34.68,
+          "literal": "BPN"
+        },
+        {
+          "item": 145,
+          "cod": "BPN-TC-5",
+          "prod": "Tilla de compresion",
+          "long": 1177,
+          "cant": 12,
+          "peso": 33.12,
+          "arm_lib": 0,
+          "arm_pend": 12,
+          "arm_pend_peso": 33.12,
+          "pint_ok": 0,
+          "pint_pend": 12,
+          "pint_pend_peso": 33.12,
+          "env_ok": 0,
+          "env_pend": 12,
+          "env_pend_peso": 33.12,
+          "literal": "BPN"
+        },
+        {
+          "item": 146,
+          "cod": "BPN-TI-1",
+          "prod": "Tilla de Traccion",
+          "long": 1654,
+          "cant": 3,
+          "peso": 2.64,
+          "arm_lib": 0,
+          "arm_pend": 3,
+          "arm_pend_peso": 2.64,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 2.64,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 2.64,
+          "literal": "BPN"
+        },
+        {
+          "item": 147,
+          "cod": "BPN-TI-2",
+          "prod": "Tilla de Traccion",
+          "long": 1659,
+          "cant": 6,
+          "peso": 5.28,
+          "arm_lib": 0,
+          "arm_pend": 6,
+          "arm_pend_peso": 5.28,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 5.28,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 5.28,
+          "literal": "BPN"
+        },
+        {
+          "item": 148,
+          "cod": "BPN-TI-3",
+          "prod": "Tilla de Traccion",
+          "long": 1650,
+          "cant": 72,
+          "peso": 63.36,
+          "arm_lib": 0,
+          "arm_pend": 72,
+          "arm_pend_peso": 63.36,
+          "pint_ok": 0,
+          "pint_pend": 72,
+          "pint_pend_peso": 63.36,
+          "env_ok": 0,
+          "env_pend": 72,
+          "env_pend_peso": 63.36,
+          "literal": "BPN"
+        },
+        {
+          "item": 149,
+          "cod": "BPN-TI-4",
+          "prod": "Tilla de Traccion",
+          "long": 1463,
+          "cant": 12,
+          "peso": 9.48,
+          "arm_lib": 0,
+          "arm_pend": 12,
+          "arm_pend_peso": 9.48,
+          "pint_ok": 0,
+          "pint_pend": 12,
+          "pint_pend_peso": 9.48,
+          "env_ok": 0,
+          "env_pend": 12,
+          "env_pend_peso": 9.48,
+          "literal": "BPN"
+        },
+        {
+          "item": 150,
+          "cod": "BPN-TI-5",
+          "prod": "Tilla de Traccion",
+          "long": 1340,
+          "cant": 192,
+          "peso": 138.24,
+          "arm_lib": 0,
+          "arm_pend": 192,
+          "arm_pend_peso": 138.24,
+          "pint_ok": 0,
+          "pint_pend": 192,
+          "pint_pend_peso": 138.24,
+          "env_ok": 0,
+          "env_pend": 192,
+          "env_pend_peso": 138.24,
+          "literal": "BPN"
+        },
+        {
+          "item": 151,
+          "cod": "BPN-VAI-1",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 9325,
+          "cant": 1,
+          "peso": 306.64,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 306.64,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 306.64,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 306.64,
+          "literal": "BPN"
+        },
+        {
+          "item": 152,
+          "cod": "BPN-VAI-2",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 10325,
+          "cant": 1,
+          "peso": 339.52,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 339.52,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 339.52,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 339.52,
+          "literal": "BPN"
+        },
+        {
+          "item": 153,
+          "cod": "BPN-VAT-1",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11292,
+          "cant": 4,
+          "peso": 646.92,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 646.92,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 646.92,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 646.92,
+          "literal": "BPN"
+        },
+        {
+          "item": 154,
+          "cod": "BPN-VAT-2",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11678,
+          "cant": 1,
+          "peso": 166.9,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 166.9,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 166.9,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 166.9,
+          "literal": "BPN"
+        },
+        {
+          "item": 155,
+          "cod": "BPN-VAT-3",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 12022,
+          "cant": 1,
+          "peso": 171.75,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 171.75,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 171.75,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 171.75,
+          "literal": "BPN"
+        },
+        {
+          "item": 156,
+          "cod": "BPN-VAT-4",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13355,
+          "cant": 1,
+          "peso": 190.66,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 190.66,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 190.66,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 190.66,
+          "literal": "BPN"
+        },
+        {
+          "item": 157,
+          "cod": "BPN-VAT-5",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13104,
+          "cant": 1,
+          "peso": 187.12,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 187.12,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 187.12,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 187.12,
+          "literal": "BPN"
+        },
+        {
+          "item": 158,
+          "cod": "BPN-VAT-6",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11330,
+          "cant": 6,
+          "peso": 971.88,
+          "arm_lib": 0,
+          "arm_pend": 6,
+          "arm_pend_peso": 971.88,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 971.88,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 971.88,
+          "literal": "BPN"
+        },
+        {
+          "item": 159,
+          "cod": "BPN-VAT-7",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13188,
+          "cant": 1,
+          "peso": 188.23,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 188.23,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 188.23,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 188.23,
+          "literal": "BPN"
+        },
+        {
+          "item": 160,
+          "cod": "BPN-VAT-8",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13190,
+          "cant": 1,
+          "peso": 188.27,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 188.27,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 188.27,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 188.27,
+          "literal": "BPN"
+        },
+        {
+          "item": 161,
+          "cod": "BPN-VAT-9",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13250,
+          "cant": 1,
+          "peso": 189.12,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 189.12,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 189.12,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 189.12,
+          "literal": "BPN"
+        },
+        {
+          "item": 162,
+          "cod": "BPN-VAT-10",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13220,
+          "cant": 1,
+          "peso": 188.69,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 188.69,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 188.69,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 188.69,
+          "literal": "BPN"
+        },
+        {
+          "item": 163,
+          "cod": "BPN-VAT-11",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13127,
+          "cant": 1,
+          "peso": 187.28,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 187.28,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 187.28,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 187.28,
+          "literal": "BPN"
+        },
+        {
+          "item": 164,
+          "cod": "BPN-VAT-12",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13128,
+          "cant": 1,
+          "peso": 187.3,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 187.3,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 187.3,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 187.3,
+          "literal": "BPN"
+        },
+        {
+          "item": 165,
+          "cod": "BPN-VTI-1",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "peso": 2780.78,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2780.78,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2780.78,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2780.78,
+          "literal": "BPN"
+        },
+        {
+          "item": 166,
+          "cod": "BPN-VTI-2",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "peso": 2789.74,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2789.74,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2789.74,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2789.74,
+          "literal": "BPN"
+        },
+        {
+          "item": 167,
+          "cod": "BPN-VTI-3",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "peso": 2780.78,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2780.78,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2780.78,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2780.78,
+          "literal": "BPN"
+        },
+        {
+          "item": 168,
+          "cod": "BPN-VTI-4",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "peso": 2790.8,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2790.8,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2790.8,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2790.8,
+          "literal": "BPN"
+        },
+        {
+          "item": 169,
+          "cod": "BPN-VTI-5",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "peso": 2776.28,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2776.28,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2776.28,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2776.28,
+          "literal": "BPN"
+        }
+      ],
+      "arm_pend_items": [
+        {
+          "cod": "BPN-CT-1",
+          "prod": "Correa Timpano",
+          "long": 6000,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CT-2",
+          "prod": "Correa Timpano",
+          "long": 6000,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CV-1",
+          "prod": "Cruz Vertical",
+          "long": 10835,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-CV-2",
+          "prod": "Cruz Vertical",
+          "long": 10721,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-CV-3",
+          "prod": "Cruz Vertical",
+          "long": 11652,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-CV-4",
+          "prod": "Cruz Vertical",
+          "long": 13805,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-CV-5",
+          "prod": "Cruz Vertical",
+          "long": 12866,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-CV-6",
+          "prod": "Cruz Vertical",
+          "long": 12330,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CV-7",
+          "prod": "Cruz Vertical",
+          "long": 12332,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CV-8",
+          "prod": "Cruz Vertical",
+          "long": 10715,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-DI-1",
+          "prod": "Diagonal",
+          "long": 3123,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-DI-2",
+          "prod": "Diagonal",
+          "long": 3140,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-DI-3",
+          "prod": "Diagonal",
+          "long": 3210,
+          "cant": 20,
+          "pend": 20
+        },
+        {
+          "cod": "BPN-DI-4",
+          "prod": "Diagonal",
+          "long": 3306,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-DI-5",
+          "prod": "Diagonal",
+          "long": 3079,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-DI-6",
+          "prod": "Diagonal",
+          "long": 3050,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-ME-1",
+          "prod": "Mensula",
+          "long": 600,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-ME-2",
+          "prod": "Mensula",
+          "long": 600,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-1",
+          "prod": "Mano Francesa",
+          "long": 1357,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-MF-2",
+          "prod": "Mano Francesa",
+          "long": 1356,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-MF-5",
+          "prod": "Mano Francesa",
+          "long": 1105,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-MF-6",
+          "prod": "Mano Francesa",
+          "long": 1120,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-7",
+          "prod": "Mano Francesa",
+          "long": 1441,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-MF-8",
+          "prod": "Mano Francesa",
+          "long": 1441,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-MF-9",
+          "prod": "Mano Francesa",
+          "long": 1203,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-10",
+          "prod": "Mano Francesa",
+          "long": 1306,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-11",
+          "prod": "Mano Francesa",
+          "long": 1590,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-12",
+          "prod": "Mano Francesa",
+          "long": 1878,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-MF-13",
+          "prod": "Mano Francesa",
+          "long": 1992,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-14",
+          "prod": "Mano Francesa",
+          "long": 2274,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-15",
+          "prod": "Mano Francesa",
+          "long": 2374,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-MF-20",
+          "prod": "Mano Francesa",
+          "long": 2374,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-MF-21",
+          "prod": "Mano Francesa",
+          "long": 2274,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-22",
+          "prod": "Mano Francesa",
+          "long": 1992,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-23",
+          "prod": "Mano Francesa",
+          "long": 1878,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-MF-24",
+          "prod": "Mano Francesa",
+          "long": 1590,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-25",
+          "prod": "Mano Francesa",
+          "long": 1306,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-26",
+          "prod": "Mano Francesa",
+          "long": 1203,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-27",
+          "prod": "Mano Francesa",
+          "long": 1120,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-28",
+          "prod": "Mano Francesa",
+          "long": 1105,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-MF-29",
+          "prod": "Mano Francesa",
+          "long": 1874,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-MF-30",
+          "prod": "Mano Francesa",
+          "long": 1874,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PC-1",
+          "prod": "Porta Correas Metalicas",
+          "long": 514,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PCL-1",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 11472,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PCL-2",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-3",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-4",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-5",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-6",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-7",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-8",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-9",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-10",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-11",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-12",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-13",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-14",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-15",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-16",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-17",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-18",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-19",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-20",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-21",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-1",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-2",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-3",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-4",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-5",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-6",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-7",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-8",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-9",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-10",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-11",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-12",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-13",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-14",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-15",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-16",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-17",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-18",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-19",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-20",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-PCR-21",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-22",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-23",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-24",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-25",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-26",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-27",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-28",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-PCR-29",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-30",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-31",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-32",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-1",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCT-2",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-3",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-4",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 13000,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-5",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-6",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-7",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-8",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-1",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-2",
+          "prod": "Pilar Alma Llena",
+          "long": 12764,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-3",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PIS-4",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-5",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-1",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-PL-2",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-3",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-4",
+          "prod": "Placa",
+          "long": 115,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PL-5",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PL-6",
+          "prod": "Placa",
+          "long": 880,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-7",
+          "prod": "Placa",
+          "long": 190,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-8",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-9",
+          "prod": "Placa",
+          "long": 600,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PL-10",
+          "prod": "Placa",
+          "long": 171,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-11",
+          "prod": "Placa",
+          "long": 237,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PL-12",
+          "prod": "Placa",
+          "long": 186,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-13",
+          "prod": "Placa",
+          "long": 80,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-PL-14",
+          "prod": "Placa",
+          "long": 171,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-15",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "pend": 7
+        },
+        {
+          "cod": "BPN-PL-16",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "pend": 7
+        },
+        {
+          "cod": "BPN-PL-17",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "pend": 7
+        },
+        {
+          "cod": "BPN-PL-18",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-19",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-20",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-21",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-PL-22",
+          "prod": "Placa",
+          "long": 880,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-23",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-24",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-25",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-26",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-SC-1",
+          "prod": "Soporte Cruz",
+          "long": 130,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-SC-2",
+          "prod": "Soporte Cruz",
+          "long": 130,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-SD-1",
+          "prod": "Soporte Diagonal",
+          "long": 50,
+          "cant": 160,
+          "pend": 160
+        },
+        {
+          "cod": "BPN-TC-1",
+          "prod": "Tilla de compresion",
+          "long": 1372,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-TC-2",
+          "prod": "Tilla de compresion",
+          "long": 1565,
+          "cant": 21,
+          "pend": 21
+        },
+        {
+          "cod": "BPN-TC-3",
+          "prod": "Tilla de compresion",
+          "long": 1755,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TC-4",
+          "prod": "Tilla de compresion",
+          "long": 1251,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TC-5",
+          "prod": "Tilla de compresion",
+          "long": 1177,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TI-1",
+          "prod": "Tilla de Traccion",
+          "long": 1654,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-TI-2",
+          "prod": "Tilla de Traccion",
+          "long": 1659,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-TI-3",
+          "prod": "Tilla de Traccion",
+          "long": 1650,
+          "cant": 72,
+          "pend": 72
+        },
+        {
+          "cod": "BPN-TI-4",
+          "prod": "Tilla de Traccion",
+          "long": 1463,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TI-5",
+          "prod": "Tilla de Traccion",
+          "long": 1340,
+          "cant": 192,
+          "pend": 192
+        },
+        {
+          "cod": "BPN-VAI-1",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 9325,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAI-2",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 10325,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-1",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11292,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-VAT-2",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11678,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-3",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 12022,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-4",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13355,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-5",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13104,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-6",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11330,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-VAT-7",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13188,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-8",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13190,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-9",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13250,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-10",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13220,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-11",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13127,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-12",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13128,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-1",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-2",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-3",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-4",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-5",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        }
+      ],
+      "pint_pend_items": [
+        {
+          "cod": "34263-AN-1",
+          "prod": "Anclaje",
+          "long": 940,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": ".R.34263-AN-1",
+          "prod": "Anclaje",
+          "long": 940,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-CT-1",
+          "prod": "Correa Timpano",
+          "long": 6000,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CT-2",
+          "prod": "Correa Timpano",
+          "long": 6000,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CV-1",
+          "prod": "Cruz Vertical",
+          "long": 10835,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-CV-2",
+          "prod": "Cruz Vertical",
+          "long": 10721,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-CV-3",
+          "prod": "Cruz Vertical",
+          "long": 11652,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-CV-4",
+          "prod": "Cruz Vertical",
+          "long": 13805,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-CV-5",
+          "prod": "Cruz Vertical",
+          "long": 12866,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-CV-6",
+          "prod": "Cruz Vertical",
+          "long": 12330,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CV-7",
+          "prod": "Cruz Vertical",
+          "long": 12332,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-CV-8",
+          "prod": "Cruz Vertical",
+          "long": 10715,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-DI-1",
+          "prod": "Diagonal",
+          "long": 3123,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-DI-2",
+          "prod": "Diagonal",
+          "long": 3140,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-DI-3",
+          "prod": "Diagonal",
+          "long": 3210,
+          "cant": 20,
+          "pend": 20
+        },
+        {
+          "cod": "BPN-DI-4",
+          "prod": "Diagonal",
+          "long": 3306,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-DI-5",
+          "prod": "Diagonal",
+          "long": 3079,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-DI-6",
+          "prod": "Diagonal",
+          "long": 3050,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-ME-1",
+          "prod": "Mensula",
+          "long": 600,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-ME-2",
+          "prod": "Mensula",
+          "long": 600,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-1",
+          "prod": "Mano Francesa",
+          "long": 1357,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-MF-2",
+          "prod": "Mano Francesa",
+          "long": 1356,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-MF-5",
+          "prod": "Mano Francesa",
+          "long": 1105,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-MF-6",
+          "prod": "Mano Francesa",
+          "long": 1120,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-7",
+          "prod": "Mano Francesa",
+          "long": 1441,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-MF-8",
+          "prod": "Mano Francesa",
+          "long": 1441,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-MF-9",
+          "prod": "Mano Francesa",
+          "long": 1203,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-10",
+          "prod": "Mano Francesa",
+          "long": 1306,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-11",
+          "prod": "Mano Francesa",
+          "long": 1590,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-12",
+          "prod": "Mano Francesa",
+          "long": 1878,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-MF-13",
+          "prod": "Mano Francesa",
+          "long": 1992,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-14",
+          "prod": "Mano Francesa",
+          "long": 2274,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-15",
+          "prod": "Mano Francesa",
+          "long": 2374,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-MF-20",
+          "prod": "Mano Francesa",
+          "long": 2374,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-MF-21",
+          "prod": "Mano Francesa",
+          "long": 2274,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-22",
+          "prod": "Mano Francesa",
+          "long": 1992,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-23",
+          "prod": "Mano Francesa",
+          "long": 1878,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-MF-24",
+          "prod": "Mano Francesa",
+          "long": 1590,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-25",
+          "prod": "Mano Francesa",
+          "long": 1306,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-26",
+          "prod": "Mano Francesa",
+          "long": 1203,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-27",
+          "prod": "Mano Francesa",
+          "long": 1120,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-MF-28",
+          "prod": "Mano Francesa",
+          "long": 1105,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-MF-29",
+          "prod": "Mano Francesa",
+          "long": 1874,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-MF-30",
+          "prod": "Mano Francesa",
+          "long": 1874,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PC-1",
+          "prod": "Porta Correas Metalicas",
+          "long": 514,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PCL-1",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 11472,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PCL-2",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-3",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-4",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-5",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-6",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13170,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-7",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-8",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-9",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-10",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-11",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-12",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-13",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-14",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-15",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-16",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-17",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PCL-18",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-19",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-20",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCL-21",
+          "prod": "Correa Lateral/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-1",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-2",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-3",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-4",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-5",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-6",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-7",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-8",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13466,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-9",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-10",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-11",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-12",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-13",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCR-14",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-15",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-16",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-17",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-18",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-19",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-20",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-PCR-21",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-22",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-23",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-24",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 12995,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-25",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PCR-26",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-27",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-28",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-PCR-29",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-30",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-31",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCR-32",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 13455,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-1",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PCT-2",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-3",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12920,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-4",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 13000,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-5",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-6",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-7",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PCT-8",
+          "prod": "Correa de tímpano/ Perfilado",
+          "long": 12720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-1",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-2",
+          "prod": "Pilar Alma Llena",
+          "long": 12764,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-3",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PIS-4",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PIS-5",
+          "prod": "Pilar Alma Llena",
+          "long": 13031,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-1",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-PL-2",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-3",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-4",
+          "prod": "Placa",
+          "long": 115,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BPN-PL-5",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PL-6",
+          "prod": "Placa",
+          "long": 880,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-7",
+          "prod": "Placa",
+          "long": 190,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-8",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-9",
+          "prod": "Placa",
+          "long": 600,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BPN-PL-10",
+          "prod": "Placa",
+          "long": 171,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-11",
+          "prod": "Placa",
+          "long": 237,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-PL-12",
+          "prod": "Placa",
+          "long": 186,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-13",
+          "prod": "Placa",
+          "long": 80,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-PL-14",
+          "prod": "Placa",
+          "long": 171,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-15",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "pend": 7
+        },
+        {
+          "cod": "BPN-PL-16",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "pend": 7
+        },
+        {
+          "cod": "BPN-PL-17",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 7,
+          "pend": 7
+        },
+        {
+          "cod": "BPN-PL-18",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-19",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-20",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-21",
+          "prod": "Placa",
+          "long": 125,
+          "cant": 16,
+          "pend": 16
+        },
+        {
+          "cod": "BPN-PL-22",
+          "prod": "Placa",
+          "long": 880,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BPN-PL-23",
+          "prod": "Placa",
+          "long": 112,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPN-PL-24",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-25",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-PL-26",
+          "prod": "Placa",
+          "long": 120,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-SC-1",
+          "prod": "Soporte Cruz",
+          "long": 130,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-SC-2",
+          "prod": "Soporte Cruz",
+          "long": 130,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-SD-1",
+          "prod": "Soporte Diagonal",
+          "long": 50,
+          "cant": 160,
+          "pend": 160
+        },
+        {
+          "cod": "BPN-TC-1",
+          "prod": "Tilla de compresion",
+          "long": 1372,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-TC-2",
+          "prod": "Tilla de compresion",
+          "long": 1565,
+          "cant": 21,
+          "pend": 21
+        },
+        {
+          "cod": "BPN-TC-3",
+          "prod": "Tilla de compresion",
+          "long": 1755,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TC-4",
+          "prod": "Tilla de compresion",
+          "long": 1251,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TC-5",
+          "prod": "Tilla de compresion",
+          "long": 1177,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TI-1",
+          "prod": "Tilla de Traccion",
+          "long": 1654,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BPN-TI-2",
+          "prod": "Tilla de Traccion",
+          "long": 1659,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-TI-3",
+          "prod": "Tilla de Traccion",
+          "long": 1650,
+          "cant": 72,
+          "pend": 72
+        },
+        {
+          "cod": "BPN-TI-4",
+          "prod": "Tilla de Traccion",
+          "long": 1463,
+          "cant": 12,
+          "pend": 12
+        },
+        {
+          "cod": "BPN-TI-5",
+          "prod": "Tilla de Traccion",
+          "long": 1340,
+          "cant": 192,
+          "pend": 192
+        },
+        {
+          "cod": "BPN-VAI-1",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 9325,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAI-2",
+          "prod": "Viga de Arriostre IS /W",
+          "long": 10325,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-1",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11292,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPN-VAT-2",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11678,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-3",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 12022,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-4",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13355,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-5",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13104,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-6",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 11330,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPN-VAT-7",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13188,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-8",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13190,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-9",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13250,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-10",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13220,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-11",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13127,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VAT-12",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 13128,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-1",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-2",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-3",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-4",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPN-VTI-5",
+          "prod": "Viga Techo IS",
+          "long": 23435,
+          "cant": 1,
+          "pend": 1
         }
       ]
     },
