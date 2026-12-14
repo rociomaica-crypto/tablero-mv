@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:27:46.841Z",
+  "updatedAt": "2026-12-14T14:31:43.089Z",
   "updatedBy": "Bernardo Vera",
   "checks": {
     "25694_1": {
@@ -58309,15 +58309,18 @@
     },
     "25969_10": {
       "qty_lib": 2,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25969_12": {
       "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "25969_13": {
       "qty_lib": 1,
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     },
     "24623_225": {
       "qty_lib": 1,
@@ -58888,6 +58891,10 @@
     },
     "25870_499": {
       "qty_lib": 1,
+      "arm_state": "liberado"
+    },
+    "25258_64": {
+      "qty_lib": 2,
       "arm_state": "liberado"
     }
   },
