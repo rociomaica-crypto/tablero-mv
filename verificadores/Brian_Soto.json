@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T17:26:13.517Z",
+  "updatedAt": "2026-12-14T13:00:55.260Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -24694,7 +24694,8 @@
       "pint_state": "pintado"
     },
     "24623_60": {
-      "qty_lib": 1
+      "qty_lib": 1,
+      "arm_state": "liberado"
     },
     "24623_51": {},
     "24655_101": {
@@ -33621,7 +33622,7 @@
     },
     "25659_204": {
       "arm_state": "armado",
-      "qty_lib": 109
+      "qty_lib": 139
     },
     "25623_281": {
       "arm_state": "liberado",
@@ -47027,11 +47028,13 @@
     },
     "25986_116": {
       "arm_state": "liberado",
-      "qty_lib": 109
+      "qty_lib": 109,
+      "pint_state": "pintado"
     },
     "25986_118": {
       "arm_state": "liberado",
-      "qty_lib": 66
+      "qty_lib": 66,
+      "pint_state": "pintado"
     },
     "25986_119": {
       "arm_state": "liberado",
@@ -47039,15 +47042,18 @@
     },
     "25986_117": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_146": {
       "arm_state": "liberado",
-      "qty_lib": 75
+      "qty_lib": 75,
+      "pint_state": "pintado"
     },
     "25986_147": {
       "arm_state": "liberado",
-      "qty_lib": 26
+      "qty_lib": 26,
+      "pint_state": "pintado"
     },
     "25833_261": {
       "arm_state": "liberado",
@@ -47526,15 +47532,18 @@
     },
     "25986_122": {
       "arm_state": "liberado",
-      "qty_lib": 23
+      "qty_lib": 23,
+      "pint_state": "pintado"
     },
     "25986_41": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_91": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_81": {
       "arm_state": "liberado",
@@ -47546,15 +47555,17 @@
     },
     "25986_100": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_127": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 3
     },
     "25986_143": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_130": {
       "arm_state": "liberado",
@@ -47570,7 +47581,8 @@
     },
     "25986_93": {
       "arm_state": "liberado",
-      "qty_lib": 9
+      "qty_lib": 9,
+      "pint_state": "pintado"
     },
     "25986_129": {
       "arm_state": "liberado",
@@ -47578,7 +47590,8 @@
     },
     "25986_142": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_131": {
       "arm_state": "liberado",
@@ -47594,7 +47607,8 @@
     },
     "25986_25": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2,
+      "pint_state": "en_pintura"
     },
     "25986_3": {
       "arm_state": "liberado",
@@ -47610,15 +47624,18 @@
     },
     "25986_63": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_5": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_11": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_10": {
       "arm_state": "liberado",
@@ -47630,7 +47647,8 @@
     },
     "25986_61": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25986_36": {
       "arm_state": "liberado",
@@ -47650,7 +47668,8 @@
     },
     "25986_47": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_65": {
       "arm_state": "liberado",
@@ -47658,7 +47677,8 @@
     },
     "25986_51": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_4": {
       "arm_state": "liberado",
@@ -47670,7 +47690,8 @@
     },
     "25986_39": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "en_pintura"
     },
     "25986_52": {
       "arm_state": "liberado",
@@ -47678,7 +47699,8 @@
     },
     "25986_50": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_8": {
       "arm_state": "liberado",
@@ -47698,7 +47720,8 @@
     },
     "25986_28": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_19": {
       "arm_state": "liberado",
@@ -47710,7 +47733,8 @@
     },
     "25986_76": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_26": {
       "arm_state": "liberado",
@@ -47718,7 +47742,8 @@
     },
     "25986_98": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_114": {
       "arm_state": "liberado",
@@ -47727,7 +47752,8 @@
     },
     "25986_14": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_74": {
       "arm_state": "liberado",
@@ -47735,7 +47761,8 @@
     },
     "25986_13": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_12": {
       "arm_state": "liberado",
@@ -47759,11 +47786,13 @@
     },
     "25986_30": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "en_pintura"
     },
     "25986_32": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 4,
+      "pint_state": "en_pintura"
     },
     "25986_69": {
       "arm_state": "liberado",
@@ -47791,7 +47820,8 @@
     },
     "25986_33": {
       "arm_state": "liberado",
-      "qty_lib": 5
+      "qty_lib": 5,
+      "pint_state": "pintado"
     },
     "26032_6": {
       "arm_state": "liberado",
@@ -52166,19 +52196,23 @@
     },
     "25856_391": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_392": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_393": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_394": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26006_8": {
       "arm_state": "liberado",
@@ -52522,8 +52556,8 @@
       "qty_lib": 12
     },
     "25659_56": {
-      "arm_state": "armado",
-      "qty_lib": 160
+      "arm_state": "liberado",
+      "qty_lib": 416
     },
     "25938_89": {
       "arm_state": "liberado",
@@ -53076,7 +53110,7 @@
     },
     "25974_157": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 4
     },
     "25974_158": {
       "arm_state": "liberado",
@@ -53088,7 +53122,7 @@
     },
     "25974_160": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 3
     },
     "25974_161": {
       "arm_state": "liberado",
@@ -53104,7 +53138,7 @@
     },
     "25974_164": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 3
     },
     "25974_165": {
       "arm_state": "liberado",
@@ -53136,23 +53170,28 @@
     },
     "25856_395": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_396": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_397": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_398": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_399": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25913_2": {
       "arm_state": "liberado",
@@ -54179,7 +54218,8 @@
     },
     "25986_27": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_34": {
       "arm_state": "liberado",
@@ -54187,7 +54227,8 @@
     },
     "25986_56": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_90": {
       "arm_state": "liberado",
@@ -54204,10 +54245,12 @@
     },
     "25986_83": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_82": {
-      "arm_state": "liberado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "25986_85": {
       "arm_state": "liberado",
@@ -54277,8 +54320,9 @@
       "pint_state": "pintado"
     },
     "26034_1": {
-      "arm_state": "armado",
-      "qty_lib": 61
+      "arm_state": "liberado",
+      "qty_lib": 102,
+      "pint_state": "pintado"
     },
     "25969_131": {
       "arm_state": "liberado",
@@ -56270,16 +56314,19 @@
       "qty_lib": 1
     },
     "25856_413": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25856_414": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_415": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25870_185": {
       "arm_state": "liberado",
@@ -56382,15 +56429,18 @@
     },
     "26034_29": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_30": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_12": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25974_79": {
       "arm_state": "liberado",
@@ -56443,15 +56493,18 @@
     },
     "25814_297": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "en_pintura"
     },
     "25814_298": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "en_pintura"
     },
     "25814_299": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "en_pintura"
     },
     "26068_17": {
       "arm_state": "liberado",
@@ -56506,11 +56559,13 @@
     },
     "25814_294": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "en_pintura"
     },
     "25814_292": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "en_pintura"
     },
     "25814_295": {
       "arm_state": "liberado",
@@ -56729,11 +56784,13 @@
     },
     "25974_213": {
       "arm_state": "armado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "en_pintura"
     },
     "25974_212": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 4,
+      "pint_state": "en_pintura"
     },
     "25986_166": {
       "arm_state": "liberado",
@@ -56772,63 +56829,78 @@
     },
     "25986_135": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_137": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_138": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_141": {
       "arm_state": "armado",
-      "qty_lib": 8
+      "qty_lib": 8,
+      "pint_state": "en_pintura"
     },
     "25986_144": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_145": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_148": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_149": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_150": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_151": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "en_pintura"
     },
     "25986_152": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_153": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_154": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_162": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_163": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_164": {
       "arm_state": "liberado",
@@ -56836,23 +56908,28 @@
     },
     "25986_165": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25986_21": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_29": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_59": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_55": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_40": {
       "arm_state": "armado",
@@ -56864,43 +56941,53 @@
     },
     "25986_53": {
       "arm_state": "liberado",
-      "qty_lib": 5
+      "qty_lib": 5,
+      "pint_state": "pintado"
     },
     "25986_49": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_16": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_13": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26034_14": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26034_15": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "26034_8": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_9": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_6": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "26034_7": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_140": {
       "arm_state": "liberado",
@@ -56944,43 +57031,53 @@
     },
     "24623_462": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_460": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_461": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_463": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_464": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_465": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_466": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_467": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_468": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "24623_458": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25258_60": {
       "arm_state": "liberado",
@@ -57021,11 +57118,13 @@
     },
     "25870_522": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25870_523": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25870_517": {
       "arm_state": "liberado",
@@ -57361,71 +57460,88 @@
     },
     "25986_168": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_175": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_123": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_416": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25856_410": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_417": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25856_412": {
-      "arm_state": "armado",
-      "qty_lib": 1
+      "arm_state": "liberado",
+      "qty_lib": 3,
+      "pint_state": "pintado"
     },
     "25856_418": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25856_419": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_156": {
       "arm_state": "liberado",
-      "qty_lib": 7
+      "qty_lib": 7,
+      "pint_state": "pintado"
     },
     "25986_161": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "en_pintura"
     },
     "25986_160": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_155": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_157": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_158": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25986_173": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_172": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25986_170": {
       "arm_state": "liberado",
@@ -57433,7 +57549,8 @@
     },
     "25986_174": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25870_354": {
       "arm_state": "liberado",
@@ -57527,9 +57644,9 @@
       "qty_lib": 3
     },
     "25986_182": {
-      "arm_state": "armado",
+      "arm_state": "liberado",
       "pint_state": "en_pintura",
-      "qty_lib": 1
+      "qty_lib": 4
     },
     "25986_126": {
       "arm_state": "liberado",
@@ -57657,7 +57774,8 @@
     },
     "25974_215": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 4,
+      "pint_state": "en_pintura"
     },
     "25381_705": {
       "arm_state": "liberado",
@@ -57687,6 +57805,734 @@
     "25974_224": {
       "arm_state": "liberado",
       "qty_lib": 1
+    },
+    "25856_400": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_403": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_404": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_405": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_401": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_402": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_406": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25856_407": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25856_408": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25856_409": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_101": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_120": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25986_169": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25986_92": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 3
+    },
+    "25986_187": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25986_96": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_94": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_97": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_95": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25986_194": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25986_99": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_59": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_63": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_61": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 7
+    },
+    "25258_82": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_112": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_116": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_88": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_85": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_118": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_119": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25258_81": {
+      "arm_state": "armado",
+      "pint_state": "en_pintura",
+      "qty_lib": 2
+    },
+    "25258_80": {
+      "arm_state": "armado",
+      "pint_state": "en_pintura",
+      "qty_lib": 2
+    },
+    "24623_210": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "24623_211": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "24623_212": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25974_218": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25974_217": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 3
+    },
+    "25974_219": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25974_29": {
+      "arm_state": "armado",
+      "qty_lib": 1
+    },
+    "25974_124": {
+      "arm_state": "liberado",
+      "pint_state": "en_pintura",
+      "qty_lib": 1
+    },
+    "25659_24": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25659_50": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25659_76": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25870_489": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25870_496": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25870_498": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25856_411": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25969_10": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_12": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_13": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_225": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "24623_120": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_114": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_123": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_121": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_164": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_152": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_140": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_66": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_147": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_65": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_109": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_81": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_170": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_103": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_110": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "24623_145": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "24623_144": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_132": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_125": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_87": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "26034_4": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "24623_74": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_149": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_112": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_75": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_154": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_156": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "24623_133": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25659_82": {
+      "arm_state": "liberado",
+      "qty_lib": 416
+    },
+    "26034_10": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_28": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_27": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_26": {
+      "arm_state": "liberado",
+      "qty_lib": 2,
+      "pint_state": "pintado"
+    },
+    "26034_25": {
+      "arm_state": "liberado",
+      "qty_lib": 2,
+      "pint_state": "pintado"
+    },
+    "26034_24": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_23": {
+      "arm_state": "liberado",
+      "qty_lib": 2,
+      "pint_state": "pintado"
+    },
+    "26034_22": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_21": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_20": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "26034_19": {
+      "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "25969_225": {
+      "arm_state": "liberado",
+      "qty_lib": 6
+    },
+    "25969_226": {
+      "arm_state": "liberado",
+      "qty_lib": 6
+    },
+    "25969_227": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_228": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25969_229": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_230": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25969_231": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_428": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_429": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_431": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_432": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_444": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_445": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_446": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_441": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25856_442": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_201": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_206": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25974_207": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_208": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_209": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "26034_17": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26034_11": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26034_5": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26034_3": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26034_2": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "26034_31": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25833_330": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25833_331": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25833_332": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25833_333": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25833_334": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25833_335": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_178": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25986_179": {
+      "arm_state": "liberado",
+      "qty_lib": 9
+    },
+    "25986_185": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25986_188": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25986_189": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_151": {
+      "arm_state": "liberado",
+      "qty_lib": 6
+    },
+    "25974_153": {
+      "arm_state": "liberado",
+      "qty_lib": 6
+    },
+    "25974_154": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_39": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25974_41": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_42": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_44": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25974_45": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_46": {
+      "arm_state": "liberado",
+      "qty_lib": 13
+    },
+    "25974_48": {
+      "arm_state": "liberado",
+      "qty_lib": 13
+    },
+    "25856_443": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25986_121": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "26034_18": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "26034_32": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 4
+    },
+    "25986_128": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25728_49": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25728_47": {
+      "arm_state": "liberado",
+      "qty_lib": 26
+    },
+    "25728_46": {
+      "arm_state": "liberado",
+      "qty_lib": 26
+    },
+    "25728_45": {
+      "arm_state": "liberado",
+      "qty_lib": 26
+    },
+    "25728_44": {
+      "arm_state": "armado",
+      "qty_lib": 20
+    },
+    "25728_43": {
+      "arm_state": "liberado",
+      "qty_lib": 52
+    },
+    "25728_42": {
+      "arm_state": "liberado",
+      "qty_lib": 52
+    },
+    "25728_41": {
+      "arm_state": "liberado",
+      "qty_lib": 9
+    },
+    "25728_40": {
+      "arm_state": "liberado",
+      "qty_lib": 7
+    },
+    "25728_39": {
+      "arm_state": "liberado",
+      "qty_lib": 26
+    },
+    "25728_38": {
+      "arm_state": "liberado",
+      "qty_lib": 26
+    },
+    "25728_37": {
+      "arm_state": "liberado",
+      "qty_lib": 39
+    },
+    "25728_36": {
+      "arm_state": "liberado",
+      "qty_lib": 13
+    },
+    "25728_35": {
+      "arm_state": "liberado",
+      "qty_lib": 52
+    },
+    "25728_34": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25728_33": {
+      "arm_state": "liberado",
+      "qty_lib": 24
+    },
+    "25728_32": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25728_31": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25728_30": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25728_29": {
+      "arm_state": "liberado",
+      "qty_lib": 2
     }
   },
   "otMeta": {
@@ -307503,6 +308349,2693 @@
           "long": 5579,
           "cant": 1,
           "pend": 1
+        }
+      ]
+    },
+    "26018": {
+      "ot": "26018",
+      "obra": "Techo Metalico Suc Ahorrazo R2",
+      "cliente": "OBRAS COMERCIALES E.A.S.",
+      "fecha": "14/12/2026",
+      "avances": {
+        "arm": 26,
+        "pint": 0,
+        "env": 7,
+        "mont": 0
+      },
+      "totales": {
+        "cant": 192,
+        "arm_lib": 50,
+        "arm_pend": 142,
+        "pint_ok": 0,
+        "pint_pend": 192,
+        "env_ok": 13,
+        "env_pend": 179,
+        "items": 88,
+        "peso_total": 3406.7000000000003,
+        "arm_pend_peso": 2943.4100000000003,
+        "pint_pend_peso": 3406.7000000000003,
+        "env_pend_peso": 3309.2000000000003
+      },
+      "items": [
+        {
+          "item": 1,
+          "cod": "34804-IN-1",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 4,
+          "peso": 30,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 30,
+          "env_ok": 4,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "IN"
+        },
+        {
+          "item": 2,
+          "cod": "34804-IN-2",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 1,
+          "peso": 7.5,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 7.5,
+          "env_ok": 1,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "IN"
+        },
+        {
+          "item": 3,
+          "cod": "34804-IN-3",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 2,
+          "peso": 15,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 15,
+          "env_ok": 2,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "IN"
+        },
+        {
+          "item": 4,
+          "cod": "34804-IN-4",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 4,
+          "peso": 30,
+          "arm_lib": 4,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 30,
+          "env_ok": 4,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "IN"
+        },
+        {
+          "item": 5,
+          "cod": "34804-IN-5",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 1,
+          "peso": 7.5,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 7.5,
+          "env_ok": 1,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "IN"
+        },
+        {
+          "item": 6,
+          "cod": "34804-IN-6",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 1,
+          "peso": 7.5,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 7.5,
+          "env_ok": 1,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "IN"
+        },
+        {
+          "item": 7,
+          "cod": "BOR-CH-1",
+          "prod": "Cruz Horizontal",
+          "long": 7513,
+          "cant": 1,
+          "peso": 6.71,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.71,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.71,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.71,
+          "literal": "BOR"
+        },
+        {
+          "item": 8,
+          "cod": "BOR-CH-2",
+          "prod": "Cruz Horizontal",
+          "long": 7475,
+          "cant": 1,
+          "peso": 6.67,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.67,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.67,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.67,
+          "literal": "BOR"
+        },
+        {
+          "item": 9,
+          "cod": "BOR-CH-3",
+          "prod": "Cruz Horizontal",
+          "long": 7470,
+          "cant": 1,
+          "peso": 6.67,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.67,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.67,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.67,
+          "literal": "BOR"
+        },
+        {
+          "item": 10,
+          "cod": "BOR-CH-4",
+          "prod": "Cruz Horizontal",
+          "long": 6944,
+          "cant": 1,
+          "peso": 6.2,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.2,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.2,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.2,
+          "literal": "BOR"
+        },
+        {
+          "item": 11,
+          "cod": "BOR-CH-5",
+          "prod": "Cruz Horizontal",
+          "long": 7553,
+          "cant": 1,
+          "peso": 6.74,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.74,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.74,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.74,
+          "literal": "BOR"
+        },
+        {
+          "item": 12,
+          "cod": "BOR-CH-6",
+          "prod": "Cruz Horizontal",
+          "long": 7515,
+          "cant": 2,
+          "peso": 13.42,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 13.42,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 13.42,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 13.42,
+          "literal": "BOR"
+        },
+        {
+          "item": 13,
+          "cod": "BOR-CH-7",
+          "prod": "Cruz Horizontal",
+          "long": 7508,
+          "cant": 1,
+          "peso": 6.7,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.7,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.7,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.7,
+          "literal": "BOR"
+        },
+        {
+          "item": 14,
+          "cod": "BOR-CNP-1",
+          "prod": "Caño Pintado",
+          "long": 101,
+          "cant": 1,
+          "peso": 0.46,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 0.46,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 0.46,
+          "literal": "BOR"
+        },
+        {
+          "item": 15,
+          "cod": "BOR-CNP-3",
+          "prod": "Caño Pintado",
+          "long": 4305,
+          "cant": 1,
+          "peso": 12.98,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 12.98,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 12.98,
+          "literal": "BOR"
+        },
+        {
+          "item": 16,
+          "cod": "BOR-CNP-4",
+          "prod": "Caño Pintado",
+          "long": 4705,
+          "cant": 1,
+          "peso": 14.18,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 14.18,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 14.18,
+          "literal": "BOR"
+        },
+        {
+          "item": 17,
+          "cod": "BOR-CNP-5",
+          "prod": "Caño Pintado",
+          "long": 4245,
+          "cant": 2,
+          "peso": 25.6,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 25.6,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 25.6,
+          "literal": "BOR"
+        },
+        {
+          "item": 18,
+          "cod": "BOR-CNP-6",
+          "prod": "Caño Pintado",
+          "long": 4185,
+          "cant": 1,
+          "peso": 12.62,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 12.62,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 12.62,
+          "literal": "BOR"
+        },
+        {
+          "item": 19,
+          "cod": "BOR-CNP-7",
+          "prod": "Caño Pintado",
+          "long": 4165,
+          "cant": 1,
+          "peso": 12.55,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 12.55,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 12.55,
+          "literal": "BOR"
+        },
+        {
+          "item": 20,
+          "cod": "BOR-CNP-8",
+          "prod": "Caño Pintado",
+          "long": 2531,
+          "cant": 1,
+          "peso": 7.63,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 7.63,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 7.63,
+          "literal": "BOR"
+        },
+        {
+          "item": 21,
+          "cod": "BOR-CNP-9",
+          "prod": "Caño Pintado",
+          "long": 2131,
+          "cant": 1,
+          "peso": 6.42,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.42,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.42,
+          "literal": "BOR"
+        },
+        {
+          "item": 22,
+          "cod": "BOR-CNP-10",
+          "prod": "Caño Pintado",
+          "long": 140,
+          "cant": 5,
+          "peso": 3.2,
+          "arm_lib": 5,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 5,
+          "pint_pend_peso": 3.2,
+          "env_ok": 0,
+          "env_pend": 5,
+          "env_pend_peso": 3.2,
+          "literal": "BOR"
+        },
+        {
+          "item": 23,
+          "cod": "BOR-CNP-11",
+          "prod": "Caño Pintado",
+          "long": 148,
+          "cant": 6,
+          "peso": 4.08,
+          "arm_lib": 6,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 4.08,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 4.08,
+          "literal": "BOR"
+        },
+        {
+          "item": 24,
+          "cod": "BOR-CNP-12",
+          "prod": "Caño Pintado",
+          "long": 2127,
+          "cant": 1,
+          "peso": 13.09,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 13.09,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 13.09,
+          "literal": "BOR"
+        },
+        {
+          "item": 25,
+          "cod": "BOR-CNP-13",
+          "prod": "Caño Pintado",
+          "long": 145,
+          "cant": 3,
+          "peso": 1.98,
+          "arm_lib": 3,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 1.98,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 1.98,
+          "literal": "BOR"
+        },
+        {
+          "item": 26,
+          "cod": "BOR-CR-1",
+          "prod": "Correa Techo",
+          "long": 6055,
+          "cant": 1,
+          "peso": 58.18,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 58.18,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 58.18,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 58.18,
+          "literal": "BOR"
+        },
+        {
+          "item": 27,
+          "cod": "BOR-CR-2",
+          "prod": "Correa Techo",
+          "long": 5980,
+          "cant": 1,
+          "peso": 57.46,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 57.46,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 57.46,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 57.46,
+          "literal": "BOR"
+        },
+        {
+          "item": 28,
+          "cod": "BOR-LLP-1",
+          "prod": "Angulo Pintado",
+          "long": 121,
+          "cant": 2,
+          "peso": 0.58,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 0.58,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 0.58,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 0.58,
+          "literal": "BOR"
+        },
+        {
+          "item": 29,
+          "cod": "BOR-LLP-2",
+          "prod": "Angulo Pintado",
+          "long": 302,
+          "cant": 1,
+          "peso": 0.73,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 0.73,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 0.73,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 0.73,
+          "literal": "BOR"
+        },
+        {
+          "item": 30,
+          "cod": "BOR-LLP-3",
+          "prod": "Angulo Pintado",
+          "long": 548,
+          "cant": 4,
+          "peso": 5.32,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 5.32,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 5.32,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 5.32,
+          "literal": "BOR"
+        },
+        {
+          "item": 31,
+          "cod": "BOR-LLP-4",
+          "prod": "Angulo Pintado",
+          "long": 548,
+          "cant": 2,
+          "peso": 2.66,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 2.66,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 2.66,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 2.66,
+          "literal": "BOR"
+        },
+        {
+          "item": 32,
+          "cod": "BOR-ME-1",
+          "prod": "Mensula",
+          "long": 144,
+          "cant": 1,
+          "peso": 3.35,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 3.35,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 3.35,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 3.35,
+          "literal": "BOR"
+        },
+        {
+          "item": 33,
+          "cod": "BOR-ME-2",
+          "prod": "Mensula",
+          "long": 139,
+          "cant": 2,
+          "peso": 6.44,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 6.44,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 6.44,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 6.44,
+          "literal": "BOR"
+        },
+        {
+          "item": 34,
+          "cod": "BOR-PCR-1",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 6055,
+          "cant": 8,
+          "peso": 232.72,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 232.72,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 232.72,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 232.72,
+          "literal": "BOR"
+        },
+        {
+          "item": 35,
+          "cod": "BOR-PCR-2",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5990,
+          "cant": 10,
+          "peso": 287.8,
+          "arm_lib": 0,
+          "arm_pend": 10,
+          "arm_pend_peso": 287.8,
+          "pint_ok": 0,
+          "pint_pend": 10,
+          "pint_pend_peso": 287.8,
+          "env_ok": 0,
+          "env_pend": 10,
+          "env_pend_peso": 287.8,
+          "literal": "BOR"
+        },
+        {
+          "item": 36,
+          "cod": "BOR-PCR-3",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2447,
+          "cant": 1,
+          "peso": 11.76,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 11.76,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 11.76,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 11.76,
+          "literal": "BOR"
+        },
+        {
+          "item": 37,
+          "cod": "BOR-PCR-4",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3487,
+          "cant": 1,
+          "peso": 16.75,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 16.75,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 16.75,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 16.75,
+          "literal": "BOR"
+        },
+        {
+          "item": 38,
+          "cod": "BOR-PCR-5",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5329,
+          "cant": 1,
+          "peso": 25.6,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.6,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.6,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.6,
+          "literal": "BOR"
+        },
+        {
+          "item": 39,
+          "cod": "BOR-PCR-6",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3790,
+          "cant": 1,
+          "peso": 18.21,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 18.21,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 18.21,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 18.21,
+          "literal": "BOR"
+        },
+        {
+          "item": 40,
+          "cod": "BOR-PCR-7",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1087,
+          "cant": 1,
+          "peso": 5.22,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 5.22,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 5.22,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 5.22,
+          "literal": "BOR"
+        },
+        {
+          "item": 41,
+          "cod": "BOR-PCR-8",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2281,
+          "cant": 1,
+          "peso": 10.96,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 10.96,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 10.96,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 10.96,
+          "literal": "BOR"
+        },
+        {
+          "item": 42,
+          "cod": "BOR-PCR-9",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 768,
+          "cant": 1,
+          "peso": 3.69,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 3.69,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 3.69,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 3.69,
+          "literal": "BOR"
+        },
+        {
+          "item": 43,
+          "cod": "BOR-PCR-10",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5700,
+          "cant": 1,
+          "peso": 27.38,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 27.38,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 27.38,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 27.38,
+          "literal": "BOR"
+        },
+        {
+          "item": 44,
+          "cod": "BOR-PCR-11",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 4375,
+          "cant": 1,
+          "peso": 21.02,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 21.02,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 21.02,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 21.02,
+          "literal": "BOR"
+        },
+        {
+          "item": 45,
+          "cod": "BOR-PCR-12",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5196,
+          "cant": 4,
+          "peso": 99.84,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 99.84,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 99.84,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 99.84,
+          "literal": "BOR"
+        },
+        {
+          "item": 46,
+          "cod": "BOR-PCR-13",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3076,
+          "cant": 1,
+          "peso": 14.78,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 14.78,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 14.78,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 14.78,
+          "literal": "BOR"
+        },
+        {
+          "item": 47,
+          "cod": "BOR-PCR-14",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 4464,
+          "cant": 1,
+          "peso": 21.45,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 21.45,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 21.45,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 21.45,
+          "literal": "BOR"
+        },
+        {
+          "item": 48,
+          "cod": "BOR-PCR-15",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2953,
+          "cant": 1,
+          "peso": 14.19,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 14.19,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 14.19,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 14.19,
+          "literal": "BOR"
+        },
+        {
+          "item": 49,
+          "cod": "BOR-PCR-16",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1737,
+          "cant": 1,
+          "peso": 8.34,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 8.34,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 8.34,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 8.34,
+          "literal": "BOR"
+        },
+        {
+          "item": 50,
+          "cod": "BOR-PCR-17",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1438,
+          "cant": 1,
+          "peso": 6.91,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 6.91,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.91,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.91,
+          "literal": "BOR"
+        },
+        {
+          "item": 51,
+          "cod": "BOR-PCR-18",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 6160,
+          "cant": 1,
+          "peso": 29.59,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 29.59,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 29.59,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 29.59,
+          "literal": "BOR"
+        },
+        {
+          "item": 52,
+          "cod": "BOR-PCR-19",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5329,
+          "cant": 1,
+          "peso": 25.6,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 25.6,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 25.6,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 25.6,
+          "literal": "BOR"
+        },
+        {
+          "item": 53,
+          "cod": "BOR-PCR-20",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5196,
+          "cant": 1,
+          "peso": 24.96,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 24.96,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 24.96,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 24.96,
+          "literal": "BOR"
+        },
+        {
+          "item": 54,
+          "cod": "BOR-PL-1",
+          "prod": "Placa",
+          "long": 73,
+          "cant": 2,
+          "peso": 0.62,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 0.62,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 0.62,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 0.62,
+          "literal": "BOR"
+        },
+        {
+          "item": 55,
+          "cod": "BOR-PL-2",
+          "prod": "Placa",
+          "long": 48,
+          "cant": 4,
+          "peso": 0.68,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 0.68,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 0.68,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 0.68,
+          "literal": "BOR"
+        },
+        {
+          "item": 56,
+          "cod": "BOR-PL-3",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 4,
+          "peso": 2.64,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 2.64,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 2.64,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 2.64,
+          "literal": "BOR"
+        },
+        {
+          "item": 57,
+          "cod": "BOR-PL-4",
+          "prod": "Placa",
+          "long": 483,
+          "cant": 2,
+          "peso": 16.84,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 16.84,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 16.84,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 16.84,
+          "literal": "BOR"
+        },
+        {
+          "item": 58,
+          "cod": "BOR-PL-5",
+          "prod": "Placa",
+          "long": 160,
+          "cant": 2,
+          "peso": 0.72,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 0.72,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 0.72,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 0.72,
+          "literal": "BOR"
+        },
+        {
+          "item": 59,
+          "cod": "BOR-PL-6",
+          "prod": "Placa",
+          "long": 185,
+          "cant": 1,
+          "peso": 2.31,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2.31,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2.31,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2.31,
+          "literal": "BOR"
+        },
+        {
+          "item": 60,
+          "cod": "BOR-PL-7",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 1,
+          "peso": 1.12,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 1.12,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 1.12,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 1.12,
+          "literal": "BOR"
+        },
+        {
+          "item": 61,
+          "cod": "BOR-PL-8",
+          "prod": "Placa",
+          "long": 63,
+          "cant": 2,
+          "peso": 1.24,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 1.24,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 1.24,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 1.24,
+          "literal": "BOR"
+        },
+        {
+          "item": 62,
+          "cod": "BOR-PL-9",
+          "prod": "Placa",
+          "long": 62,
+          "cant": 4,
+          "peso": 3.12,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 3.12,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 3.12,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 3.12,
+          "literal": "BOR"
+        },
+        {
+          "item": 63,
+          "cod": "BOR-PL-10",
+          "prod": "Placa",
+          "long": 75,
+          "cant": 2,
+          "peso": 0.82,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 0.82,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 0.82,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 0.82,
+          "literal": "BOR"
+        },
+        {
+          "item": 64,
+          "cod": "BOR-PL-11",
+          "prod": "Placa",
+          "long": 194,
+          "cant": 1,
+          "peso": 2.22,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2.22,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2.22,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2.22,
+          "literal": "BOR"
+        },
+        {
+          "item": 65,
+          "cod": "BOR-PTC-1",
+          "prod": "Pilar Tubo Caño",
+          "long": 1306,
+          "cant": 1,
+          "peso": 15.99,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 15.99,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 15.99,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 15.99,
+          "literal": "BOR"
+        },
+        {
+          "item": 66,
+          "cod": "BOR-PTC-2",
+          "prod": "Pilar Tubo Caño",
+          "long": 205,
+          "cant": 1,
+          "peso": 2.29,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2.29,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2.29,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2.29,
+          "literal": "BOR"
+        },
+        {
+          "item": 67,
+          "cod": "BOR-PTC-3",
+          "prod": "Pilar Tubo Caño",
+          "long": 305,
+          "cant": 1,
+          "peso": 3.16,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 3.16,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 3.16,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 3.16,
+          "literal": "BOR"
+        },
+        {
+          "item": 68,
+          "cod": "BOR-PTC-4",
+          "prod": "Pilar Tubo Caño",
+          "long": 155,
+          "cant": 1,
+          "peso": 2.02,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2.02,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2.02,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2.02,
+          "literal": "BOR"
+        },
+        {
+          "item": 69,
+          "cod": "BOR-PTC-5",
+          "prod": "Pilar Tubo Caño",
+          "long": 675,
+          "cant": 1,
+          "peso": 8.63,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 8.63,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 8.63,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 8.63,
+          "literal": "BOR"
+        },
+        {
+          "item": 70,
+          "cod": "BOR-SP-1",
+          "prod": "SOPORTE",
+          "long": 146,
+          "cant": 2,
+          "peso": 0.5,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 0.5,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 0.5,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 0.5,
+          "literal": "BOR"
+        },
+        {
+          "item": 71,
+          "cod": "BOR-SP-2",
+          "prod": "SOPORTE",
+          "long": 218,
+          "cant": 15,
+          "peso": 16.05,
+          "arm_lib": 0,
+          "arm_pend": 15,
+          "arm_pend_peso": 16.05,
+          "pint_ok": 0,
+          "pint_pend": 15,
+          "pint_pend_peso": 16.05,
+          "env_ok": 0,
+          "env_pend": 15,
+          "env_pend_peso": 16.05,
+          "literal": "BOR"
+        },
+        {
+          "item": 72,
+          "cod": "BOR-VAR-1",
+          "prod": "Viga de arriostre -Angulos",
+          "long": 5793,
+          "cant": 1,
+          "peso": 92.06,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 92.06,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 92.06,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 92.06,
+          "literal": "BOR"
+        },
+        {
+          "item": 73,
+          "cod": "BOR-VAT-1",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 5843,
+          "cant": 1,
+          "peso": 38.22,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 38.22,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 38.22,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 38.22,
+          "literal": "BOR"
+        },
+        {
+          "item": 74,
+          "cod": "BOR-VTR-1",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 6888,
+          "cant": 1,
+          "peso": 151.35,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 151.35,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 151.35,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 151.35,
+          "literal": "BOR"
+        },
+        {
+          "item": 75,
+          "cod": "BOR-VTR-2",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 9871,
+          "cant": 1,
+          "peso": 266.51,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 266.51,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 266.51,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 266.51,
+          "literal": "BOR"
+        },
+        {
+          "item": 76,
+          "cod": "BOR-VTR-3",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 14818,
+          "cant": 1,
+          "peso": 414.29,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 414.29,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 414.29,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 414.29,
+          "literal": "BOR"
+        },
+        {
+          "item": 77,
+          "cod": "BOR-VTR-4",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 10667,
+          "cant": 1,
+          "peso": 283.56,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 283.56,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 283.56,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 283.56,
+          "literal": "BOR"
+        },
+        {
+          "item": 78,
+          "cod": "BOR-VTR-5",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 10676,
+          "cant": 1,
+          "peso": 293.02,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 293.02,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 293.02,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 293.02,
+          "literal": "BOR"
+        },
+        {
+          "item": 79,
+          "cod": "BOR-VTR-6",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 11774,
+          "cant": 1,
+          "peso": 171.84,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 171.84,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 171.84,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 171.84,
+          "literal": "BOR"
+        },
+        {
+          "item": 80,
+          "cod": "BOR-VTR-7",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 3737,
+          "cant": 1,
+          "peso": 50.27,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 50.27,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 50.27,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 50.27,
+          "literal": "BOR"
+        },
+        {
+          "item": 81,
+          "cod": "BOR-SC-2",
+          "prod": "Soporte Cruz",
+          "long": 125,
+          "cant": 8,
+          "peso": 3.36,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 3.36,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 3.36,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 3.36,
+          "literal": "BOR"
+        },
+        {
+          "item": 82,
+          "cod": "BOR-SC-1",
+          "prod": "Soporte Cruz",
+          "long": 125,
+          "cant": 8,
+          "peso": 3.36,
+          "arm_lib": 0,
+          "arm_pend": 8,
+          "arm_pend_peso": 3.36,
+          "pint_ok": 0,
+          "pint_pend": 8,
+          "pint_pend_peso": 3.36,
+          "env_ok": 0,
+          "env_pend": 8,
+          "env_pend_peso": 3.36,
+          "literal": "BOR"
+        },
+        {
+          "item": 83,
+          "cod": "34956-CN-1",
+          "prod": "Canaleta x Kg.",
+          "long": 15500,
+          "cant": 1,
+          "peso": 110,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 110,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 110,
+          "literal": "CN"
+        },
+        {
+          "item": 84,
+          "cod": "34956-CN-2",
+          "prod": "Canaleta x Kg.",
+          "long": 12000,
+          "cant": 1,
+          "peso": 110,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 110,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 110,
+          "literal": "CN"
+        },
+        {
+          "item": 85,
+          "cod": "34956-TCN-3",
+          "prod": "Tapa de Canaleta",
+          "long": 375,
+          "cant": 2,
+          "peso": 1,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 1,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 1,
+          "literal": "TCN"
+        },
+        {
+          "item": 86,
+          "cod": "34956-SCN-4",
+          "prod": "Soporte para canaleta",
+          "long": 1255,
+          "cant": 3,
+          "peso": 9,
+          "arm_lib": 3,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 3,
+          "pint_pend_peso": 9,
+          "env_ok": 0,
+          "env_pend": 3,
+          "env_pend_peso": 9,
+          "literal": "SCN"
+        },
+        {
+          "item": 87,
+          "cod": "34956-SCN-5",
+          "prod": "Soporte para canaleta",
+          "long": 685,
+          "cant": 6,
+          "peso": 21,
+          "arm_lib": 6,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 21,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 21,
+          "literal": "SCN"
+        },
+        {
+          "item": 88,
+          "cod": "34956-PS-6",
+          "prod": "Pieza Suelta",
+          "long": 200,
+          "cant": 9,
+          "peso": 0,
+          "arm_lib": 0,
+          "arm_pend": 9,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 9,
+          "pint_pend_peso": 0,
+          "env_ok": 0,
+          "env_pend": 9,
+          "env_pend_peso": 0,
+          "literal": "PS"
+        }
+      ],
+      "arm_pend_items": [
+        {
+          "cod": "BOR-CH-1",
+          "prod": "Cruz Horizontal",
+          "long": 7513,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-2",
+          "prod": "Cruz Horizontal",
+          "long": 7475,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-3",
+          "prod": "Cruz Horizontal",
+          "long": 7470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-4",
+          "prod": "Cruz Horizontal",
+          "long": 6944,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-5",
+          "prod": "Cruz Horizontal",
+          "long": 7553,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-6",
+          "prod": "Cruz Horizontal",
+          "long": 7515,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-CH-7",
+          "prod": "Cruz Horizontal",
+          "long": 7508,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CR-1",
+          "prod": "Correa Techo",
+          "long": 6055,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CR-2",
+          "prod": "Correa Techo",
+          "long": 5980,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-LLP-1",
+          "prod": "Angulo Pintado",
+          "long": 121,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-LLP-2",
+          "prod": "Angulo Pintado",
+          "long": 302,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-LLP-3",
+          "prod": "Angulo Pintado",
+          "long": 548,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-LLP-4",
+          "prod": "Angulo Pintado",
+          "long": 548,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-ME-1",
+          "prod": "Mensula",
+          "long": 144,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-ME-2",
+          "prod": "Mensula",
+          "long": 139,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PCR-1",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 6055,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BOR-PCR-2",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5990,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BOR-PCR-3",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2447,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-4",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3487,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-5",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5329,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-6",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3790,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-7",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1087,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-8",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2281,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-9",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 768,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-10",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5700,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-11",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 4375,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-12",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5196,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PCR-13",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3076,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-14",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 4464,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-15",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2953,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-16",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1737,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-17",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1438,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-18",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 6160,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-19",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5329,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-20",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5196,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PL-1",
+          "prod": "Placa",
+          "long": 73,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-2",
+          "prod": "Placa",
+          "long": 48,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PL-3",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PL-4",
+          "prod": "Placa",
+          "long": 483,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-5",
+          "prod": "Placa",
+          "long": 160,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-6",
+          "prod": "Placa",
+          "long": 185,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PL-7",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PL-8",
+          "prod": "Placa",
+          "long": 63,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-9",
+          "prod": "Placa",
+          "long": 62,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PL-10",
+          "prod": "Placa",
+          "long": 75,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-11",
+          "prod": "Placa",
+          "long": 194,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-1",
+          "prod": "Pilar Tubo Caño",
+          "long": 1306,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-2",
+          "prod": "Pilar Tubo Caño",
+          "long": 205,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-3",
+          "prod": "Pilar Tubo Caño",
+          "long": 305,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-4",
+          "prod": "Pilar Tubo Caño",
+          "long": 155,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-5",
+          "prod": "Pilar Tubo Caño",
+          "long": 675,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-SP-1",
+          "prod": "SOPORTE",
+          "long": 146,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-SP-2",
+          "prod": "SOPORTE",
+          "long": 218,
+          "cant": 15,
+          "pend": 15
+        },
+        {
+          "cod": "BOR-VAR-1",
+          "prod": "Viga de arriostre -Angulos",
+          "long": 5793,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VAT-1",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 5843,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-1",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 6888,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-2",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 9871,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-3",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 14818,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-4",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 10667,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-5",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 10676,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-6",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 11774,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-7",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 3737,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-SC-2",
+          "prod": "Soporte Cruz",
+          "long": 125,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BOR-SC-1",
+          "prod": "Soporte Cruz",
+          "long": 125,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "34956-PS-6",
+          "prod": "Pieza Suelta",
+          "long": 200,
+          "cant": 9,
+          "pend": 9
+        }
+      ],
+      "pint_pend_items": [
+        {
+          "cod": "34804-IN-1",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "34804-IN-2",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "34804-IN-3",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "34804-IN-4",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "34804-IN-5",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "34804-IN-6",
+          "prod": "Inserto Metalico",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-1",
+          "prod": "Cruz Horizontal",
+          "long": 7513,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-2",
+          "prod": "Cruz Horizontal",
+          "long": 7475,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-3",
+          "prod": "Cruz Horizontal",
+          "long": 7470,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-4",
+          "prod": "Cruz Horizontal",
+          "long": 6944,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-5",
+          "prod": "Cruz Horizontal",
+          "long": 7553,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CH-6",
+          "prod": "Cruz Horizontal",
+          "long": 7515,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-CH-7",
+          "prod": "Cruz Horizontal",
+          "long": 7508,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-1",
+          "prod": "Caño Pintado",
+          "long": 101,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-3",
+          "prod": "Caño Pintado",
+          "long": 4305,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-4",
+          "prod": "Caño Pintado",
+          "long": 4705,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-5",
+          "prod": "Caño Pintado",
+          "long": 4245,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-CNP-6",
+          "prod": "Caño Pintado",
+          "long": 4185,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-7",
+          "prod": "Caño Pintado",
+          "long": 4165,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-8",
+          "prod": "Caño Pintado",
+          "long": 2531,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-9",
+          "prod": "Caño Pintado",
+          "long": 2131,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-10",
+          "prod": "Caño Pintado",
+          "long": 140,
+          "cant": 5,
+          "pend": 5
+        },
+        {
+          "cod": "BOR-CNP-11",
+          "prod": "Caño Pintado",
+          "long": 148,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BOR-CNP-12",
+          "prod": "Caño Pintado",
+          "long": 2127,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CNP-13",
+          "prod": "Caño Pintado",
+          "long": 145,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "BOR-CR-1",
+          "prod": "Correa Techo",
+          "long": 6055,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-CR-2",
+          "prod": "Correa Techo",
+          "long": 5980,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-LLP-1",
+          "prod": "Angulo Pintado",
+          "long": 121,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-LLP-2",
+          "prod": "Angulo Pintado",
+          "long": 302,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-LLP-3",
+          "prod": "Angulo Pintado",
+          "long": 548,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-LLP-4",
+          "prod": "Angulo Pintado",
+          "long": 548,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-ME-1",
+          "prod": "Mensula",
+          "long": 144,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-ME-2",
+          "prod": "Mensula",
+          "long": 139,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PCR-1",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 6055,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BOR-PCR-2",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5990,
+          "cant": 10,
+          "pend": 10
+        },
+        {
+          "cod": "BOR-PCR-3",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2447,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-4",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3487,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-5",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5329,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-6",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3790,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-7",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1087,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-8",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2281,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-9",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 768,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-10",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5700,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-11",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 4375,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-12",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5196,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PCR-13",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 3076,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-14",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 4464,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-15",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 2953,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-16",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1737,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-17",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 1438,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-18",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 6160,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-19",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5329,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PCR-20",
+          "prod": "Correa de Techo/ Perfilado",
+          "long": 5196,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PL-1",
+          "prod": "Placa",
+          "long": 73,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-2",
+          "prod": "Placa",
+          "long": 48,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PL-3",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PL-4",
+          "prod": "Placa",
+          "long": 483,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-5",
+          "prod": "Placa",
+          "long": 160,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-6",
+          "prod": "Placa",
+          "long": 185,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PL-7",
+          "prod": "Placa",
+          "long": 90,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PL-8",
+          "prod": "Placa",
+          "long": 63,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-9",
+          "prod": "Placa",
+          "long": 62,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BOR-PL-10",
+          "prod": "Placa",
+          "long": 75,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-PL-11",
+          "prod": "Placa",
+          "long": 194,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-1",
+          "prod": "Pilar Tubo Caño",
+          "long": 1306,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-2",
+          "prod": "Pilar Tubo Caño",
+          "long": 205,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-3",
+          "prod": "Pilar Tubo Caño",
+          "long": 305,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-4",
+          "prod": "Pilar Tubo Caño",
+          "long": 155,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-PTC-5",
+          "prod": "Pilar Tubo Caño",
+          "long": 675,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-SP-1",
+          "prod": "SOPORTE",
+          "long": 146,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BOR-SP-2",
+          "prod": "SOPORTE",
+          "long": 218,
+          "cant": 15,
+          "pend": 15
+        },
+        {
+          "cod": "BOR-VAR-1",
+          "prod": "Viga de arriostre -Angulos",
+          "long": 5793,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VAT-1",
+          "prod": "Viga  Arriostre de tubos o caños",
+          "long": 5843,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-1",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 6888,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-2",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 9871,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-3",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 14818,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-4",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 10667,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-5",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 10676,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-6",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 11774,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-VTR-7",
+          "prod": "Viga Techo Reticulada de angulos",
+          "long": 3737,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BOR-SC-2",
+          "prod": "Soporte Cruz",
+          "long": 125,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "BOR-SC-1",
+          "prod": "Soporte Cruz",
+          "long": 125,
+          "cant": 8,
+          "pend": 8
+        },
+        {
+          "cod": "34956-CN-1",
+          "prod": "Canaleta x Kg.",
+          "long": 15500,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "34956-CN-2",
+          "prod": "Canaleta x Kg.",
+          "long": 12000,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "34956-TCN-3",
+          "prod": "Tapa de Canaleta",
+          "long": 375,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "34956-SCN-4",
+          "prod": "Soporte para canaleta",
+          "long": 1255,
+          "cant": 3,
+          "pend": 3
+        },
+        {
+          "cod": "34956-SCN-5",
+          "prod": "Soporte para canaleta",
+          "long": 685,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "34956-PS-6",
+          "prod": "Pieza Suelta",
+          "long": 200,
+          "cant": 9,
+          "pend": 9
         }
       ]
     },
