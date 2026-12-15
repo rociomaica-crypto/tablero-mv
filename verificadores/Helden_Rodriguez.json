@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:58:42.917Z",
+  "updatedAt": "2026-12-15T16:59:52.751Z",
   "updatedBy": "Helden Rodriguez",
   "checks": {
     "24969_1": {
@@ -55833,17 +55833,17 @@
     "26020_20": {
       "qty_lib": 1,
       "arm_state": "liberado",
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "26020_21": {
       "qty_lib": 1,
       "arm_state": "liberado",
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "26020_22": {
       "qty_lib": 1,
       "arm_state": "liberado",
-      "pint_state": "en_pintura"
+      "pint_state": "pintado"
     },
     "26020_9": {
       "qty_lib": 1,
@@ -59313,6 +59313,16 @@
     },
     "25969_210": {
       "arm_state": "armado"
+    },
+    "26020_17": {
+      "qty_lib": 4,
+      "arm_state": "liberado",
+      "pint_state": "pintado"
+    },
+    "26020_19": {
+      "qty_lib": 2,
+      "arm_state": "liberado",
+      "pint_state": "pintado"
     }
   },
   "otMeta": {}
