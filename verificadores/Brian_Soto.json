@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T14:40:00.532Z",
+  "updatedAt": "2026-12-15T14:47:34.511Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -59280,6 +59280,9 @@
     "25870_533": {
       "arm_state": "liberado",
       "qty_lib": 2
+    },
+    "25969_210": {
+      "arm_state": "armado"
     }
   },
   "otMeta": {
@@ -225220,26 +225223,26 @@
       "ot": "25856",
       "obra": "Minerva Foods Ampliación_Estructuras Mejorado",
       "cliente": "Jiménez Gaona y Lima SA",
-      "fecha": "10/12/2026",
+      "fecha": "15/12/2026",
       "avances": {
-        "arm": 10,
+        "arm": 11,
         "pint": 2,
         "env": 1,
         "mont": 0
       },
       "totales": {
-        "cant": 1017,
-        "arm_lib": 103,
-        "arm_pend": 914,
+        "cant": 1013,
+        "arm_lib": 114,
+        "arm_pend": 899,
         "pint_ok": 24,
-        "pint_pend": 993,
+        "pint_pend": 989,
         "env_ok": 7,
-        "env_pend": 1010,
-        "items": 298,
-        "peso_total": 76202.45000000001,
-        "arm_pend_peso": 66670.04000000002,
-        "pint_pend_peso": 68943.57000000002,
-        "env_pend_peso": 75881.25
+        "env_pend": 1006,
+        "items": 297,
+        "peso_total": 76192.45000000001,
+        "arm_pend_peso": 66363.91,
+        "pint_pend_peso": 68933.57000000002,
+        "env_pend_peso": 75871.25
       },
       "items": [
         {
@@ -226113,9 +226116,9 @@
           "long": 1066,
           "cant": 1,
           "peso": 27.95,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 27.95,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 27.95,
@@ -226203,9 +226206,9 @@
           "long": 1066,
           "cant": 1,
           "peso": 30.21,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 30.21,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 30.21,
@@ -226221,9 +226224,9 @@
           "long": 1066,
           "cant": 1,
           "peso": 29.88,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 29.88,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 29.88,
@@ -226257,9 +226260,9 @@
           "long": 1147,
           "cant": 1,
           "peso": 29.85,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 29.85,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 29.85,
@@ -226275,9 +226278,9 @@
           "long": 1147,
           "cant": 1,
           "peso": 29.85,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 29.85,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 29.85,
@@ -226437,9 +226440,9 @@
           "long": 1066,
           "cant": 1,
           "peso": 27.82,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 27.82,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 27.82,
@@ -226473,9 +226476,9 @@
           "long": 1358,
           "cant": 2,
           "peso": 55.74,
-          "arm_lib": 0,
-          "arm_pend": 2,
-          "arm_pend_peso": 55.74,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 2,
           "pint_pend_peso": 55.74,
@@ -226491,9 +226494,9 @@
           "long": 1066,
           "cant": 1,
           "peso": 22.37,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 22.37,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 22.37,
@@ -226509,9 +226512,9 @@
           "long": 1066,
           "cant": 1,
           "peso": 23.42,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 23.42,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 23.42,
@@ -226527,9 +226530,9 @@
           "long": 1183,
           "cant": 1,
           "peso": 19.04,
-          "arm_lib": 0,
-          "arm_pend": 1,
-          "arm_pend_peso": 19.04,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
           "pint_ok": 0,
           "pint_pend": 1,
           "pint_pend_peso": 19.04,
@@ -226825,24 +226828,6 @@
           "env_pend": 1,
           "env_pend_peso": 6.45,
           "literal": "BMR"
-        },
-        {
-          "item": 466,
-          "cod": "16128-PE-1",
-          "prod": "Perno PCF",
-          "long": 500,
-          "cant": 4,
-          "peso": 10,
-          "arm_lib": 0,
-          "arm_pend": 4,
-          "arm_pend_peso": 10,
-          "pint_ok": 0,
-          "pint_pend": 4,
-          "pint_pend_peso": 10,
-          "env_ok": 0,
-          "env_pend": 4,
-          "env_pend_peso": 10,
-          "literal": "PE"
         },
         {
           "item": 467,
@@ -230616,83 +230601,6 @@
           "pend": 4
         },
         {
-          "cod": "BMR-BT-502",
-          "prod": "Bastidores",
-          "long": 1066,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-507",
-          "prod": "Bastidores",
-          "long": 1066,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-508",
-          "prod": "Bastidores",
-          "long": 1066,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-510",
-          "prod": "Bastidores",
-          "long": 1147,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-511",
-          "prod": "Bastidores",
-          "long": 1147,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-520",
-          "prod": "Bastidores",
-          "long": 1066,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-522",
-          "prod": "Bastidores",
-          "long": 1358,
-          "cant": 2,
-          "pend": 2
-        },
-        {
-          "cod": "BMR-BT-523",
-          "prod": "Bastidores",
-          "long": 1066,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-524",
-          "prod": "Bastidores",
-          "long": 1066,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "BMR-BT-525",
-          "prod": "Bastidores",
-          "long": 1183,
-          "cant": 1,
-          "pend": 1
-        },
-        {
-          "cod": "16128-PE-1",
-          "prod": "Perno PCF",
-          "long": 500,
-          "cant": 4,
-          "pend": 4
-        },
-        {
           "cod": "BRB-BR-300",
           "prod": "Baranda - Unid.",
           "long": 910,
@@ -232667,13 +232575,6 @@
           "long": 2140,
           "cant": 1,
           "pend": 1
-        },
-        {
-          "cod": "16128-PE-1",
-          "prod": "Perno PCF",
-          "long": 500,
-          "cant": 4,
-          "pend": 4
         },
         {
           "cod": "BRB-BR-300",
