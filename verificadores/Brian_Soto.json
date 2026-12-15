@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T12:27:40.521Z",
+  "updatedAt": "2026-12-15T12:32:45.652Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -153729,7 +153729,7 @@
       "ot": "25659",
       "obra": "NAVE 4 CDLUQUE CHACOMER OP PILAR 16M",
       "cliente": "Kinetik SA",
-      "fecha": "10/12/2026",
+      "fecha": "15/12/2026",
       "avances": {
         "arm": 52,
         "pint": 49,
@@ -153738,16 +153738,16 @@
       },
       "totales": {
         "cant": 15295,
-        "arm_lib": 8025,
-        "arm_pend": 7270,
-        "pint_ok": 7426.5,
-        "pint_pend": 7868.5,
+        "arm_lib": 8027,
+        "arm_pend": 7268,
+        "pint_ok": 7472.5,
+        "pint_pend": 7822.5,
         "env_ok": 3445,
         "env_pend": 11850,
         "items": 197,
         "peso_total": 601600.8,
-        "arm_pend_peso": 311016.37000000005,
-        "pint_pend_peso": 295366.67000000016,
+        "arm_pend_peso": 309369.56000000006,
+        "pint_pend_peso": 293112.05000000016,
         "env_pend_peso": 421240.35000000003
       },
       "items": [
@@ -154067,9 +154067,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 18.74,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 18.74,
@@ -154535,9 +154535,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 18.74,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 18.74,
@@ -154712,9 +154712,9 @@
           "long": 21942,
           "cant": 15,
           "peso": 12316.65,
-          "arm_lib": 2.5,
-          "arm_pend": 12.5,
-          "arm_pend_peso": 10263.875,
+          "arm_lib": 3.5,
+          "arm_pend": 11.5,
+          "arm_pend_peso": 9442.765,
           "pint_ok": 0,
           "pint_pend": 15,
           "pint_pend_peso": 12316.65,
@@ -154730,9 +154730,9 @@
           "long": 21942,
           "cant": 8,
           "peso": 6605.6,
-          "arm_lib": 1.5,
-          "arm_pend": 6.5,
-          "arm_pend_peso": 5367.05,
+          "arm_lib": 2,
+          "arm_pend": 6,
+          "arm_pend_peso": 4954.2,
           "pint_ok": 0,
           "pint_pend": 8,
           "pint_pend_peso": 6605.6,
@@ -154748,9 +154748,9 @@
           "long": 21942,
           "cant": 8,
           "peso": 6605.6,
-          "arm_lib": 1.5,
-          "arm_pend": 6.5,
-          "arm_pend_peso": 5367.05,
+          "arm_lib": 2,
+          "arm_pend": 6,
+          "arm_pend_peso": 4954.2,
           "pint_ok": 0,
           "pint_pend": 8,
           "pint_pend_peso": 6605.6,
@@ -155003,9 +155003,9 @@
           "arm_lib": 2,
           "arm_pend": 0,
           "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 2,
-          "pint_pend_peso": 18.74,
+          "pint_ok": 2,
+          "pint_pend": 0,
+          "pint_pend_peso": 0,
           "env_ok": 0,
           "env_pend": 2,
           "env_pend_peso": 18.74,
@@ -156101,9 +156101,9 @@
           "arm_lib": 158,
           "arm_pend": 18,
           "arm_pend_peso": 989.28,
-          "pint_ok": 115,
-          "pint_pend": 61,
-          "pint_pend_peso": 3352.56,
+          "pint_ok": 155,
+          "pint_pend": 21,
+          "pint_pend_peso": 1154.16,
           "env_ok": 108,
           "env_pend": 68,
           "env_pend_peso": 3737.28,
@@ -157472,21 +157472,21 @@
           "prod": "Viga Techo Reticulada de angulos",
           "long": 21942,
           "cant": 15,
-          "pend": 12.5
+          "pend": 11.5
         },
         {
           "cod": "BJK-VTR-103",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 21942,
           "cant": 8,
-          "pend": 6.5
+          "pend": 6
         },
         {
           "cod": "BJK-VTR-104",
           "prod": "Viga Techo Reticulada de angulos",
           "long": 21942,
           "cant": 8,
-          "pend": 6.5
+          "pend": 6
         },
         {
           "cod": "BJK-CT-201",
@@ -158030,13 +158030,6 @@
           "pend": 256
         },
         {
-          "cod": "BJK-SP-1",
-          "prod": "SOPORTE",
-          "long": 2800,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BJK-TC-2",
           "prod": "Tilla de compresion",
           "long": 1098,
@@ -158135,13 +158128,6 @@
           "pend": 256
         },
         {
-          "cod": "BJK-SP-100",
-          "prod": "SOPORTE",
-          "long": 2800,
-          "cant": 2,
-          "pend": 2
-        },
-        {
           "cod": "BJK-TI-100",
           "prod": "Tilla de Traccion",
           "long": 1486,
@@ -158231,13 +158217,6 @@
           "long": 50,
           "cant": 256,
           "pend": 256
-        },
-        {
-          "cod": "BJK-SP-200",
-          "prod": "SOPORTE",
-          "long": 2800,
-          "cant": 2,
-          "pend": 2
         },
         {
           "cod": "BJK-TC-200",
@@ -158405,7 +158384,7 @@
           "prod": "Viga  Arriostre de tubos o caños",
           "long": 5495,
           "cant": 176,
-          "pend": 61
+          "pend": 21
         },
         {
           "cod": "BJK-PIS-608",
