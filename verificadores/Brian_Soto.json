@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:06:32.480Z",
+  "updatedAt": "2026-12-17T13:32:25.850Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -20393,7 +20393,8 @@
     },
     "25833_273": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_48": {
       "arm_state": "liberado",
@@ -46277,11 +46278,13 @@
     },
     "25833_265": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_280": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_507": {
       "arm_state": "liberado",
@@ -51390,15 +51393,18 @@
     },
     "25107_1582": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1584": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25107_1585": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25965_11": {
       "arm_state": "liberado",
@@ -51762,7 +51768,8 @@
     },
     "25833_213": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25870_314": {
       "arm_state": "liberado",
@@ -52815,11 +52822,13 @@
     },
     "25833_263": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_266": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1417": {
       "arm_state": "liberado",
@@ -53332,19 +53341,23 @@
     },
     "25833_264": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_267": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_268": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_269": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25833_277": {
       "arm_state": "liberado",
@@ -55864,7 +55877,10 @@
       "pint_state": "pintado",
       "qty_lib": 1
     },
-    "24623_41": {},
+    "24623_41": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
     "26020_34": {
       "arm_state": "liberado",
       "pint_state": "pintado",
@@ -56319,7 +56335,8 @@
     },
     "25107_1328": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1323": {
       "arm_state": "liberado",
@@ -56658,35 +56675,43 @@
     },
     "25833_338": {
       "arm_state": "liberado",
-      "qty_lib": 12
+      "qty_lib": 12,
+      "pint_state": "pintado"
     },
     "25833_341": {
       "arm_state": "liberado",
-      "qty_lib": 5
+      "qty_lib": 5,
+      "pint_state": "pintado"
     },
     "25833_339": {
       "arm_state": "liberado",
-      "qty_lib": 24
+      "qty_lib": 24,
+      "pint_state": "pintado"
     },
     "25833_342": {
       "arm_state": "liberado",
-      "qty_lib": 5
+      "qty_lib": 5,
+      "pint_state": "pintado"
     },
     "25833_336": {
       "arm_state": "liberado",
-      "qty_lib": 29
+      "qty_lib": 29,
+      "pint_state": "pintado"
     },
     "25833_343": {
       "arm_state": "liberado",
-      "qty_lib": 40
+      "qty_lib": 40,
+      "pint_state": "pintado"
     },
     "25833_337": {
       "arm_state": "liberado",
-      "qty_lib": 23
+      "qty_lib": 23,
+      "pint_state": "pintado"
     },
     "25833_340": {
       "arm_state": "liberado",
-      "qty_lib": 10
+      "qty_lib": 10,
+      "pint_state": "pintado"
     },
     "24623_208": {
       "arm_state": "liberado",
@@ -57255,15 +57280,18 @@
     },
     "25107_1327": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1320": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1325": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25969_8": {
       "arm_state": "liberado",
@@ -57282,59 +57310,73 @@
     },
     "25107_1548": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1550": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25107_1534": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1528": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1533": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1545": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1532": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1546": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1527": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "25107_1529": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1549": {
       "arm_state": "liberado",
-      "qty_lib": 4
+      "qty_lib": 4,
+      "pint_state": "pintado"
     },
     "25107_1530": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1531": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25107_1547": {
       "arm_state": "liberado",
-      "qty_lib": 2
+      "qty_lib": 2,
+      "pint_state": "pintado"
     },
     "24623_219": {
       "arm_state": "liberado",
@@ -58978,7 +59020,8 @@
     },
     "25870_432": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25814_9": {
       "arm_state": "armado",
@@ -59024,7 +59067,8 @@
     },
     "25870_434": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25870_450": {
       "arm_state": "liberado",
@@ -59433,11 +59477,13 @@
     },
     "25870_431": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25870_433": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25381_729": {
       "arm_state": "liberado",
@@ -59652,10 +59698,150 @@
     },
     "25870_526": {
       "arm_state": "liberado",
-      "qty_lib": 3
+      "qty_lib": 3,
+      "pint_state": "en_pintura"
     },
     "25870_527": {
       "arm_state": "liberado",
+      "qty_lib": 1,
+      "pint_state": "pintado"
+    },
+    "25986_180": {
+      "arm_state": "liberado",
+      "qty_lib": 32
+    },
+    "25986_102": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25986_159": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25986_181": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25986_183": {
+      "arm_state": "liberado",
+      "qty_lib": 15
+    },
+    "25986_184": {
+      "arm_state": "liberado",
+      "qty_lib": 16
+    },
+    "25870_528": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "26018_78": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "26018_79": {
+      "arm_state": "soldado"
+    },
+    "24623_45": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_82": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_99": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_133": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25974_197": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "25107_1535": {
+      "arm_state": "liberado",
+      "qty_lib": 5
+    },
+    "25107_1536": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25107_1439": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 144
+    },
+    "26035_5": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "26035_6": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "26035_7": {
+      "arm_state": "liberado",
+      "qty_lib": 1
+    },
+    "26035_4": {
+      "arm_state": "liberado",
+      "qty_lib": 2
+    },
+    "25883_29": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25883_30": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25883_31": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25883_33": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25883_34": {
+      "arm_state": "liberado",
+      "qty_lib": 8
+    },
+    "25883_36": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25883_37": {
+      "arm_state": "liberado",
+      "qty_lib": 3
+    },
+    "25883_21": {
+      "arm_state": "liberado",
+      "qty_lib": 5
+    },
+    "25883_22": {
+      "arm_state": "liberado",
+      "qty_lib": 5
+    },
+    "25883_28": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25883_39": {
+      "arm_state": "liberado",
+      "qty_lib": 4
+    },
+    "25870_524": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 1
+    },
+    "25833_220": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
       "qty_lib": 1
     }
   },
@@ -319702,6 +319888,689 @@
           "long": 2005,
           "cant": 2,
           "pend": 2
+        }
+      ]
+    },
+    "26081": {
+      "ot": "26081",
+      "obra": "Vivienda la Isla - TOSA - Arq. Maria Jose Chamorro",
+      "cliente": "GUILLERMO QUELLMALZ",
+      "fecha": "17/12/2026",
+      "avances": {
+        "arm": 54,
+        "pint": 0,
+        "env": 0,
+        "mont": 0
+      },
+      "totales": {
+        "cant": 98,
+        "arm_lib": 53,
+        "arm_pend": 45,
+        "pint_ok": 0,
+        "pint_pend": 98,
+        "env_ok": 0,
+        "env_pend": 98,
+        "items": 21,
+        "peso_total": 854.4699999999999,
+        "arm_pend_peso": 837.5999999999998,
+        "pint_pend_peso": 854.4699999999999,
+        "env_pend_peso": 854.4699999999999
+      },
+      "items": [
+        {
+          "item": 1,
+          "cod": "BPZ-CK-1",
+          "prod": "Conector",
+          "long": 95,
+          "cant": 46,
+          "peso": 9.2,
+          "arm_lib": 46,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 46,
+          "pint_pend_peso": 9.2,
+          "env_ok": 0,
+          "env_pend": 46,
+          "env_pend_peso": 9.2,
+          "literal": "BPZ"
+        },
+        {
+          "item": 2,
+          "cod": "BPZ-FL-1",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "peso": 59.51,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 59.51,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 59.51,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 59.51,
+          "literal": "BPZ"
+        },
+        {
+          "item": 3,
+          "cod": "BPZ-FL-2",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "peso": 3.1,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 3.1,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 3.1,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 3.1,
+          "literal": "BPZ"
+        },
+        {
+          "item": 4,
+          "cod": "BPZ-FL-3",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "peso": 39.53,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 39.53,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 39.53,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 39.53,
+          "literal": "BPZ"
+        },
+        {
+          "item": 5,
+          "cod": "BPZ-FL-4",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "peso": 44,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 44,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 44,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 44,
+          "literal": "BPZ"
+        },
+        {
+          "item": 6,
+          "cod": "BPZ-FL-5",
+          "prod": "Faldon - Ml",
+          "long": 272,
+          "cant": 1,
+          "peso": 19.03,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 19.03,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 19.03,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 19.03,
+          "literal": "BPZ"
+        },
+        {
+          "item": 7,
+          "cod": "BPZ-FL-6",
+          "prod": "Faldon - Ml",
+          "long": 74,
+          "cant": 1,
+          "peso": 33.65,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 33.65,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 33.65,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 33.65,
+          "literal": "BPZ"
+        },
+        {
+          "item": 8,
+          "cod": "BPZ-FL-7",
+          "prod": "Faldon - Ml",
+          "long": 327,
+          "cant": 1,
+          "peso": 18.21,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 18.21,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 18.21,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 18.21,
+          "literal": "BPZ"
+        },
+        {
+          "item": 9,
+          "cod": "BPZ-FL-8",
+          "prod": "Faldon - Ml",
+          "long": 160,
+          "cant": 1,
+          "peso": 43.36,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 43.36,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 43.36,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 43.36,
+          "literal": "BPZ"
+        },
+        {
+          "item": 10,
+          "cod": "BPZ-FL-9",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "peso": 39.5,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 39.5,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 39.5,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 39.5,
+          "literal": "BPZ"
+        },
+        {
+          "item": 11,
+          "cod": "BPZ-FL-10",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "peso": 2.33,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 2.33,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 2.33,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 2.33,
+          "literal": "BPZ"
+        },
+        {
+          "item": 12,
+          "cod": "BPZ-LLP-1",
+          "prod": "Angulo Pintado",
+          "long": 380,
+          "cant": 14,
+          "peso": 24.22,
+          "arm_lib": 0,
+          "arm_pend": 14,
+          "arm_pend_peso": 24.22,
+          "pint_ok": 0,
+          "pint_pend": 14,
+          "pint_pend_peso": 24.22,
+          "env_ok": 0,
+          "env_pend": 14,
+          "env_pend_peso": 24.22,
+          "literal": "BPZ"
+        },
+        {
+          "item": 13,
+          "cod": "BPZ-ME-1",
+          "prod": "Mensula",
+          "long": 211,
+          "cant": 1,
+          "peso": 6.23,
+          "arm_lib": 1,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 6.23,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 6.23,
+          "literal": "BPZ"
+        },
+        {
+          "item": 14,
+          "cod": "BPZ-PL-1",
+          "prod": "Placa",
+          "long": 97,
+          "cant": 4,
+          "peso": 8.2,
+          "arm_lib": 0,
+          "arm_pend": 4,
+          "arm_pend_peso": 8.2,
+          "pint_ok": 0,
+          "pint_pend": 4,
+          "pint_pend_peso": 8.2,
+          "env_ok": 0,
+          "env_pend": 4,
+          "env_pend_peso": 8.2,
+          "literal": "BPZ"
+        },
+        {
+          "item": 15,
+          "cod": "BPZ-PL-2",
+          "prod": "Placa",
+          "long": 150,
+          "cant": 2,
+          "peso": 136.48,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 136.48,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 136.48,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 136.48,
+          "literal": "BPZ"
+        },
+        {
+          "item": 16,
+          "cod": "BPZ-SK-1",
+          "prod": "Steel  Deck PT",
+          "long": 5943,
+          "cant": 6,
+          "peso": 272.28,
+          "arm_lib": 0,
+          "arm_pend": 6,
+          "arm_pend_peso": 272.28,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 272.28,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 272.28,
+          "literal": "BPZ"
+        },
+        {
+          "item": 17,
+          "cod": "BPZ-SK-2",
+          "prod": "Steel  Deck PT",
+          "long": 711,
+          "cant": 6,
+          "peso": 32.58,
+          "arm_lib": 0,
+          "arm_pend": 6,
+          "arm_pend_peso": 32.58,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 32.58,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 32.58,
+          "literal": "BPZ"
+        },
+        {
+          "item": 18,
+          "cod": "BPZ-SK-3",
+          "prod": "Steel  Deck PT",
+          "long": 5943,
+          "cant": 1,
+          "peso": 45.38,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 45.38,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 45.38,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 45.38,
+          "literal": "BPZ"
+        },
+        {
+          "item": 19,
+          "cod": "BPZ-SK-4",
+          "prod": "Steel  Deck PT",
+          "long": 711,
+          "cant": 1,
+          "peso": 5.43,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 5.43,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 5.43,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 5.43,
+          "literal": "BPZ"
+        },
+        {
+          "item": 20,
+          "cod": "BZP-PE-1",
+          "prod": "Perno PCF",
+          "long": 200,
+          "cant": 6,
+          "peso": 1.44,
+          "arm_lib": 6,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 6,
+          "pint_pend_peso": 1.44,
+          "env_ok": 0,
+          "env_pend": 6,
+          "env_pend_peso": 1.44,
+          "literal": "BZP"
+        },
+        {
+          "item": 21,
+          "cod": "BPZ-FL-11",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "peso": 10.81,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 10.81,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 10.81,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 10.81,
+          "literal": "BPZ"
+        }
+      ],
+      "arm_pend_items": [
+        {
+          "cod": "BPZ-FL-1",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-2",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-3",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-4",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-5",
+          "prod": "Faldon - Ml",
+          "long": 272,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-6",
+          "prod": "Faldon - Ml",
+          "long": 74,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-7",
+          "prod": "Faldon - Ml",
+          "long": 327,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-8",
+          "prod": "Faldon - Ml",
+          "long": 160,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-9",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-10",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-LLP-1",
+          "prod": "Angulo Pintado",
+          "long": 380,
+          "cant": 14,
+          "pend": 14
+        },
+        {
+          "cod": "BPZ-PL-1",
+          "prod": "Placa",
+          "long": 97,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPZ-PL-2",
+          "prod": "Placa",
+          "long": 150,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPZ-SK-1",
+          "prod": "Steel  Deck PT",
+          "long": 5943,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPZ-SK-2",
+          "prod": "Steel  Deck PT",
+          "long": 711,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPZ-SK-3",
+          "prod": "Steel  Deck PT",
+          "long": 5943,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-SK-4",
+          "prod": "Steel  Deck PT",
+          "long": 711,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-11",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        }
+      ],
+      "pint_pend_items": [
+        {
+          "cod": "BPZ-CK-1",
+          "prod": "Conector",
+          "long": 95,
+          "cant": 46,
+          "pend": 46
+        },
+        {
+          "cod": "BPZ-FL-1",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-2",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-3",
+          "prod": "Faldon - Ml",
+          "long": 148,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-4",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-5",
+          "prod": "Faldon - Ml",
+          "long": 272,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-6",
+          "prod": "Faldon - Ml",
+          "long": 74,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-7",
+          "prod": "Faldon - Ml",
+          "long": 327,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-8",
+          "prod": "Faldon - Ml",
+          "long": 160,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-9",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-FL-10",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-LLP-1",
+          "prod": "Angulo Pintado",
+          "long": 380,
+          "cant": 14,
+          "pend": 14
+        },
+        {
+          "cod": "BPZ-ME-1",
+          "prod": "Mensula",
+          "long": 211,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-PL-1",
+          "prod": "Placa",
+          "long": 97,
+          "cant": 4,
+          "pend": 4
+        },
+        {
+          "cod": "BPZ-PL-2",
+          "prod": "Placa",
+          "long": 150,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPZ-SK-1",
+          "prod": "Steel  Deck PT",
+          "long": 5943,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPZ-SK-2",
+          "prod": "Steel  Deck PT",
+          "long": 711,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPZ-SK-3",
+          "prod": "Steel  Deck PT",
+          "long": 5943,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPZ-SK-4",
+          "prod": "Steel  Deck PT",
+          "long": 711,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BZP-PE-1",
+          "prod": "Perno PCF",
+          "long": 200,
+          "cant": 6,
+          "pend": 6
+        },
+        {
+          "cod": "BPZ-FL-11",
+          "prod": "Faldon - Ml",
+          "long": 50,
+          "cant": 1,
+          "pend": 1
         }
       ]
     },
