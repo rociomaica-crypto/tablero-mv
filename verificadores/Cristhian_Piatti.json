@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:59:42.316Z",
+  "updatedAt": "2026-12-17T10:00:02.203Z",
   "updatedBy": "Cristhian Piatti",
   "checks": {
     "24969_1": {
@@ -103085,6 +103085,351 @@
           "cod": "BOP-VSI-301",
           "prod": "Viga secundaria IS",
           "long": 612,
+          "cant": 1,
+          "pend": 1
+        }
+      ]
+    },
+    "26035": {
+      "ot": "26035",
+      "obra": "Soporte lateral para cierre de vidrio_Pollpar",
+      "cliente": "DISTRITO TRANSCHACO SA",
+      "fecha": "17/12/2026",
+      "avances": {
+        "arm": 21,
+        "pint": 0,
+        "env": 21,
+        "mont": 0
+      },
+      "totales": {
+        "cant": 14,
+        "arm_lib": 3,
+        "arm_pend": 11,
+        "pint_ok": 0,
+        "pint_pend": 14,
+        "env_ok": 3,
+        "env_pend": 11,
+        "items": 10,
+        "peso_total": 2273.07,
+        "arm_pend_peso": 1347.24,
+        "pint_pend_peso": 2273.07,
+        "env_pend_peso": 2273.07
+      },
+      "items": [
+        {
+          "item": 1,
+          "cod": "BPP-SP-1",
+          "prod": "SOPORTE",
+          "long": 404,
+          "cant": 2,
+          "peso": 59.12,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 59.12,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 59.12,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 59.12,
+          "literal": "BPP"
+        },
+        {
+          "item": 2,
+          "cod": "BPP-SP-2",
+          "prod": "SOPORTE",
+          "long": 715,
+          "cant": 1,
+          "peso": 20.48,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 20.48,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 20.48,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 20.48,
+          "literal": "BPP"
+        },
+        {
+          "item": 3,
+          "cod": "BPP-SP-3",
+          "prod": "SOPORTE",
+          "long": 720,
+          "cant": 1,
+          "peso": 22.61,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 22.61,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 22.61,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 22.61,
+          "literal": "BPP"
+        },
+        {
+          "item": 4,
+          "cod": "BPP-VPI-1",
+          "prod": "Viga Principal Alma Llena",
+          "long": 5139,
+          "cant": 2,
+          "peso": 894.16,
+          "arm_lib": 2,
+          "arm_pend": 0,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 894.16,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 894.16,
+          "literal": "BPP"
+        },
+        {
+          "item": 5,
+          "cod": "BPP-VPI-2",
+          "prod": "Viga Principal Alma Llena",
+          "long": 397,
+          "cant": 2,
+          "peso": 63.34,
+          "arm_lib": 1,
+          "arm_pend": 1,
+          "arm_pend_peso": 31.67,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 63.34,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 63.34,
+          "literal": "BPP"
+        },
+        {
+          "item": 6,
+          "cod": "BPP-VPI-3",
+          "prod": "Viga Principal Alma Llena",
+          "long": 5055,
+          "cant": 2,
+          "peso": 885.36,
+          "arm_lib": 0,
+          "arm_pend": 2,
+          "arm_pend_peso": 885.36,
+          "pint_ok": 0,
+          "pint_pend": 2,
+          "pint_pend_peso": 885.36,
+          "env_ok": 0,
+          "env_pend": 2,
+          "env_pend_peso": 885.36,
+          "literal": "BPP"
+        },
+        {
+          "item": 7,
+          "cod": "BPP-VPI-4",
+          "prod": "Viga Principal Alma Llena",
+          "long": 6272,
+          "cant": 1,
+          "peso": 328,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 328,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 328,
+          "env_ok": 0,
+          "env_pend": 1,
+          "env_pend_peso": 328,
+          "literal": "BPP"
+        },
+        {
+          "item": 8,
+          "cod": "33796-PL-1",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "peso": 0,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 0,
+          "env_ok": 1,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "PL"
+        },
+        {
+          "item": 9,
+          "cod": "33796-PL-2",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "peso": 0,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 0,
+          "env_ok": 1,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "PL"
+        },
+        {
+          "item": 10,
+          "cod": "33796-PL-3",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "peso": 0,
+          "arm_lib": 0,
+          "arm_pend": 1,
+          "arm_pend_peso": 0,
+          "pint_ok": 0,
+          "pint_pend": 1,
+          "pint_pend_peso": 0,
+          "env_ok": 1,
+          "env_pend": 0,
+          "env_pend_peso": 0,
+          "literal": "PL"
+        }
+      ],
+      "arm_pend_items": [
+        {
+          "cod": "BPP-SP-1",
+          "prod": "SOPORTE",
+          "long": 404,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPP-SP-2",
+          "prod": "SOPORTE",
+          "long": 715,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPP-SP-3",
+          "prod": "SOPORTE",
+          "long": 720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPP-VPI-2",
+          "prod": "Viga Principal Alma Llena",
+          "long": 397,
+          "cant": 2,
+          "pend": 1
+        },
+        {
+          "cod": "BPP-VPI-3",
+          "prod": "Viga Principal Alma Llena",
+          "long": 5055,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPP-VPI-4",
+          "prod": "Viga Principal Alma Llena",
+          "long": 6272,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "33796-PL-1",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "33796-PL-2",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "33796-PL-3",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        }
+      ],
+      "pint_pend_items": [
+        {
+          "cod": "BPP-SP-1",
+          "prod": "SOPORTE",
+          "long": 404,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPP-SP-2",
+          "prod": "SOPORTE",
+          "long": 715,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPP-SP-3",
+          "prod": "SOPORTE",
+          "long": 720,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "BPP-VPI-1",
+          "prod": "Viga Principal Alma Llena",
+          "long": 5139,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPP-VPI-2",
+          "prod": "Viga Principal Alma Llena",
+          "long": 397,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPP-VPI-3",
+          "prod": "Viga Principal Alma Llena",
+          "long": 5055,
+          "cant": 2,
+          "pend": 2
+        },
+        {
+          "cod": "BPP-VPI-4",
+          "prod": "Viga Principal Alma Llena",
+          "long": 6272,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "33796-PL-1",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "33796-PL-2",
+          "prod": "Placa",
+          "long": 0,
+          "cant": 1,
+          "pend": 1
+        },
+        {
+          "cod": "33796-PL-3",
+          "prod": "Placa",
+          "long": 0,
           "cant": 1,
           "pend": 1
         }
