@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:13:05.693Z",
+  "updatedAt": "2026-12-18T13:13:20.710Z",
   "updatedBy": "Angel Villa",
   "checks": {
     "25257_1": {
@@ -60103,7 +60103,8 @@
       "arm_state": "liberado"
     },
     "26018_79": {
-      "arm_state": "soldado"
+      "arm_state": "liberado",
+      "qty_lib": 1
     },
     "24623_45": {
       "qty_lib": 1,
@@ -60568,6 +60569,10 @@
     "26018_77": {
       "qty_lib": 1,
       "arm_state": "calibrado"
+    },
+    "26018_80": {
+      "qty_lib": 1,
+      "arm_state": "liberado"
     }
   },
   "otMeta": {
