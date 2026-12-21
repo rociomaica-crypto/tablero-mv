@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T13:23:24.244Z",
+  "updatedAt": "2026-12-21T13:36:58.938Z",
   "updatedBy": "Helden Rodriguez",
   "checks": {
     "24969_1": {
@@ -51142,7 +51142,8 @@
     },
     "25258_143": {
       "arm_state": "liberado",
-      "qty_lib": 1
+      "qty_lib": 1,
+      "pint_state": "pintado"
     },
     "25258_163": {
       "arm_state": "liberado",
@@ -58402,14 +58403,14 @@
       "qty_lib": 1
     },
     "25258_81": {
-      "arm_state": "armado",
-      "pint_state": "en_pintura",
-      "qty_lib": 5
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 7
     },
     "25258_80": {
-      "arm_state": "armado",
-      "pint_state": "en_pintura",
-      "qty_lib": 5
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 7
     },
     "24623_210": {
       "arm_state": "liberado",
@@ -61665,6 +61666,72 @@
     "25107_1544": {
       "arm_state": "liberado",
       "qty_lib": 1
+    },
+    "25258_66": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 14
+    },
+    "25258_86": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_87": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_93": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_99": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_105": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_111": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_115": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_117": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "25258_120": {
+      "arm_state": "liberado",
+      "pint_state": "pintado",
+      "qty_lib": 2
+    },
+    "26122_400": {
+      "qty_lib": 1,
+      "arm_state": "liberado"
+    },
+    "26122_399": {
+      "qty_lib": 1,
+      "arm_state": "liberado"
+    },
+    "26122_398": {
+      "qty_lib": 1,
+      "arm_state": "liberado"
+    },
+    "25883_45": {
+      "qty_lib": 4,
+      "arm_state": "liberado"
     }
   },
   "otMeta": {}
