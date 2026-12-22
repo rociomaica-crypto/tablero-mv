@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:09:06.460Z",
+  "updatedAt": "2026-12-22T11:10:56.352Z",
   "updatedBy": "Brian Soto",
   "checks": {
     "24969_1": {
@@ -312106,82 +312106,28 @@
       "ot": "26009",
       "obra": "Polideportivo Campoalto_ESTRUCTURAS",
       "cliente": "Hevreco S.A.",
-      "fecha": "19/12/2026",
+      "fecha": "22/12/2026",
       "avances": {
-        "arm": 10,
+        "arm": 7,
         "pint": 0,
-        "env": 3,
+        "env": 0,
         "mont": 0
       },
       "totales": {
-        "cant": 1974,
-        "arm_lib": 194,
+        "cant": 1910,
+        "arm_lib": 130,
         "arm_pend": 1780,
         "pint_ok": 0,
-        "pint_pend": 1974,
-        "env_ok": 64,
+        "pint_pend": 1910,
+        "env_ok": 0,
         "env_pend": 1910,
-        "items": 168,
-        "peso_total": 31820.87000000002,
+        "items": 165,
+        "peso_total": 31192.010000000024,
         "arm_pend_peso": 31137.410000000025,
-        "pint_pend_peso": 31820.87000000002,
+        "pint_pend_peso": 31192.010000000024,
         "env_pend_peso": 31192.010000000024
       },
       "items": [
-        {
-          "item": 1,
-          "cod": "34751-IN-01",
-          "prod": "Inserto Metalico",
-          "long": 200,
-          "cant": 42,
-          "peso": 176.82,
-          "arm_lib": 42,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 42,
-          "pint_pend_peso": 176.82,
-          "env_ok": 42,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "IN"
-        },
-        {
-          "item": 2,
-          "cod": "34751-IN-02",
-          "prod": "Inserto Metalico",
-          "long": 300,
-          "cant": 14,
-          "peso": 326.2,
-          "arm_lib": 14,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 14,
-          "pint_pend_peso": 326.2,
-          "env_ok": 14,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "IN"
-        },
-        {
-          "item": 3,
-          "cod": "34751-IN-03",
-          "prod": "Inserto Metalico",
-          "long": 380,
-          "cant": 8,
-          "peso": 125.84,
-          "arm_lib": 8,
-          "arm_pend": 0,
-          "arm_pend_peso": 0,
-          "pint_ok": 0,
-          "pint_pend": 8,
-          "pint_pend_peso": 125.84,
-          "env_ok": 8,
-          "env_pend": 0,
-          "env_pend_peso": 0,
-          "literal": "IN"
-        },
         {
           "item": 4,
           "cod": "BPW-CA-1",
@@ -316304,27 +316250,6 @@
         }
       ],
       "pint_pend_items": [
-        {
-          "cod": "34751-IN-01",
-          "prod": "Inserto Metalico",
-          "long": 200,
-          "cant": 42,
-          "pend": 42
-        },
-        {
-          "cod": "34751-IN-02",
-          "prod": "Inserto Metalico",
-          "long": 300,
-          "cant": 14,
-          "pend": 14
-        },
-        {
-          "cod": "34751-IN-03",
-          "prod": "Inserto Metalico",
-          "long": 380,
-          "cant": 8,
-          "pend": 8
-        },
         {
           "cod": "BPW-CA-1",
           "prod": "Cabriada Angulos",
